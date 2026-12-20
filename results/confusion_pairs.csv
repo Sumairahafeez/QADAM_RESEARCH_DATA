@@ -1,0 +1,41 @@
+gold_intent,predicted_intent,count,gold_goal_en,predicted_goal_en,same_step_id
+soda_1316257::close_conversation,soda_5249101::close_conversation,18,Thank the boss and say goodbye politely.,Thank the neighbour and say goodbye,1
+soda_3108865::confirm_meeting_spot,soda_3108865::choose_route,18,Confirm where you will meet before the ride.,Suggest a simple route for the ride.,0
+soda_53542::ask_price,soda_5181068::ask_price,18,Ask for the price,Ask the price,1
+soda_60293::confirm_main_order,soda_restaurant::order_food,18,Confirm you want the main dish,Order something to eat,0
+kiryana_shop::close,soda_bus_ticket::close,17,Finish the conversation politely,Finish the conversation politely,1
+soda_1417467::list_items,soda_73280::order_coffee,17,Ask what the neighbour needs,Order a coffee,0
+soda_library::ask_book,soda_1289457::ask_books,17,Ask for a book,Ask if there are any books,0
+soda_1724169::confirm_purchase,soda_5368152::confirm_purchase,16,Confirm you want to buy the car,Confirm the purchase and say thank you,1
+soda_3692675::close_conversation,soda_1417467::close_conversation,16,Thank your brother and say goodbye.,Thank the neighbour,1
+soda_3955250::close_conversation,soda_1417467::close_conversation,16,Thank dad and say goodbye,Thank the neighbour,1
+soda_4723166::recall_last_place,soda_4723166::suggest_search_spot,16,Tell the mother where you think you had the toy last.,Suggest a place to check next.,0
+soda_76001::close_conversation,soda_1417467::close_conversation,16,Thank the friend and say goodbye politely.,Thank the neighbour,1
+soda_780164::confirm_price,soda_4994667::pay_for_milk,16,Confirm the price,Pay for the milk,0
+soda_haircut::pay,soda_2490105::pay_money,16,Ask the price and pay,Give the money to the cashier,0
+soda_library::give_card,soda_2490105::pay_money,16,Give your library card,Give the money to the cashier,0
+kiryana_shop::greet_and_ask_item,soda_3905449::buy,15,Ask for an item you want to buy,Tell the assistant you are buying the items,0
+soda_1227377::agree_play,soda_2142436::agree_to_play,15,Agree to start the game,Tell the coach you are ready to play.,0
+soda_178126::accept_price,soda_5368152::confirm_purchase,15,Accept the final price and say thank you.,Confirm the purchase and say thank you,0
+soda_462584::after_school_plan,soda_4170415::suggest_activity,15,Invite the friend to hang out after school.,Suggest playing video games,0
+soda_984858::give_feedback,soda_984858::order_starter,15,Tell the waiter you like the food,Order a starter,0
+soda_introductions::ask_back,soda_2360745::ask_about_neighbour,15,Ask them a question,Ask the neighbour where they moved from.,0
+soda_market::pay,soda_178126::ask_discount,15,Agree and pay,Politely ask for a small discount.,0
+soda_bus_ticket::ask_stop,office::clarify,15,Ask where to get off,Ask a follow-up to understand clearly,0
+soda_2142436::agree_to_play,soda_266322::confirm_ready,14,Tell the coach you are ready to play.,Confirm you are ready for the cut,0
+soda_4723166::close_conversation,soda_3055896::say_goodbye,14,Thank the mother and end the chat politely.,Say goodbye,0
+soda_60293::close_conversation,soda_5249101::close_conversation,14,Close the conversation politely,Thank the neighbour and say goodbye,1
+soda_bus_ticket::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_clothes_shop::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_directions::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_haircut::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_introductions::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_job_interview::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_library::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_market::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_neighbour::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_plans::set_place,soda_4170415::invite_to_house,14,Choose where to meet,Invite the friend to your house,0
+soda_plans::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_restaurant::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_return_item::close,soda_3055896::say_goodbye,14,Finish the conversation politely,Say goodbye,0
+soda_1667305::ask_for_recommendations,soda_1667305::express_interest,13,Ask the assistant for dress recommendations,Show interest in a specific dress,0

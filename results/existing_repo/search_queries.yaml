@@ -1,0 +1,217 @@
+# Test collection for scenario search (python -m scripts.eval_search).
+#
+# Each query has graded relevance judgments over the scenario library:
+#   2 = exactly the situation the person is looking for
+#   1 = related, a reasonable result
+#   (unlisted = not relevant)
+# Query types: en (English), ru (Roman Urdu), ur (Urdu script), typo (misspelt),
+# prefix (half-typed, as while typing), vocab (words the scenarios don't use:
+# synonyms, the "vocabulary mismatch" problem).
+#
+# Judged by the team against the library of 113 scenarios (scenarios/*.yaml).
+# Shared judgments are YAML anchors (&name) reused with *name.
+
+groups:
+  restaurant: &restaurant
+    soda_restaurant: 2
+    soda_537909: 2
+    soda_60293: 2
+    soda_2557598: 2
+    soda_5153261: 2
+    soda_984858: 1
+    soda_6001878: 1
+  coffee: &coffee
+    soda_73280: 2
+    soda_853441: 2
+    soda_780164: 1
+    soda_133915: 1
+  milk: &milk
+    soda_4994667: 2
+    kiryana_shop: 2
+    soda_1662305: 1
+    soda_3905449: 1
+    soda_499461: 1
+  vegetables: &vegetables
+    soda_market: 2
+    soda_178126: 2
+    soda_3871543: 2
+    kiryana_shop: 1
+    soda_1662305: 1
+  groceries: &groceries
+    soda_1662305: 2
+    soda_3871543: 2
+    soda_3905449: 2
+    soda_499461: 2
+    kiryana_shop: 2
+    soda_4994667: 1
+    soda_market: 1
+    soda_178126: 1
+  clothes: &clothes
+    soda_clothes_shop: 2
+    soda_3245159: 2
+    soda_1667305: 2
+    soda_1630487: 1
+  cars: &cars
+    soda_1724169: 2
+    soda_2322221: 2
+    soda_5181068: 2
+    soda_5368152: 2
+    soda_1904649: 1
+  library: &library
+    soda_library: 2
+    soda_5849931: 2
+    soda_2490105: 1
+    soda_1289457: 1
+  haircut: &haircut
+    soda_haircut: 2
+    soda_266322: 2
+    soda_4102287: 2
+    soda_1936875: 2
+    soda_1730001: 1
+  bus: &bus
+    soda_bus_ticket: 2
+    soda_2162131: 1
+  directions: &directions
+    soda_directions: 2
+  interview: &interview
+    soda_job_interview: 2
+    soda_1940559: 2
+    soda_1281651: 1
+  quit: &quit
+    soda_1316257: 2
+    soda_3816495: 2
+  neighbour: &neighbour
+    soda_neighbour: 2
+    soda_3423044: 2
+    soda_2360745: 2
+    soda_5249101: 2
+    soda_1417467: 2
+  plans: &plans
+    soda_plans: 2
+    soda_3108865: 2
+    soda_4170415: 2
+    soda_2942579: 1
+    soda_462584: 1
+  grandmother: &grandmother
+    soda_2794636: 2
+    soda_5277441: 2
+    soda_781533: 2
+  mother: &mother
+    soda_3556217: 2
+    soda_5854693: 2
+    soda_1669400: 1
+    soda_1730001: 1
+    soda_2874948: 1
+    soda_3114782: 1
+    soda_4723166: 1
+    soda_5186067: 1
+  return: &return
+    soda_return_item: 2
+  job: &job
+    soda_job_interview: 2
+    soda_1940559: 2
+    soda_1281651: 1
+    soda_1316257: 1
+    soda_3816495: 1
+    soda_6041105: 1
+    soda_6211195: 1
+
+queries:
+  # ── English ────────────────────────────────────────────────────────────────
+  - {q: order food at a restaurant, type: en, rel: *restaurant}
+  - {q: buy a coffee, type: en, rel: *coffee}
+  - {q: buy milk, type: en, rel: *milk}
+  - {q: buy vegetables, type: en, rel: *vegetables}
+  - {q: grocery shopping, type: en, rel: *groceries}
+  - {q: buy a shirt, type: en, rel: {soda_3245159: 2, soda_clothes_shop: 2, soda_1667305: 1}}
+  - {q: buy new clothes, type: en, rel: *clothes}
+  - {q: shoes, type: en, rel: {soda_1630487: 2}}
+  - {q: buy a car, type: en, rel: *cars}
+  - {q: car repair at the mechanic, type: en, rel: {soda_1904649: 2, soda_5249101: 1}}
+  - {q: borrow a book from the library, type: en, rel: *library}
+  - {q: library card, type: en, rel: {soda_5849931: 2, soda_library: 2}}
+  - {q: buy books, type: en, rel: {soda_2490105: 2, soda_1289457: 2, soda_2874948: 1}}
+  - {q: haircut, type: en, rel: *haircut}
+  - {q: bus ticket, type: en, rel: *bus}
+  - {q: ask for directions, type: en, rel: *directions}
+  - {q: job interview, type: en, rel: *interview}
+  - {q: ask the boss for a promotion, type: en, rel: {soda_6041105: 2, soda_6211195: 2, soda_520485: 1}}
+  - {q: quit my job, type: en, rel: *quit}
+  - q: talk to my boss about work
+    type: en
+    rel: {soda_2417202: 2, soda_2587543: 2, soda_520485: 2, soda_6321361: 1, soda_3821573: 1,
+          soda_841239: 1, soda_2337112: 1, soda_1281651: 1, soda_4694001: 1}
+  - {q: neighbour, type: en, rel: *neighbour}
+  - {q: borrow something, type: en, rel: {soda_neighbour: 2, soda_3694672: 2, soda_2874948: 1}}
+  - {q: make plans with a friend, type: en, rel: *plans}
+  - {q: phone call with a friend, type: en, rel: {soda_5136271: 2, soda_4260429: 2}}
+  - {q: visit grandmother, type: en, rel: *grandmother}
+  - {q: talk with my mother, type: en, rel: *mother}
+  - {q: help my sister with homework, type: en, rel: {soda_3835946: 2, soda_5741593: 2}}
+  - q: running race
+    type: en
+    rel: {soda_1012191: 2, soda_2004982: 2, soda_3246856: 2, soda_4299074: 2, soda_5266040: 1,
+          soda_224613: 1}
+  - {q: football match, type: en, rel: {soda_224613: 2, soda_2142436: 2, soda_5266040: 1}}
+  - {q: meet someone new, type: en, rel: {soda_introductions: 2, soda_2360745: 1}}
+  - {q: return a broken item, type: en, rel: *return}
+  - {q: ice cream, type: en, rel: {soda_2146390: 2}}
+  - {q: cold drink on a hot day, type: en, rel: {soda_849511: 2}}
+  - {q: university office, type: en, rel: {office: 2}}
+  - {q: hospital reception, type: en, rel: {reception: 2}}
+  - {q: play video games, type: en, rel: {soda_4170415: 2, soda_4260429: 2, soda_1227377: 1}}
+  - {q: bike ride, type: en, rel: {soda_3108865: 2, soda_4540116: 2}}
+  - q: ask the price
+    type: en
+    rel: {kiryana_shop: 2, soda_market: 2, soda_clothes_shop: 2, soda_haircut: 1, soda_bus_ticket: 1}
+  - {q: pay the bill, type: en, rel: {soda_restaurant: 2}}
+  - {q: sell something to a customer, type: en, rel: {soda_2039031: 2, soda_4279058: 2, soda_5656082: 2, soda_780164: 1}}
+
+  # ── Roman Urdu ─────────────────────────────────────────────────────────────
+  - {q: khana order karna, type: ru, rel: *restaurant}
+  - {q: doodh khareedna, type: ru, rel: *milk}
+  - {q: sabzi khareedni hai, type: ru, rel: *vegetables}
+  - {q: kapre khareedna, type: ru, rel: *clothes}
+  - {q: baal katwane hain, type: ru, rel: *haircut}
+  - {q: bus ka kiraya, type: ru, rel: *bus}
+  - {q: raasta poochhna, type: ru, rel: *directions}
+  - {q: naukri ka interview, type: ru, rel: *interview}
+  - {q: naukri chhorna, type: ru, rel: *quit}
+  - {q: parosi se madad, type: ru, rel: {soda_neighbour: 2, soda_2360745: 1, soda_5249101: 1, soda_3423044: 1, soda_1417467: 1}}
+  - {q: dost ke saath plan, type: ru, rel: *plans}
+  - {q: library se kitaab lena, type: ru, rel: *library}
+  - {q: dukaan pe cheez wapas karna, type: ru, rel: *return}
+  - {q: dadi se milna, type: ru, rel: *grandmother}
+  - {q: ammi se baat, type: ru, rel: *mother}
+  - {q: gaari khareedna, type: ru, rel: *cars}
+  - {q: qeemat poochhna, type: ru, rel: {kiryana_shop: 2, soda_market: 2, soda_clothes_shop: 2, soda_haircut: 1, soda_bus_ticket: 1}}
+
+  # ── Urdu script ────────────────────────────────────────────────────────────
+  - {q: کھانا آرڈر کرنا, type: ur, rel: *restaurant}
+  - {q: بال کٹوانا, type: ur, rel: *haircut}
+  - {q: سبزی خریدنا, type: ur, rel: *vegetables}
+  - {q: راستہ پوچھنا, type: ur, rel: *directions}
+  - {q: لائبریری سے کتاب, type: ur, rel: *library}
+  - {q: نوکری کا انٹرویو, type: ur, rel: *interview}
+
+  # ── Misspelt ───────────────────────────────────────────────────────────────
+  - {q: resturant, type: typo, rel: *restaurant}
+  - {q: hairct, type: typo, rel: *haircut}
+  - {q: libary, type: typo, rel: *library}
+  - {q: neigbour, type: typo, rel: *neighbour}
+  - {q: groccery, type: typo, rel: *groceries}
+
+  # ── Half-typed ─────────────────────────────────────────────────────────────
+  - {q: restau, type: prefix, rel: *restaurant}
+  - {q: kiry, type: prefix, rel: {kiryana_shop: 2}}
+  - {q: hosp, type: prefix, rel: {reception: 2}}
+  - {q: libr, type: prefix, rel: *library}
+
+  # ── Vocabulary mismatch ────────────────────────────────────────────────────
+  - {q: barber, type: vocab, rel: *haircut}
+  - {q: supermarket, type: vocab, rel: *groceries}
+  - {q: dinner out, type: vocab, rel: *restaurant}
+  - {q: naukri, type: vocab, rel: *job}
+  - {q: work, type: vocab, rel: *job}
+  - {q: chai, type: vocab, rel: {soda_73280: 1, soda_853441: 1, soda_restaurant: 1, soda_133915: 1}}
+  - {q: buy food, type: vocab, rel: *groceries}

@@ -1,0 +1,80 @@
+[goal+ex / all] indexes built in 1.4s
+  mixed: roman           BM25                                   n= 390    1.3s
+  mixed: roman           BM25F (app)                            n= 390    9.9s
+  mixed: roman           Translit+BM25                          n= 390    0.2s
+  mixed: roman           Char n-gram TF-IDF                     n= 390    1.6s
+  mixed: urdu            BM25                                   n= 390    1.6s
+  mixed: urdu            BM25F (app)                            n= 390    8.6s
+  mixed: urdu            Translit+BM25                          n= 390    0.1s
+  mixed: urdu            Char n-gram TF-IDF                     n= 390    1.4s
+  mixed: roman-noisy     BM25                                   n= 390    0.9s
+  mixed: roman-noisy     BM25F (app)                            n= 390   27.3s
+  mixed: roman-noisy     Translit+BM25                          n= 390    0.2s
+  mixed: roman-noisy     Char n-gram TF-IDF                     n= 390    1.5s
+[goal+ex / roman] indexes built in 0.6s
+  roman->roman           BM25                                   n= 390    1.1s
+  roman->roman           BM25F (app)                            n= 390    6.7s
+  roman->roman           Translit+BM25                          n= 390    0.1s
+  roman->roman           Char n-gram TF-IDF                     n= 390    0.7s
+  urdu->roman            BM25                                   n= 390    0.1s
+  urdu->roman            BM25F (app)                            n= 390   20.8s
+  urdu->roman            Translit+BM25                          n= 390    0.1s
+  urdu->roman            Char n-gram TF-IDF                     n= 390    0.5s
+  roman-noisy->roman     BM25                                   n= 390    0.8s
+  roman-noisy->roman     BM25F (app)                            n= 390   15.7s
+  roman-noisy->roman     Translit+BM25                          n= 390    0.1s
+  roman-noisy->roman     Char n-gram TF-IDF                     n= 390    0.7s
+[goal+ex / urdu] indexes built in 0.3s
+  urdu->urdu             BM25                                   n= 390    1.4s
+  urdu->urdu             BM25F (app)                            n= 390    3.9s
+  urdu->urdu             Translit+BM25                          n= 390    0.1s
+  urdu->urdu             Char n-gram TF-IDF                     n= 390    0.5s
+  roman->urdu            BM25                                   n= 390    0.2s
+  roman->urdu            BM25F (app)                            n= 390   10.0s
+  roman->urdu            Translit+BM25                          n= 390    0.2s
+  roman->urdu            Char n-gram TF-IDF                     n= 390    0.5s
+  roman-noisy->urdu      BM25                                   n= 390    0.2s
+  roman-noisy->urdu      BM25F (app)                            n= 390   10.1s
+  roman-noisy->urdu      Translit+BM25                          n= 390    0.1s
+  roman-noisy->urdu      Char n-gram TF-IDF                     n= 390    0.5s
+[goal / all] indexes built in 0.8s
+  mixed: roman           BM25                                   n= 776    1.7s
+  mixed: roman           BM25F (app)                            n= 776   25.0s
+  mixed: roman           Translit+BM25                          n= 776    0.3s
+  mixed: roman           Char n-gram TF-IDF                     n= 776    2.0s
+  mixed: urdu            BM25                                   n= 776    2.5s
+  mixed: urdu            BM25F (app)                            n= 776   20.3s
+  mixed: urdu            Translit+BM25                          n= 776    0.2s
+  mixed: urdu            Char n-gram TF-IDF                     n= 776    2.1s
+  mixed: roman-noisy     BM25                                   n= 776    1.2s
+  mixed: roman-noisy     BM25F (app)                            n= 776   41.5s
+  mixed: roman-noisy     Translit+BM25                          n= 776    0.2s
+  mixed: roman-noisy     Char n-gram TF-IDF                     n= 776    2.4s
+[goal / roman] indexes built in 0.4s
+  roman->roman           BM25                                   n= 776    1.6s
+  roman->roman           BM25F (app)                            n= 776   16.7s
+  roman->roman           Translit+BM25                          n= 776    0.2s
+  roman->roman           Char n-gram TF-IDF                     n= 776    0.8s
+  urdu->roman            BM25                                   n= 776    0.2s
+  urdu->roman            BM25F (app)                            n= 776   25.8s
+  urdu->roman            Translit+BM25                          n= 776    0.2s
+  urdu->roman            Char n-gram TF-IDF                     n= 776    0.6s
+  roman-noisy->roman     BM25                                   n= 776    1.1s
+  roman-noisy->roman     BM25F (app)                            n= 776   25.0s
+  roman-noisy->roman     Translit+BM25                          n= 776    0.2s
+  roman-noisy->roman     Char n-gram TF-IDF                     n= 776    0.8s
+[goal / urdu] indexes built in 0.2s
+  urdu->urdu             BM25                                   n= 776    2.1s
+  urdu->urdu             BM25F (app)                            n= 776    7.5s
+  urdu->urdu             Translit+BM25                          n= 776    0.2s
+  urdu->urdu             Char n-gram TF-IDF                     n= 776    0.6s
+  roman->urdu            BM25                                   n= 776    0.3s
+  roman->urdu            BM25F (app)                            n= 776   11.3s
+  roman->urdu            Translit+BM25                          n= 776    0.2s
+  roman->urdu            Char n-gram TF-IDF                     n= 776    0.5s
+  roman-noisy->urdu      BM25                                   n= 776    0.3s
+  roman-noisy->urdu      BM25F (app)                            n= 776   12.0s
+  roman-noisy->urdu      Translit+BM25                          n= 776    0.2s
+  roman-noisy->urdu      Char n-gram TF-IDF                     n= 776    0.6s
+wrote E:\7th Sem\FYP\research_paper\results\taskB_per_query.csv
+summaries, bootstrap, latency and figures written

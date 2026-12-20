@@ -1,0 +1,169 @@
+method,type,n,Hit@1,Hit@5,MRR@10,R@10,nDCG@10
+Field BM25 (app),all,79,0.8734,0.962,0.9082,0.7693,0.7931
+Field BM25 (app),en,40,0.925,1.0,0.9542,0.904,0.8961
+Field BM25 (app),ru,17,0.8235,0.8824,0.8627,0.7132,0.7109
+Field BM25 (app),ur,6,1.0,1.0,1.0,0.7694,0.889
+Field BM25 (app),typo,5,1.0,1.0,1.0,0.6493,0.8037
+Field BM25 (app),prefix,4,1.0,1.0,1.0,0.7679,0.8853
+Field BM25 (app),vocab,7,0.4286,0.8571,0.5595,0.2224,0.2611
+"BM25, one field",all,79,0.8734,0.962,0.9082,0.7643,0.7878
+"BM25, one field",en,40,0.925,1.0,0.9542,0.894,0.8865
+"BM25, one field",ru,17,0.8235,0.8824,0.8627,0.7132,0.7123
+"BM25, one field",ur,6,1.0,1.0,1.0,0.7694,0.8635
+"BM25, one field",typo,5,1.0,1.0,1.0,0.6493,0.8037
+"BM25, one field",prefix,4,1.0,1.0,1.0,0.7679,0.8853
+"BM25, one field",vocab,7,0.4286,0.8571,0.5595,0.2224,0.2755
+TF-IDF cosine,all,79,0.7342,0.8481,0.7799,0.6787,0.686
+TF-IDF cosine,en,40,0.9,1.0,0.9321,0.8798,0.8729
+TF-IDF cosine,ru,17,0.7647,0.8824,0.8196,0.6911,0.702
+TF-IDF cosine,ur,6,0.8333,1.0,0.9167,0.7694,0.8096
+TF-IDF cosine,typo,5,0.2,0.2,0.2,0.075,0.1298
+TF-IDF cosine,prefix,4,0.0,0.0,0.0,0.0,0.0
+TF-IDF cosine,vocab,7,0.4286,0.7143,0.5561,0.2403,0.2623
+"Field BM25 (no prefix/typo) [eval_models, top-10]",all,79,0.7722,0.8608,0.8049,0.6878,0.7029
+"Field BM25 (no prefix/typo) [eval_models, top-10]",en,40,0.925,1.0,0.9542,0.904,0.8963
+"Field BM25 (no prefix/typo) [eval_models, top-10]",ru,17,0.8235,0.8824,0.8529,0.6838,0.698
+"Field BM25 (no prefix/typo) [eval_models, top-10]",ur,6,1.0,1.0,1.0,0.7694,0.889
+"Field BM25 (no prefix/typo) [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"Field BM25 (no prefix/typo) [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"Field BM25 (no prefix/typo) [eval_models, top-10]",vocab,7,0.4286,0.8571,0.5595,0.2224,0.2611
+"Proximal nodes [eval_models, top-10]",all,79,0.7975,0.8608,0.8231,0.6841,0.7064
+"Proximal nodes [eval_models, top-10]",en,40,0.95,1.0,0.9708,0.9027,0.8959
+"Proximal nodes [eval_models, top-10]",ru,17,0.8824,0.8824,0.8889,0.6592,0.7169
+"Proximal nodes [eval_models, top-10]",ur,6,1.0,1.0,1.0,0.779,0.885
+"Proximal nodes [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"Proximal nodes [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"Proximal nodes [eval_models, top-10]",vocab,7,0.4286,0.8571,0.5833,0.2403,0.2605
+"Overlapped lists [eval_models, top-10]",all,79,0.7089,0.8608,0.7753,0.6695,0.6723
+"Overlapped lists [eval_models, top-10]",en,40,0.925,1.0,0.95,0.8613,0.8588
+"Overlapped lists [eval_models, top-10]",ru,17,0.7647,0.8824,0.8235,0.6838,0.6927
+"Overlapped lists [eval_models, top-10]",ur,6,0.5,1.0,0.75,0.7694,0.7282
+"Overlapped lists [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"Overlapped lists [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"Overlapped lists [eval_models, top-10]",vocab,7,0.2857,0.8571,0.5357,0.2607,0.2803
+"BM25 [eval_models, top-10]",all,79,0.7975,0.8608,0.8188,0.6861,0.7031
+"BM25 [eval_models, top-10]",en,40,0.95,1.0,0.9667,0.894,0.8931
+"BM25 [eval_models, top-10]",ru,17,0.8824,0.8824,0.8882,0.6995,0.7165
+"BM25 [eval_models, top-10]",ur,6,1.0,1.0,1.0,0.7694,0.864
+"BM25 [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"BM25 [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"BM25 [eval_models, top-10]",vocab,7,0.4286,0.8571,0.5595,0.2224,0.2585
+"Extended Boolean (p=2) [eval_models, top-10]",all,79,0.7215,0.8608,0.7852,0.6848,0.6881
+"Extended Boolean (p=2) [eval_models, top-10]",en,40,0.875,1.0,0.9333,0.895,0.8744
+"Extended Boolean (p=2) [eval_models, top-10]",ru,17,0.7647,0.8824,0.8301,0.6911,0.6996
+"Extended Boolean (p=2) [eval_models, top-10]",ur,6,1.0,1.0,1.0,0.7694,0.8412
+"Extended Boolean (p=2) [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"Extended Boolean (p=2) [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"Extended Boolean (p=2) [eval_models, top-10]",vocab,7,0.2857,0.8571,0.5119,0.2224,0.2563
+"Term overlap [eval_models, top-10]",all,79,0.7468,0.8481,0.7918,0.6452,0.6524
+"Term overlap [eval_models, top-10]",en,40,0.95,1.0,0.9688,0.8309,0.8458
+"Term overlap [eval_models, top-10]",ru,17,0.7059,0.8235,0.7778,0.6445,0.6164
+"Term overlap [eval_models, top-10]",ur,6,0.8333,1.0,0.9167,0.7456,0.7619
+"Term overlap [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"Term overlap [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"Term overlap [eval_models, top-10]",vocab,7,0.4286,0.8571,0.5833,0.276,0.2871
+"Fuzzy (AND) [eval_models, top-10]",all,79,0.6962,0.7848,0.7366,0.433,0.5322
+"Fuzzy (AND) [eval_models, top-10]",en,40,0.9,0.925,0.9125,0.6233,0.728
+"Fuzzy (AND) [eval_models, top-10]",ru,17,0.6471,0.7059,0.683,0.2869,0.4244
+"Fuzzy (AND) [eval_models, top-10]",ur,6,0.8333,1.0,0.9167,0.4115,0.5443
+"Fuzzy (AND) [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"Fuzzy (AND) [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"Fuzzy (AND) [eval_models, top-10]",vocab,7,0.2857,0.8571,0.5119,0.2224,0.2563
+"BIM [eval_models, top-10]",all,79,0.7595,0.8481,0.8015,0.6751,0.6854
+"BIM [eval_models, top-10]",en,40,0.95,1.0,0.975,0.8849,0.888
+"BIM [eval_models, top-10]",ru,17,0.7647,0.8235,0.808,0.6592,0.6561
+"BIM [eval_models, top-10]",ur,6,0.8333,1.0,0.9167,0.779,0.8335
+"BIM [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"BIM [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"BIM [eval_models, top-10]",vocab,7,0.4286,0.8571,0.5833,0.2403,0.2605
+"Non-overlapped lists [eval_models, top-10]",all,79,0.7595,0.8608,0.8031,0.6719,0.6808
+"Non-overlapped lists [eval_models, top-10]",en,40,0.95,1.0,0.975,0.8787,0.8778
+"Non-overlapped lists [eval_models, top-10]",ru,17,0.7647,0.8824,0.8154,0.6592,0.6589
+"Non-overlapped lists [eval_models, top-10]",ur,6,0.8333,1.0,0.9167,0.779,0.8335
+"Non-overlapped lists [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"Non-overlapped lists [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"Non-overlapped lists [eval_models, top-10]",vocab,7,0.4286,0.8571,0.5833,0.2403,0.2605
+"VSM cosine [eval_models, top-10]",all,79,0.7342,0.8481,0.7799,0.6787,0.686
+"VSM cosine [eval_models, top-10]",en,40,0.9,1.0,0.9321,0.8798,0.8729
+"VSM cosine [eval_models, top-10]",ru,17,0.7647,0.8824,0.8196,0.6911,0.702
+"VSM cosine [eval_models, top-10]",ur,6,0.8333,1.0,0.9167,0.7694,0.8096
+"VSM cosine [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"VSM cosine [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"VSM cosine [eval_models, top-10]",vocab,7,0.4286,0.7143,0.5561,0.2403,0.2623
+"GVSM [eval_models, top-10]",all,79,0.7342,0.8481,0.7869,0.747,0.7298
+"GVSM [eval_models, top-10]",en,40,0.9,1.0,0.9437,0.8881,0.8927
+"GVSM [eval_models, top-10]",ru,17,0.7647,0.8824,0.8235,0.8127,0.7562
+"GVSM [eval_models, top-10]",ur,6,0.8333,1.0,0.9167,0.9111,0.8809
+"GVSM [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.175,0.1909
+"GVSM [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"GVSM [eval_models, top-10]",vocab,7,0.4286,0.7143,0.5595,0.476,0.407
+"Fuzzy (OR) [eval_models, top-10]",all,79,0.5823,0.8481,0.6955,0.6574,0.6226
+"Fuzzy (OR) [eval_models, top-10]",en,40,0.725,0.975,0.8333,0.8509,0.7977
+"Fuzzy (OR) [eval_models, top-10]",ru,17,0.6471,0.8824,0.7516,0.6676,0.6289
+"Fuzzy (OR) [eval_models, top-10]",ur,6,0.5,1.0,0.7083,0.7694,0.7028
+"Fuzzy (OR) [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"Fuzzy (OR) [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"Fuzzy (OR) [eval_models, top-10]",vocab,7,0.2857,0.8571,0.5119,0.2224,0.2457
+"LSI (k=50) [eval_models, top-10]",all,79,0.7595,0.8354,0.794,0.7484,0.7302
+"LSI (k=50) [eval_models, top-10]",en,40,0.925,0.975,0.9542,0.8844,0.8885
+"LSI (k=50) [eval_models, top-10]",ru,17,0.8235,0.8824,0.8431,0.801,0.7518
+"LSI (k=50) [eval_models, top-10]",ur,6,0.8333,1.0,0.9167,0.9444,0.8951
+"LSI (k=50) [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.125,0.1602
+"LSI (k=50) [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"LSI (k=50) [eval_models, top-10]",vocab,7,0.4286,0.7143,0.5323,0.5485,0.4565
+"TF-IDF sum [eval_models, top-10]",all,79,0.6076,0.8481,0.7159,0.6662,0.6448
+"TF-IDF sum [eval_models, top-10]",en,40,0.775,0.975,0.8635,0.8517,0.8168
+"TF-IDF sum [eval_models, top-10]",ru,17,0.6471,0.8824,0.7706,0.6911,0.6772
+"TF-IDF sum [eval_models, top-10]",ur,6,0.5,1.0,0.7222,0.7694,0.7047
+"TF-IDF sum [eval_models, top-10]",typo,5,0.2,0.2,0.2,0.075,0.1298
+"TF-IDF sum [eval_models, top-10]",prefix,4,0.0,0.0,0.0,0.0,0.0
+"TF-IDF sum [eval_models, top-10]",vocab,7,0.2857,0.8571,0.5119,0.2607,0.2677
+Translit+BM25,all,79,0.7722,0.8987,0.8215,0.6473,0.6903
+Translit+BM25,en,40,0.875,1.0,0.9196,0.7823,0.8191
+Translit+BM25,ru,17,0.6471,0.8235,0.7275,0.5955,0.6
+Translit+BM25,ur,6,1.0,1.0,1.0,0.754,0.8712
+Translit+BM25,typo,5,1.0,1.0,1.0,0.6493,0.7972
+Translit+BM25,prefix,4,0.25,0.25,0.25,0.125,0.21
+Translit+BM25,vocab,7,0.4286,0.7143,0.5357,0.2071,0.2169
+Char n-gram TF-IDF,all,79,0.8481,0.962,0.8969,0.7848,0.7882
+Char n-gram TF-IDF,en,40,0.9,0.975,0.9354,0.8597,0.8633
+Char n-gram TF-IDF,ru,17,0.8235,0.9412,0.8652,0.7823,0.7602
+Char n-gram TF-IDF,ur,6,1.0,1.0,1.0,0.8667,0.845
+Char n-gram TF-IDF,typo,5,1.0,1.0,1.0,0.7393,0.8248
+Char n-gram TF-IDF,prefix,4,1.0,1.0,1.0,0.7679,0.8853
+Char n-gram TF-IDF,vocab,7,0.2857,0.8571,0.5323,0.3347,0.2967
+MiniLM-L12 (multilingual),all,79,0.7342,0.8608,0.8,0.72,0.6977
+MiniLM-L12 (multilingual),en,40,0.925,1.0,0.9625,0.9353,0.9032
+MiniLM-L12 (multilingual),ru,17,0.5882,0.7647,0.6667,0.4772,0.4731
+MiniLM-L12 (multilingual),ur,6,1.0,1.0,1.0,0.7762,0.8269
+MiniLM-L12 (multilingual),typo,5,0.2,0.4,0.32,0.325,0.28
+MiniLM-L12 (multilingual),prefix,4,0.0,0.25,0.192,0.3482,0.2246
+MiniLM-L12 (multilingual),vocab,7,0.5714,0.8571,0.7143,0.5255,0.527
+mE5-small,all,79,0.8228,0.962,0.8886,0.7719,0.7701
+mE5-small,en,40,0.9,1.0,0.9458,0.8583,0.8628
+mE5-small,ru,17,0.7647,0.8824,0.8256,0.6625,0.6674
+mE5-small,ur,6,1.0,1.0,1.0,0.8667,0.8845
+mE5-small,typo,5,0.8,1.0,0.9,0.6079,0.6489
+mE5-small,prefix,4,0.25,1.0,0.5833,0.7589,0.5892
+mE5-small,vocab,7,0.7143,0.8571,0.7857,0.5867,0.5815
+Hybrid RRF: FieldBM25(app)+mE5-small,all,79,0.8861,0.9873,0.9255,0.8205,0.8227
+Hybrid RRF: FieldBM25(app)+mE5-small,en,40,0.95,1.0,0.975,0.891,0.8996
+Hybrid RRF: FieldBM25(app)+mE5-small,ru,17,0.7647,0.9412,0.8255,0.7361,0.6983
+Hybrid RRF: FieldBM25(app)+mE5-small,ur,6,1.0,1.0,1.0,0.9,0.9172
+Hybrid RRF: FieldBM25(app)+mE5-small,typo,5,1.0,1.0,1.0,0.7679,0.8516
+Hybrid RRF: FieldBM25(app)+mE5-small,prefix,4,1.0,1.0,1.0,0.8304,0.8982
+Hybrid RRF: FieldBM25(app)+mE5-small,vocab,7,0.5714,1.0,0.7262,0.5867,0.5403
+Hybrid RRF: Translit+BM25+mE5-small,all,79,0.8861,0.9494,0.9142,0.7708,0.7873
+Hybrid RRF: Translit+BM25+mE5-small,en,40,0.95,1.0,0.975,0.858,0.8799
+Hybrid RRF: Translit+BM25+mE5-small,ru,17,0.8824,0.9412,0.9015,0.6975,0.7254
+Hybrid RRF: Translit+BM25+mE5-small,ur,6,1.0,1.0,1.0,0.754,0.8786
+Hybrid RRF: Translit+BM25+mE5-small,typo,5,1.0,1.0,1.0,0.7679,0.8482
+Hybrid RRF: Translit+BM25+mE5-small,prefix,4,0.25,0.5,0.3899,0.7589,0.4682
+Hybrid RRF: Translit+BM25+mE5-small,vocab,7,0.7143,0.8571,0.7619,0.4745,0.4684
+Hybrid RRF: FieldBM25(app)+MiniLM,all,79,0.9114,0.9873,0.9403,0.8153,0.831
+Hybrid RRF: FieldBM25(app)+MiniLM,en,40,0.975,1.0,0.9875,0.9213,0.9313
+Hybrid RRF: FieldBM25(app)+MiniLM,ru,17,0.8235,0.9412,0.8676,0.6807,0.6655
+Hybrid RRF: FieldBM25(app)+MiniLM,ur,6,1.0,1.0,1.0,0.9,0.9024
+Hybrid RRF: FieldBM25(app)+MiniLM,typo,5,1.0,1.0,1.0,0.7143,0.8423
+Hybrid RRF: FieldBM25(app)+MiniLM,prefix,4,1.0,1.0,1.0,0.7679,0.889
+Hybrid RRF: FieldBM25(app)+MiniLM,vocab,7,0.5714,1.0,0.719,0.5638,0.5579

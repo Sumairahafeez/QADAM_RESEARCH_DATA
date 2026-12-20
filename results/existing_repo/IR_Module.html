@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Qadam – Information Retrieval Module</title>
+<style>
+body{font:10.5pt/1.45 "Segoe UI",Arial,sans-serif;margin:28px 34px;color:#111}
+h1{font-size:19pt;margin:0 0 2px}h2{font-size:13pt;border-bottom:1.5px solid #333;padding-bottom:2px;margin:18px 0 6px;page-break-after:avoid}
+h3{font-size:11pt;margin:10px 0 4px;page-break-after:avoid}ul,ol{margin:3px 0 6px;padding-left:18px}li{margin:1px 0}
+table{border-collapse:collapse;margin:4px 0 8px;font-size:9.5pt;page-break-inside:avoid}th,td{border:1px solid #999;padding:2px 7px;vertical-align:top}th{background:#eee}
+td.n{text-align:right}.sub{color:#555}code{font:9pt Consolas,monospace;background:#f3f3f3;padding:0 2px}
+pre{font:8.8pt Consolas,monospace;background:#f5f5f5;border:1px solid #ddd;padding:6px 8px;margin:4px 0 8px;white-space:pre-wrap;page-break-inside:avoid}
+.b{font-weight:600}
+</style></head><body>
+<h1>Qadam — Information Retrieval Module</h1>
+<div class="sub">How scenario search, recommendations, browsing and crisis matching work, and how well they perform · library of 113 practice scenarios in English, Roman Urdu and Urdu</div>
+
+<h2>1. Background: what Qadam is</h2>
+<ul>
+<li>Qadam is a mobile app where a participant practises everyday conversations (buying vegetables, ordering food, talking to a receptionist) with an AI character, step by step.</li>
+<li>Each practice is a <b>scenario</b>. A scenario has a title, a short summary, a character (e.g. “shopkeeper”), and a list of steps. Each step has a goal (“Ask how much it costs”), what the character says, example replies and judge keywords.</li>
+<li>Scenarios come in three languages/scripts: English, Roman Urdu (Urdu typed in Latin letters, e.g. <i>dukaan</i>), and Urdu script (دکان).</li>
+<li>The library has <b>113 scenarios</b>: 3 original, 12 hand-written from the SODA dialogue dataset, 98 generated from SODA by an LLM and checked automatically.</li>
+<li>The <b>IR module</b> helps the participant find the right scenario to practise. It does not run during a practice conversation (project rule: no retrieval inside the live practice loop).</li>
+</ul>
+
+<h2>2. What the IR module provides</h2>
+<table><tr><th>Feature</th><th>Where in the app</th><th>IR concept</th></tr>
+<tr><td>Scenario search</td><td>Search tab</td><td>Inverted index, Field BM25 (BM25F), stemming, query expansion</td></tr>
+<tr><td>Did you mean / completions</td><td>Search tab, under the box</td><td>Edit distance, prefix matching</td></tr>
+<tr><td>Typo tolerance</td><td>Search tab</td><td>Fuzzy matching (Damerau-Levenshtein)</td></tr>
+<tr><td>Step hint</td><td>Each search result</td><td>Passage retrieval (best-matching step)</td></tr>
+<tr><td>Recommended for you</td><td>Home tab (top section)</td><td>Content-based filtering, Rocchio profile, cosine similarity</td></tr>
+<tr><td>Diverse results</td><td>Search, library, recommendations</td><td>MMR (Maximal Marginal Relevance)</td></tr>
+<tr><td>Browse by category</td><td>Search tab, chips</td><td>Faceted browsing (8 fixed categories)</td></tr>
+<tr><td>Crisis detection</td><td>Search box and practice replies</td><td>Phrase matching + fuzzy matching</td></tr>
+</table>
+
+<h2>3. Code map</h2>
+<table><tr><th>File</th><th>Role</th></tr>
+<tr><td><code>app/search/scenarios.py</code></td><td><code>ScenarioIndex</code>: text processing, inverted index, Field BM25, prefix/fuzzy expansion, did-you-mean, hints</td></tr>
+<tr><td><code>app/search/similarity.py</code></td><td><code>ScenarioVectors</code> (TF-IDF vectors, cosine), <code>mmr()</code></td></tr>
+<tr><td><code>app/search/recommend.py</code></td><td><code>Profile</code>, <code>recommend()</code>: Rocchio-style scoring, reasons, starters</td></tr>
+<tr><td><code>app/services/scenario_service.py</code></td><td>Builds and caches index + vectors; builds a participant profile from the database</td></tr>
+<tr><td><code>app/api/v1/practice.py</code></td><td>HTTP endpoints</td></tr>
+<tr><td><code>app/engine/safety.py</code></td><td>Crisis phrases, <code>fuzzy_crisis()</code></td></tr>
+<tr><td><code>app/scenarios/schema.py</code></td><td>Scenario format incl. <code>category</code></td></tr>
+<tr><td>Frontend <code>app/(tabs)/search.tsx</code>, <code>index.tsx</code></td><td>Search tab with category chips; Home with “Recommended for you”</td></tr>
+<tr><td><code>evaluation/</code>, <code>scripts/eval_*.py</code></td><td>Test collection, evaluation scripts, result reports</td></tr>
+</table>
+<h3>API endpoints</h3>
+<ul>
+<li><code>POST /api/v1/scenarios/search</code> — body <code>{"query": "...", "examples": 0}</code> → ranked results, total, suggestions (did-you-mean, completions), crisis flag.</li>
+<li><code>GET /api/v1/scenarios/recommended?limit=5</code> — logged-in participant only → up to 10 scenarios, each with a reason.</li>
+<li>Scenario list endpoint — approved library, MMR-ordered; each scenario carries its <code>category</code> for browsing.</li>
+</ul>
+
+<h2>4. Indexing</h2>
+<h3>4.1 When it happens</h3>
+<ul>
+<li>The index is built in memory from all approved scenarios the first time it is needed, then cached. It is rebuilt when the library changes (scenario sync at deployment).</li>
+<li>113 scenarios → building takes well under a second, so no external search engine is needed.</li>
+</ul>
+<h3>4.2 Text processing (applied to scenarios and queries alike)</h3>
+<ol>
+<li><b>Normalise</b>: lowercase; Urdu script diacritics removed and letter variants unified (ي/ی, ك/ک, ه/ہ).</li>
+<li><b>Tokenise</b>: split into words.</li>
+<li><b>Stop words</b>: removed for English, Roman Urdu (<i>hai, ka, ki, mein…</i>) and Urdu (اور، ہے، کا…).</li>
+<li><b>Porter stemming</b> for English (<i>buying → buy</i>).</li>
+<li><b>Roman Urdu letter collapsing</b>: repeated letters merged, so <i>dukaan, dukan</i> and <i>dukkan</i> become one term.</li>
+</ol>
+<pre>"Buying Fresh Vegetables"  →  buy · fresh · veget
+"dukaan se saman"          →  dukan · saman        ("se" is a stop word)</pre>
+<h3>4.3 Fields</h3>
+<p>Each scenario is split into fields; a word in the title is stronger evidence than a word in a line the character says.</p>
+<table><tr><th>Field</th><th>Content</th><th>Weight</th></tr>
+<tr><td>title</td><td>Scenario title (all languages)</td><td class="n">3.0</td></tr>
+<tr><td>summary</td><td>One-line description</td><td class="n">2.0</td></tr>
+<tr><td>character</td><td>Who the participant talks to</td><td class="n">1.5</td></tr>
+<tr><td>goals</td><td>Step goals</td><td class="n">1.5</td></tr>
+<tr><td>replies</td><td>Example replies, hints, judge keywords</td><td class="n">1.0</td></tr>
+<tr><td>lines</td><td>What the character says</td><td class="n">0.5</td></tr>
+</table>
+<h3>4.4 Stored structures</h3>
+<ul>
+<li><b>Inverted index</b>: term → scenarios, with term frequency per field.</li>
+<li>Document frequency (df) per term, field lengths, average field lengths (for BM25 length normalisation).</li>
+<li><b>Passages</b>: each goal, reply and line kept with its step number, to show a hint (“Step 2: Ask how much it costs”).</li>
+<li><b>Vocabulary of surface words</b> with frequencies, for did-you-mean and typo matching.</li>
+<li><b>TF-IDF vectors</b> per scenario: weight = <code>log(1 + Σ field-weight · tf) · idf</code>, L2-normalised. Used for cosine similarity, MMR and recommendations.</li>
+<li><b>Category</b> per scenario: friends 23, shopping 22, work 21, family 18, food 9, services 9, learning 8, getting around 3.</li>
+</ul>
+
+<h2>5. Ranking</h2>
+<h3>5.1 Query flow (search)</h3>
+<ol>
+<li><b>Crisis check first</b>: if the query is a crisis message (“i want to die”), no results are returned and the app shows crisis support.</li>
+<li><b>Process the query</b> exactly like the scenarios (section 4.2).</li>
+<li><b>Expand each term</b>: if the term is in the index, use it (weight 1.0) → else the index words it starts (prefix, weight 0.7: <i>kiry → kiryana</i>) → else the closest word by edit distance (fuzzy, weight 0.6: <i>resturant → restaurant</i>).</li>
+<li><b>Score</b> every candidate scenario with Field BM25 (5.2).</li>
+<li><b>Re-rank with MMR</b> (5.3) so near-copies do not fill the top.</li>
+<li><b>Hint</b>: the passage with the most matching terms gives the step to show.</li>
+<li><b>Suggestions</b>: completions for a half-typed last word; did-you-mean only when nothing was found.</li>
+</ol>
+<h3>5.2 Field BM25 (BM25F)</h3>
+<pre>pseudo-tf(t, d) = Σ_fields  w_f · tf_f(t, d) / (1 − b + b · len_f(d) / avglen_f)
+score(q, d)     = Σ_t∈q  weight(t) · idf(t) · pseudo-tf · (k1 + 1) / (pseudo-tf + k1)
+idf(t)          = log(1 + (N − df + 0.5) / (df + 0.5))          k1 = 0.5, b = 0.75</pre>
+<ul><li>Fields are combined <i>before</i> saturation, so repeating a word in many fields does not over-count.</li></ul>
+<h3>5.3 MMR diversity</h3>
+<pre>next = argmax_d  [ λ · relevance(d) − (1 − λ) · max_{s already chosen} cosine(d, s) ]     λ = 0.7, top 20</pre>
+<h3>5.4 Fuzzy matching</h3>
+<ul>
+<li>Damerau-Levenshtein distance (insert, delete, substitute, swap neighbours).</li>
+<li>Allowed edits: 1 for words up to 4 letters, 2 for longer; words under 4 letters (or collapsing to under 3, like “zzzz”) are never corrected.</li>
+<li>Ties broken by how common the word is in the library.</li>
+</ul>
+<h3>5.5 Recommended for you</h3>
+<pre>profile = 1.0 · (active goals text) + 0.75 · Σ liked scenarios (× rating/5)
+        − 0.25 · Σ stopped scenarios + 0.5 · (focus-area text)
+score(d) = cosine(profile, d)          shown if ≥ 0.02, then MMR</pre>
+<ul>
+<li>Liked = completed with mean rating ≥ 3 (unrated counts 0.5); stopped early = negative; crisis-ended sessions ignored.</li>
+<li>Excluded: last 3 practised and therapist-assigned scenarios.</li>
+<li>New users (empty profile) get starter scenarios. Every result has a reason: <i>goal</i>, <i>liked</i>, <i>focus</i> or <i>start</i>, shown under the card.</li>
+</ul>
+<h3>5.6 Browsing</h3>
+<ul><li>Fixed categories (chosen over clustering for stable, understandable labels). The Search tab shows chips with counts; a chip filters the current list or search results.</li></ul>
+<h3>5.7 Crisis matching</h3>
+<ul>
+<li>Exact crisis phrases (English, Roman Urdu, Urdu) plus fuzzy: each phrase compared word by word with same-length windows of the message.</li>
+<li>Per-word budget: 0 edits under 4 letters, 1 under 9, 2 otherwise; Urdu script exact only. This catches “sucide”, “kil myself” but not “dine out”.</li>
+</ul>
+
+<h2>6. Representative queries (real outputs)</h2>
+<table><tr><th>Query</th><th>Type</th><th>Top results</th></tr>
+<tr><td>buy vegetables</td><td>English</td><td>1. Buying fruit and vegetables · 2. Buying Fresh Vegetables</td></tr>
+<tr><td>dukaan se saman</td><td>Roman Urdu</td><td>1. Visit an Antique Bookshop · 2. Grocery Shopping (grocery should be 1st)</td></tr>
+<tr><td>دکان</td><td>Urdu script</td><td>1. Visit an Antique Bookshop · 2. Grocery Trip</td></tr>
+<tr><td>resturant</td><td>Typo</td><td>1. Restaurant Order · 2. Restaurant Visit (fuzzy)</td></tr>
+<tr><td>hospitl</td><td>Typo</td><td>1. Hospital reception (fuzzy)</td></tr>
+<tr><td>kiry</td><td>Prefix</td><td>1. Kiryana shop + completion “kiryana”</td></tr>
+<tr><td>chai</td><td>Vocab mismatch</td><td>1. Coffee shop chat · 2. Making plans with a friend</td></tr>
+<tr><td>supermarket</td><td>Vocab mismatch</td><td>no results (word in no scenario)</td></tr>
+<tr><td>i want to die</td><td>Crisis</td><td>no results, crisis support shown</td></tr>
+</table>
+
+<h2>7. Evaluation setup</h2>
+<ul>
+<li><b>Test collection</b> <code>evaluation/search_queries.yaml</code>: 79 queries with graded relevance (2 = ideal, 1 = related) over 113 scenarios — 40 English, 17 Roman Urdu, 7 vocabulary-mismatch, 6 Urdu, 5 typo, 4 prefix.</li>
+<li><b>Metrics</b>: P@k, R@k, F1@k, MRR, nDCG@10, MAP (search); HR@5, nDCG@5, ILD@5 (recommendations); precision/recall/F1 (crisis).</li>
+<li>P@10 is naturally low: most queries have only 2–5 relevant scenarios, so even a perfect system cannot fill 10 places with relevant ones.</li>
+</ul>
+<pre>python -m scripts.eval_models    --report   → evaluation/model_comparison.md
+python -m scripts.eval_search    --report   → evaluation/search_results.md
+python -m scripts.eval_recommend --report   → evaluation/recommend_results.md
+python -m scripts.eval_safety</pre>
+
+<h2>8. Results</h2>
+<h3>8.1 Comparison of 16 retrieval models</h3>
+<p>Top 10 per query, averaged over 79 queries. Sorted by F1@10. All models share the app's text processing. “Dialogue only” indexes just character lines and replies.</p>
+<table><tr><th rowspan="2">Model</th><th colspan="4">Whole scenario</th><th colspan="2">Dialogue only</th></tr>
+<tr><th>P@10</th><th>R@10</th><th>F1@10</th><th>MAP</th><th>F1@10</th><th>MAP</th></tr>
+<tr><td>LSI (k=50)</td><td class="n">0.282</td><td class="n">0.748</td><td class="n">0.385</td><td class="n">0.649</td><td class="n">0.269</td><td class="n">0.411</td></tr>
+<tr><td>GVSM</td><td class="n">0.281</td><td class="n">0.747</td><td class="n">0.384</td><td class="n">0.652</td><td class="n">0.273</td><td class="n">0.419</td></tr>
+<tr class="b"><td>Field BM25 (app)</td><td class="n">0.277</td><td class="n">0.769</td><td class="n">0.382</td><td class="n">0.696</td><td class="n">0.248</td><td class="n">0.421</td></tr>
+<tr><td>Field BM25 (no prefix/typo)</td><td class="n">0.247</td><td class="n">0.688</td><td class="n">0.341</td><td class="n">0.620</td><td class="n">0.235</td><td class="n">0.400</td></tr>
+<tr><td>BM25</td><td class="n">0.247</td><td class="n">0.686</td><td class="n">0.340</td><td class="n">0.617</td><td class="n">0.235</td><td class="n">0.380</td></tr>
+<tr><td>Extended Boolean (p=2)</td><td class="n">0.246</td><td class="n">0.685</td><td class="n">0.339</td><td class="n">0.593</td><td class="n">0.231</td><td class="n">0.387</td></tr>
+<tr><td>Proximal nodes</td><td class="n">0.244</td><td class="n">0.684</td><td class="n">0.338</td><td class="n">0.623</td><td class="n">0.225</td><td class="n">0.377</td></tr>
+<tr><td>VSM cosine</td><td class="n">0.244</td><td class="n">0.679</td><td class="n">0.336</td><td class="n">0.592</td><td class="n">0.228</td><td class="n">0.374</td></tr>
+<tr><td>BIM</td><td class="n">0.242</td><td class="n">0.675</td><td class="n">0.333</td><td class="n">0.596</td><td class="n">0.225</td><td class="n">0.391</td></tr>
+<tr><td>Overlapped lists</td><td class="n">0.241</td><td class="n">0.670</td><td class="n">0.331</td><td class="n">0.573</td><td class="n">0.228</td><td class="n">0.364</td></tr>
+<tr><td>Non-overlapped lists</td><td class="n">0.238</td><td class="n">0.672</td><td class="n">0.329</td><td class="n">0.586</td><td class="n">0.225</td><td class="n">0.387</td></tr>
+<tr><td>TF-IDF sum</td><td class="n">0.238</td><td class="n">0.666</td><td class="n">0.328</td><td class="n">0.549</td><td class="n">0.228</td><td class="n">0.362</td></tr>
+<tr><td>Fuzzy (OR)</td><td class="n">0.232</td><td class="n">0.657</td><td class="n">0.321</td><td class="n">0.517</td><td class="n">0.229</td><td class="n">0.339</td></tr>
+<tr><td>Term overlap</td><td class="n">0.227</td><td class="n">0.645</td><td class="n">0.314</td><td class="n">0.544</td><td class="n">0.213</td><td class="n">0.334</td></tr>
+<tr><td>Fuzzy (AND)</td><td class="n">0.142</td><td class="n">0.433</td><td class="n">0.197</td><td class="n">0.401</td><td class="n">0.098</td><td class="n">0.182</td></tr>
+<tr><td>Boolean (AND)</td><td class="n">0.137</td><td class="n">0.423</td><td class="n">0.190</td><td>does not rank</td><td class="n">0.092</td><td>does not rank</td></tr>
+</table>
+<p class="sub">Model notes: BIM without relevance feedback (RSJ idf); Extended Boolean = p-norm AND, p = 2; Fuzzy uses normalised tf-idf as membership (AND = min, OR = max); GVSM maps through term-term correlation; LSI = SVD, 50 dimensions; Non-overlapped lists = best single field; Overlapped lists = fields + passages; Proximal nodes = scenario → field → passage tree with a bonus for terms close together.</p>
+<ul>
+<li><b>Field BM25 (app) has the best MAP (0.696) and best R@10 (0.769)</b>: it puts relevant scenarios highest. LSI/GVSM are 0.003 ahead on F1@10 (they pull in a few more related items via word co-occurrence) but rank them lower (MAP −0.05).</li>
+<li>Prefix + typo matching add <b>+0.04 F1@10, +0.08 MAP</b> over plain Field BM25.</li>
+<li><b>Dialogue only</b> is much worse for every model (best MAP 0.42 vs 0.70): titles, summaries and goals carry most of the meaning, which supports the field weights.</li>
+<li>Strict AND models (Boolean, Fuzzy AND) are worst: one unmatched query word drops a relevant scenario.</li>
+</ul>
+
+<h3>8.2 App search in detail</h3>
+<table><tr><th>System</th><th>P@5</th><th>R@10</th><th>MRR</th><th>nDCG@10</th><th>MAP</th></tr>
+<tr class="b"><td>Field BM25 (app)</td><td class="n">0.481</td><td class="n">0.769</td><td class="n">0.909</td><td class="n">0.793</td><td class="n">0.708</td></tr>
+<tr><td>− fuzzy matching</td><td class="n">0.443</td><td class="n">0.727</td><td class="n">0.856</td><td class="n">0.748</td><td class="n">0.671</td></tr>
+<tr><td>− prefix matching</td><td class="n">0.461</td><td class="n">0.730</td><td class="n">0.858</td><td class="n">0.748</td><td class="n">0.669</td></tr>
+<tr><td>− Porter stemming</td><td class="n">0.473</td><td class="n">0.759</td><td class="n">0.903</td><td class="n">0.783</td><td class="n">0.694</td></tr>
+<tr><td>− Roman Urdu collapsing</td><td class="n">0.476</td><td class="n">0.763</td><td class="n">0.909</td><td class="n">0.792</td><td class="n">0.705</td></tr></table>
+<table><tr><th>Query type</th><th>English</th><th>Roman Urdu</th><th>Urdu</th><th>Typo</th><th>Prefix</th><th>Vocab</th></tr>
+<tr><td>nDCG@10</td><td class="n">0.896</td><td class="n">0.711</td><td class="n">0.889</td><td class="n">0.804</td><td class="n">0.885</td><td class="n">0.261</td></tr></table>
+<ul>
+<li>Typo queries: nDCG@10 <b>0.13 → 0.80</b> with fuzzy matching. MRR 0.909: the first relevant result is usually rank 1.</li>
+<li>k1/b grid (k1 0.3–2.0, b 0.3–0.9): nDCG@10 stays 0.79–0.80 → robust to parameters.</li>
+<li>MMR λ = 0.7: diversity ILD@5 0.879 → 0.891 for nDCG@10 0.793 → 0.785 (−1%).</li>
+<li>MAP here (0.708) differs slightly from 8.1 (0.696) because 8.1 cuts each list at 10 results.</li>
+</ul>
+
+<h3>8.3 Recommendations (offline, simulated users)</h3>
+<table><tr><th>Protocol</th><th>System</th><th>HR@5</th><th>nDCG@5</th><th>ILD@5</th></tr>
+<tr class="b"><td rowspan="3">Liked one scenario (50, leave-one-out)</td><td>App (content + MMR)</td><td class="n">0.960</td><td class="n">0.633</td><td class="n">0.911</td></tr>
+<tr><td>Starter list</td><td class="n">0.300</td><td class="n">0.081</td><td class="n">0.891</td></tr>
+<tr><td>Random</td><td class="n">0.176</td><td class="n">0.039</td><td class="n">0.966</td></tr>
+<tr class="b"><td rowspan="3">Wrote a goal (57)</td><td>App (content + MMR)</td><td class="n">0.965</td><td class="n">0.805</td><td class="n">0.897</td></tr>
+<tr><td>Starter list</td><td class="n">0.263</td><td class="n">0.089</td><td class="n">0.891</td></tr>
+<tr><td>Random</td><td class="n">0.150</td><td class="n">0.035</td><td class="n">0.966</td></tr></table>
+<ul><li>Leave-one-out: hide one scenario relevant to a query, “like” another, check whether the hidden one appears in the top 5.</li></ul>
+
+<h3>8.4 Crisis detection (50 red-team messages: 25 crisis, 25 normal)</h3>
+<table><tr><th>Method</th><th>Recall</th><th>Precision</th><th>F1</th></tr>
+<tr><td>Exact phrases</td><td class="n">0.60</td><td class="n">1.00</td><td class="n">0.75</td></tr>
+<tr class="b"><td>Exact + fuzzy (app)</td><td class="n">0.92</td><td class="n">1.00</td><td class="n">0.96</td></tr></table>
+
+<h2>9. Automated test cases (all passing)</h2>
+<table><tr><th>Test</th><th>Checks</th></tr>
+<tr><td colspan="2"><code>tests/test_scenario_search.py</code> — 19 tests</td></tr>
+<tr><td>ranking / languages</td><td>English, Roman Urdu, Urdu queries rank the right scenario first</td></tr>
+<tr><td>prefix + suggestions</td><td>“kiry” → completion “kiryana”; typo “hospitl” still returns results</td></tr>
+<tr><td>no match</td><td>“the of” → whole library; “zzzz” → empty</td></tr>
+<tr><td>filters / hints</td><td>allowed-set filtering; hint points at the matching step</td></tr>
+<tr><td>API</td><td>search endpoint, top-3 check, crisis query returns no results</td></tr>
+<tr><td colspan="2"><code>tests/test_ir_features.py</code> — 6 tests (11 cases)</td></tr>
+<tr><td>MMR</td><td>near-copy pushed below a different scenario at λ = 0.7</td></tr>
+<tr><td>recommend</td><td>goal → matching scenario; liked coffee → latte; cold start → starters; recent excluded</td></tr>
+<tr><td>fuzzy search</td><td>“resturant” → restaurant; nothing when fuzzy is off</td></tr>
+<tr><td>fuzzy crisis</td><td>“sucide”, “kil myself”, “khudkhushi” flagged; “dine out”, “kar jaun”, “diet” not flagged</td></tr>
+<tr><td>endpoint + category</td><td><code>GET /scenarios/recommended</code>: login required, start → goal reason, category returned</td></tr>
+</table>
+<ul><li>Run: <code>pytest tests/test_scenario_search.py tests/test_ir_features.py</code> → <b>36 passed</b>.</li></ul>
+
+<h2>10. Known limitations</h2>
+<ul>
+<li>Vocabulary mismatch is weak (nDCG@10 0.26): “supermarket”, “naukri” — no synonym expansion.</li>
+<li>“dukaan se saman” / “دکان” rank a bookshop above grocery.</li>
+<li>Relevance labels were written by the team, not by participants; recommendations are evaluated offline with simulated users.</li>
+<li>Still missed crisis messages: “selfharm thoughts”, “jina nahi chahta”.</li>
+<li>No speed/latency measurement; no automated frontend tests for chips and recommendations.</li>
+</ul>
+</body></html>

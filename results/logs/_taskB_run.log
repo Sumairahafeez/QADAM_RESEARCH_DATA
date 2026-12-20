@@ -1,0 +1,173 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  36%|███▌      | 71/199 [00:00<00:00, 699.77it/s]Loading weights:  71%|███████   | 141/199 [00:00<00:00, 687.83it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 936.55it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  39%|███▊      | 77/199 [00:00<00:00, 762.49it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1017.19it/s]
+[goal+ex / all] indexes built in 68.6s
+  mixed: roman           BM25                                   n= 390    1.5s
+  mixed: roman           BM25F (app)                            n= 390   12.7s
+  mixed: roman           Translit+BM25                          n= 390    0.2s
+  mixed: roman           Char n-gram TF-IDF                     n= 390    1.2s
+  mixed: roman           MiniLM-L12 (multilingual)              n= 390    0.2s
+  mixed: roman           mE5-small                              n= 390    0.2s
+  mixed: roman           Hybrid RRF: BM25F(app)+mE5-small       n= 390   12.9s
+  mixed: roman           Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.4s
+  mixed: roman           Hybrid RRF: BM25F(app)+MiniLM          n= 390   12.8s
+  mixed: urdu            BM25                                   n= 390    1.7s
+  mixed: urdu            BM25F (app)                            n= 390   11.0s
+  mixed: urdu            Translit+BM25                          n= 390    0.2s
+  mixed: urdu            Char n-gram TF-IDF                     n= 390    1.2s
+  mixed: urdu            MiniLM-L12 (multilingual)              n= 390    0.2s
+  mixed: urdu            mE5-small                              n= 390    0.2s
+  mixed: urdu            Hybrid RRF: BM25F(app)+mE5-small       n= 390   11.5s
+  mixed: urdu            Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.4s
+  mixed: urdu            Hybrid RRF: BM25F(app)+MiniLM          n= 390   11.6s
+  mixed: roman-noisy     BM25                                   n= 390    1.2s
+  mixed: roman-noisy     BM25F (app)                            n= 390   33.5s
+  mixed: roman-noisy     Translit+BM25                          n= 390    0.2s
+  mixed: roman-noisy     Char n-gram TF-IDF                     n= 390    1.2s
+  mixed: roman-noisy     MiniLM-L12 (multilingual)              n= 390    0.2s
+  mixed: roman-noisy     mE5-small                              n= 390    0.2s
+  mixed: roman-noisy     Hybrid RRF: BM25F(app)+mE5-small       n= 390   33.4s
+  mixed: roman-noisy     Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.4s
+  mixed: roman-noisy     Hybrid RRF: BM25F(app)+MiniLM          n= 390   32.8s
+[goal+ex / roman] indexes built in 10.6s
+  roman->roman           BM25                                   n= 390    1.5s
+  roman->roman           BM25F (app)                            n= 390    9.3s
+  roman->roman           Translit+BM25                          n= 390    0.2s
+  roman->roman           Char n-gram TF-IDF                     n= 390    0.5s
+  roman->roman           MiniLM-L12 (multilingual)              n= 390    0.1s
+  roman->roman           mE5-small                              n= 390    0.1s
+  roman->roman           Hybrid RRF: BM25F(app)+mE5-small       n= 390    9.4s
+  roman->roman           Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.3s
+  roman->roman           Hybrid RRF: BM25F(app)+MiniLM          n= 390    9.5s
+  urdu->roman            BM25                                   n= 390    0.2s
+  urdu->roman            BM25F (app)                            n= 390   27.6s
+  urdu->roman            Translit+BM25                          n= 390    0.2s
+  urdu->roman            Char n-gram TF-IDF                     n= 390    0.4s
+  urdu->roman            MiniLM-L12 (multilingual)              n= 390    0.1s
+  urdu->roman            mE5-small                              n= 390    0.1s
+  urdu->roman            Hybrid RRF: BM25F(app)+mE5-small       n= 390   27.2s
+  urdu->roman            Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.3s
+  urdu->roman            Hybrid RRF: BM25F(app)+MiniLM          n= 390   27.3s
+  roman-noisy->roman     BM25                                   n= 390    1.1s
+  roman-noisy->roman     BM25F (app)                            n= 390   21.1s
+  roman-noisy->roman     Translit+BM25                          n= 390    0.2s
+  roman-noisy->roman     Char n-gram TF-IDF                     n= 390    0.5s
+  roman-noisy->roman     MiniLM-L12 (multilingual)              n= 390    0.1s
+  roman-noisy->roman     mE5-small                              n= 390    0.1s
+  roman-noisy->roman     Hybrid RRF: BM25F(app)+mE5-small       n= 390   21.4s
+  roman-noisy->roman     Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.3s
+  roman-noisy->roman     Hybrid RRF: BM25F(app)+MiniLM          n= 390   21.4s
+[goal+ex / urdu] indexes built in 10.2s
+  urdu->urdu             BM25                                   n= 390    1.2s
+  urdu->urdu             BM25F (app)                            n= 390    3.6s
+  urdu->urdu             Translit+BM25                          n= 390    0.1s
+  urdu->urdu             Char n-gram TF-IDF                     n= 390    0.3s
+  urdu->urdu             MiniLM-L12 (multilingual)              n= 390    0.1s
+  urdu->urdu             mE5-small                              n= 390    0.1s
+  urdu->urdu             Hybrid RRF: BM25F(app)+mE5-small       n= 390    3.3s
+  urdu->urdu             Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.2s
+  urdu->urdu             Hybrid RRF: BM25F(app)+MiniLM          n= 390    3.3s
+  roman->urdu            BM25                                   n= 390    0.1s
+  roman->urdu            BM25F (app)                            n= 390    8.3s
+  roman->urdu            Translit+BM25                          n= 390    0.1s
+  roman->urdu            Char n-gram TF-IDF                     n= 390    0.3s
+  roman->urdu            MiniLM-L12 (multilingual)              n= 390    0.1s
+  roman->urdu            mE5-small                              n= 390    0.1s
+  roman->urdu            Hybrid RRF: BM25F(app)+mE5-small       n= 390    8.3s
+  roman->urdu            Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.2s
+  roman->urdu            Hybrid RRF: BM25F(app)+MiniLM          n= 390    8.2s
+  roman-noisy->urdu      BM25                                   n= 390    0.2s
+  roman-noisy->urdu      BM25F (app)                            n= 390    8.4s
+  roman-noisy->urdu      Translit+BM25                          n= 390    0.1s
+  roman-noisy->urdu      Char n-gram TF-IDF                     n= 390    0.3s
+  roman-noisy->urdu      MiniLM-L12 (multilingual)              n= 390    0.1s
+  roman-noisy->urdu      mE5-small                              n= 390    0.1s
+  roman-noisy->urdu      Hybrid RRF: BM25F(app)+mE5-small       n= 390    8.6s
+  roman-noisy->urdu      Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.2s
+  roman-noisy->urdu      Hybrid RRF: BM25F(app)+MiniLM          n= 390    9.1s
+[goal / all] indexes built in 15.1s
+  mixed: roman           BM25                                   n= 776    1.5s
+  mixed: roman           BM25F (app)                            n= 776   21.4s
+  mixed: roman           Translit+BM25                          n= 776    0.2s
+  mixed: roman           Char n-gram TF-IDF                     n= 776    1.6s
+  mixed: roman           MiniLM-L12 (multilingual)              n= 776    0.1s
+  mixed: roman           mE5-small                              n= 776    0.1s
+  mixed: roman           Hybrid RRF: BM25F(app)+mE5-small       n= 776   21.5s
+  mixed: roman           Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.4s
+  mixed: roman           Hybrid RRF: BM25F(app)+MiniLM          n= 776   27.5s
+  mixed: urdu            BM25                                   n= 776    2.1s
+  mixed: urdu            BM25F (app)                            n= 776   24.2s
+  mixed: urdu            Translit+BM25                          n= 776    0.3s
+  mixed: urdu            Char n-gram TF-IDF                     n= 776    1.7s
+  mixed: urdu            MiniLM-L12 (multilingual)              n= 776    0.2s
+  mixed: urdu            mE5-small                              n= 776    0.2s
+  mixed: urdu            Hybrid RRF: BM25F(app)+mE5-small       n= 776   24.6s
+  mixed: urdu            Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.5s
+  mixed: urdu            Hybrid RRF: BM25F(app)+MiniLM          n= 776   25.0s
+  mixed: roman-noisy     BM25                                   n= 776    1.5s
+  mixed: roman-noisy     BM25F (app)                            n= 776   36.8s
+  mixed: roman-noisy     Translit+BM25                          n= 776    0.2s
+  mixed: roman-noisy     Char n-gram TF-IDF                     n= 776    1.6s
+  mixed: roman-noisy     MiniLM-L12 (multilingual)              n= 776    0.1s
+  mixed: roman-noisy     mE5-small                              n= 776    0.1s
+  mixed: roman-noisy     Hybrid RRF: BM25F(app)+mE5-small       n= 776   35.9s
+  mixed: roman-noisy     Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.4s
+  mixed: roman-noisy     Hybrid RRF: BM25F(app)+MiniLM          n= 776   36.9s
+[goal / roman] indexes built in 5.6s
+  roman->roman           BM25                                   n= 776    1.3s
+  roman->roman           BM25F (app)                            n= 776   14.6s
+  roman->roman           Translit+BM25                          n= 776    0.2s
+  roman->roman           Char n-gram TF-IDF                     n= 776    0.6s
+  roman->roman           MiniLM-L12 (multilingual)              n= 776    0.1s
+  roman->roman           mE5-small                              n= 776    0.1s
+  roman->roman           Hybrid RRF: BM25F(app)+mE5-small       n= 776   14.2s
+  roman->roman           Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  roman->roman           Hybrid RRF: BM25F(app)+MiniLM          n= 776   14.3s
+  urdu->roman            BM25                                   n= 776    0.2s
+  urdu->roman            BM25F (app)                            n= 776   22.6s
+  urdu->roman            Translit+BM25                          n= 776    0.2s
+  urdu->roman            Char n-gram TF-IDF                     n= 776    0.4s
+  urdu->roman            MiniLM-L12 (multilingual)              n= 776    0.1s
+  urdu->roman            mE5-small                              n= 776    0.1s
+  urdu->roman            Hybrid RRF: BM25F(app)+mE5-small       n= 776   22.3s
+  urdu->roman            Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  urdu->roman            Hybrid RRF: BM25F(app)+MiniLM          n= 776   22.4s
+  roman-noisy->roman     BM25                                   n= 776    1.0s
+  roman-noisy->roman     BM25F (app)                            n= 776   21.6s
+  roman-noisy->roman     Translit+BM25                          n= 776    0.2s
+  roman-noisy->roman     Char n-gram TF-IDF                     n= 776    0.5s
+  roman-noisy->roman     MiniLM-L12 (multilingual)              n= 776    0.1s
+  roman-noisy->roman     mE5-small                              n= 776    0.1s
+  roman-noisy->roman     Hybrid RRF: BM25F(app)+mE5-small       n= 776   21.8s
+  roman-noisy->roman     Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.4s
+  roman-noisy->roman     Hybrid RRF: BM25F(app)+MiniLM          n= 776   22.8s
+[goal / urdu] indexes built in 5.0s
+  urdu->urdu             BM25                                   n= 776    1.5s
+  urdu->urdu             BM25F (app)                            n= 776    6.2s
+  urdu->urdu             Translit+BM25                          n= 776    0.2s
+  urdu->urdu             Char n-gram TF-IDF                     n= 776    0.5s
+  urdu->urdu             MiniLM-L12 (multilingual)              n= 776    0.1s
+  urdu->urdu             mE5-small                              n= 776    0.1s
+  urdu->urdu             Hybrid RRF: BM25F(app)+mE5-small       n= 776    6.3s
+  urdu->urdu             Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  urdu->urdu             Hybrid RRF: BM25F(app)+MiniLM          n= 776    6.3s
+  roman->urdu            BM25                                   n= 776    0.3s
+  roman->urdu            BM25F (app)                            n= 776    9.8s
+  roman->urdu            Translit+BM25                          n= 776    0.2s
+  roman->urdu            Char n-gram TF-IDF                     n= 776    0.4s
+  roman->urdu            MiniLM-L12 (multilingual)              n= 776    0.1s
+  roman->urdu            mE5-small                              n= 776    0.1s
+  roman->urdu            Hybrid RRF: BM25F(app)+mE5-small       n= 776    9.9s
+  roman->urdu            Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  roman->urdu            Hybrid RRF: BM25F(app)+MiniLM          n= 776   10.0s
+  roman-noisy->urdu      BM25                                   n= 776    0.3s
+  roman-noisy->urdu      BM25F (app)                            n= 776   10.4s
+  roman-noisy->urdu      Translit+BM25                          n= 776    0.2s
+  roman-noisy->urdu      Char n-gram TF-IDF                     n= 776    0.4s
+  roman-noisy->urdu      MiniLM-L12 (multilingual)              n= 776    0.1s
+  roman-noisy->urdu      mE5-small                              n= 776    0.1s
+  roman-noisy->urdu      Hybrid RRF: BM25F(app)+mE5-small       n= 776   10.4s
+  roman-noisy->urdu      Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  roman-noisy->urdu      Hybrid RRF: BM25F(app)+MiniLM          n= 776   10.4s
+E:\7th Sem\FYP\research_paper\scripts\embed.py:64: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  "dim": m.get_sentence_embedding_dimension(),
+wrote E:\7th Sem\FYP\research_paper\results\taskB_per_query.csv

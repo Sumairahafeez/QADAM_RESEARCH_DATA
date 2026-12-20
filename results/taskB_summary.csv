@@ -1,0 +1,271 @@
+setting,cell,condition,subset,method,family,n,R@1,R@5,R@10,MRR,R@1_within_scenario
+goal+ex,mixed: roman,mixed-index,all,BM25,Lexical (no transliteration),390,0.3487,0.5205,0.5846,0.4302,0.7487
+goal+ex,mixed: roman,mixed-index,roman-clean,BM25,Lexical (no transliteration),338,0.3491,0.5237,0.5947,0.4322,0.7544
+goal+ex,mixed: roman,mixed-index,all,BM25F (app),Lexical (no transliteration),390,0.3564,0.5359,0.5872,0.4368,0.7513
+goal+ex,mixed: roman,mixed-index,roman-clean,BM25F (app),Lexical (no transliteration),338,0.355,0.5414,0.5947,0.438,0.7574
+goal+ex,mixed: roman,mixed-index,all,Translit+BM25,Transliteration + BM25,390,0.2923,0.459,0.5282,0.3707,0.7103
+goal+ex,mixed: roman,mixed-index,roman-clean,Translit+BM25,Transliteration + BM25,338,0.3018,0.4586,0.5355,0.3762,0.7308
+goal+ex,mixed: roman,mixed-index,all,Char n-gram TF-IDF,Lexical (no transliteration),390,0.3615,0.5436,0.6103,0.4512,0.8051
+goal+ex,mixed: roman,mixed-index,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),338,0.3609,0.5414,0.6183,0.452,0.8077
+goal+ex,mixed: roman,mixed-index,all,MiniLM-L12 (multilingual),Multilingual embedding,390,0.2154,0.3154,0.359,0.2717,0.6744
+goal+ex,mixed: roman,mixed-index,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,338,0.1864,0.287,0.3314,0.2421,0.6479
+goal+ex,mixed: roman,mixed-index,all,mE5-small,Multilingual embedding,390,0.2974,0.4667,0.5513,0.3822,0.8179
+goal+ex,mixed: roman,mixed-index,roman-clean,mE5-small,Multilingual embedding,338,0.287,0.4527,0.5414,0.3708,0.8166
+goal+ex,mixed: roman,mixed-index,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),390,0.3564,0.5333,0.6231,0.4509,0.8513
+goal+ex,mixed: roman,mixed-index,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),338,0.3491,0.5355,0.6302,0.4468,0.8521
+goal+ex,mixed: roman,mixed-index,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),390,0.3538,0.5282,0.5923,0.4385,0.841
+goal+ex,mixed: roman,mixed-index,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),338,0.3432,0.5296,0.5976,0.4325,0.8462
+goal+ex,mixed: roman,mixed-index,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),390,0.2667,0.4359,0.5282,0.3548,0.7795
+goal+ex,mixed: roman,mixed-index,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),338,0.2426,0.4231,0.5207,0.3341,0.7663
+goal+ex,mixed: urdu,mixed-index,all,BM25,Lexical (no transliteration),390,0.3615,0.5205,0.5846,0.4346,0.7538
+goal+ex,mixed: urdu,mixed-index,all,BM25F (app),Lexical (no transliteration),390,0.3615,0.5256,0.5795,0.4376,0.7538
+goal+ex,mixed: urdu,mixed-index,all,Translit+BM25,Transliteration + BM25,390,0.2692,0.441,0.5103,0.3531,0.7128
+goal+ex,mixed: urdu,mixed-index,all,Char n-gram TF-IDF,Lexical (no transliteration),390,0.3487,0.5308,0.5872,0.4335,0.7923
+goal+ex,mixed: urdu,mixed-index,all,MiniLM-L12 (multilingual),Multilingual embedding,390,0.3769,0.5385,0.6205,0.461,0.8667
+goal+ex,mixed: urdu,mixed-index,all,mE5-small,Multilingual embedding,390,0.4154,0.6256,0.6821,0.5093,0.9205
+goal+ex,mixed: urdu,mixed-index,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),390,0.4051,0.5744,0.6513,0.4867,0.8821
+goal+ex,mixed: urdu,mixed-index,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),390,0.3795,0.5359,0.6077,0.4647,0.8538
+goal+ex,mixed: urdu,mixed-index,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),390,0.3974,0.5641,0.641,0.4808,0.8744
+goal+ex,mixed: roman-noisy,mixed-index,all,BM25,Lexical (no transliteration),390,0.3,0.4256,0.4795,0.3608,0.6179
+goal+ex,mixed: roman-noisy,mixed-index,roman-clean,BM25,Lexical (no transliteration),338,0.2988,0.426,0.4882,0.3611,0.6272
+goal+ex,mixed: roman-noisy,mixed-index,all,BM25F (app),Lexical (no transliteration),390,0.3103,0.4923,0.5538,0.3954,0.7513
+goal+ex,mixed: roman-noisy,mixed-index,roman-clean,BM25F (app),Lexical (no transliteration),338,0.3077,0.497,0.5592,0.3962,0.7574
+goal+ex,mixed: roman-noisy,mixed-index,all,Translit+BM25,Transliteration + BM25,390,0.2949,0.459,0.5282,0.373,0.7077
+goal+ex,mixed: roman-noisy,mixed-index,roman-clean,Translit+BM25,Transliteration + BM25,338,0.3047,0.4586,0.5355,0.3788,0.7278
+goal+ex,mixed: roman-noisy,mixed-index,all,Char n-gram TF-IDF,Lexical (no transliteration),390,0.3385,0.5179,0.5744,0.4255,0.7821
+goal+ex,mixed: roman-noisy,mixed-index,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),338,0.3373,0.5148,0.5769,0.4237,0.7899
+goal+ex,mixed: roman-noisy,mixed-index,all,MiniLM-L12 (multilingual),Multilingual embedding,390,0.1256,0.2282,0.2718,0.1815,0.5923
+goal+ex,mixed: roman-noisy,mixed-index,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,338,0.1154,0.213,0.2604,0.1694,0.5799
+goal+ex,mixed: roman-noisy,mixed-index,all,mE5-small,Multilingual embedding,390,0.2308,0.3821,0.4718,0.3138,0.7949
+goal+ex,mixed: roman-noisy,mixed-index,roman-clean,mE5-small,Multilingual embedding,338,0.216,0.3698,0.4615,0.3005,0.787
+goal+ex,mixed: roman-noisy,mixed-index,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),390,0.3179,0.5051,0.5949,0.4108,0.8513
+goal+ex,mixed: roman-noisy,mixed-index,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),338,0.3077,0.503,0.6036,0.4038,0.8521
+goal+ex,mixed: roman-noisy,mixed-index,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),390,0.3256,0.5103,0.5744,0.4133,0.8256
+goal+ex,mixed: roman-noisy,mixed-index,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),338,0.3136,0.5059,0.5799,0.4051,0.8254
+goal+ex,mixed: roman-noisy,mixed-index,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),390,0.1949,0.3667,0.5,0.2919,0.7821
+goal+ex,mixed: roman-noisy,mixed-index,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),338,0.1923,0.3521,0.497,0.2852,0.7781
+goal+ex,roman->roman,within-script,all,BM25,Lexical (no transliteration),390,0.3564,0.5256,0.5872,0.4362,0.7231
+goal+ex,roman->roman,within-script,roman-clean,BM25,Lexical (no transliteration),338,0.355,0.5148,0.5769,0.4325,0.7337
+goal+ex,roman->roman,within-script,all,BM25F (app),Lexical (no transliteration),390,0.3513,0.541,0.5872,0.4363,0.7308
+goal+ex,roman->roman,within-script,roman-clean,BM25F (app),Lexical (no transliteration),338,0.3432,0.5296,0.5769,0.4291,0.7426
+goal+ex,roman->roman,within-script,all,Translit+BM25,Transliteration + BM25,390,0.3051,0.4718,0.5308,0.3818,0.7103
+goal+ex,roman->roman,within-script,roman-clean,Translit+BM25,Transliteration + BM25,338,0.3077,0.4675,0.5296,0.3811,0.7337
+goal+ex,roman->roman,within-script,all,Char n-gram TF-IDF,Lexical (no transliteration),390,0.3667,0.5436,0.6051,0.4516,0.7897
+goal+ex,roman->roman,within-script,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),338,0.358,0.5296,0.5917,0.4422,0.7988
+goal+ex,roman->roman,within-script,all,MiniLM-L12 (multilingual),Multilingual embedding,390,0.2308,0.3308,0.3718,0.2849,0.6436
+goal+ex,roman->roman,within-script,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,338,0.1864,0.2781,0.3225,0.2388,0.6243
+goal+ex,roman->roman,within-script,all,mE5-small,Multilingual embedding,390,0.3,0.4641,0.5359,0.3821,0.8205
+goal+ex,roman->roman,within-script,roman-clean,mE5-small,Multilingual embedding,338,0.2781,0.4467,0.5266,0.3622,0.8166
+goal+ex,roman->roman,within-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),390,0.3641,0.5282,0.6282,0.451,0.8487
+goal+ex,roman->roman,within-script,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),338,0.3521,0.5207,0.6213,0.4416,0.8491
+goal+ex,roman->roman,within-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),390,0.3462,0.5282,0.5949,0.434,0.8385
+goal+ex,roman->roman,within-script,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),338,0.3284,0.5266,0.5976,0.4229,0.8432
+goal+ex,roman->roman,within-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),390,0.2744,0.4487,0.5359,0.3617,0.7564
+goal+ex,roman->roman,within-script,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),338,0.2485,0.4172,0.5089,0.3345,0.7544
+goal+ex,urdu->roman,cross-script,all,BM25,Lexical (no transliteration),390,0.0205,0.0256,0.0256,0.0224,0.0256
+goal+ex,urdu->roman,cross-script,all,BM25F (app),Lexical (no transliteration),390,0.0205,0.0256,0.0256,0.0224,0.0256
+goal+ex,urdu->roman,cross-script,all,Translit+BM25,Transliteration + BM25,390,0.2128,0.3769,0.4385,0.2886,0.6436
+goal+ex,urdu->roman,cross-script,all,Char n-gram TF-IDF,Lexical (no transliteration),390,0.0205,0.0308,0.0308,0.025,0.0308
+goal+ex,urdu->roman,cross-script,all,MiniLM-L12 (multilingual),Multilingual embedding,390,0.0974,0.1795,0.2385,0.1479,0.4897
+goal+ex,urdu->roman,cross-script,all,mE5-small,Multilingual embedding,390,0.1821,0.2667,0.3436,0.2341,0.7308
+goal+ex,urdu->roman,cross-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),390,0.1821,0.2667,0.3436,0.2344,0.7308
+goal+ex,urdu->roman,cross-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),390,0.2077,0.359,0.4692,0.2932,0.8026
+goal+ex,urdu->roman,cross-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),390,0.1051,0.1821,0.241,0.153,0.4923
+goal+ex,roman-noisy->roman,within-script,all,BM25,Lexical (no transliteration),390,0.2974,0.4333,0.4897,0.3638,0.6
+goal+ex,roman-noisy->roman,within-script,roman-clean,BM25,Lexical (no transliteration),338,0.2959,0.426,0.4793,0.36,0.6065
+goal+ex,roman-noisy->roman,within-script,all,BM25F (app),Lexical (no transliteration),390,0.3128,0.5051,0.559,0.3989,0.7359
+goal+ex,roman-noisy->roman,within-script,roman-clean,BM25F (app),Lexical (no transliteration),338,0.3077,0.4941,0.5444,0.3916,0.7456
+goal+ex,roman-noisy->roman,within-script,all,Translit+BM25,Transliteration + BM25,390,0.3077,0.4718,0.5308,0.3841,0.7103
+goal+ex,roman-noisy->roman,within-script,roman-clean,Translit+BM25,Transliteration + BM25,338,0.3107,0.4675,0.5296,0.3837,0.7337
+goal+ex,roman-noisy->roman,within-script,all,Char n-gram TF-IDF,Lexical (no transliteration),390,0.3462,0.5231,0.5872,0.4334,0.7897
+goal+ex,roman-noisy->roman,within-script,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),338,0.3314,0.5118,0.571,0.4195,0.7988
+goal+ex,roman-noisy->roman,within-script,all,MiniLM-L12 (multilingual),Multilingual embedding,390,0.1282,0.2179,0.2744,0.181,0.5744
+goal+ex,roman-noisy->roman,within-script,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,338,0.1154,0.2041,0.2574,0.1669,0.571
+goal+ex,roman-noisy->roman,within-script,all,mE5-small,Multilingual embedding,390,0.2231,0.3821,0.4513,0.3031,0.7897
+goal+ex,roman-noisy->roman,within-script,roman-clean,mE5-small,Multilingual embedding,338,0.213,0.3787,0.4467,0.2939,0.784
+goal+ex,roman-noisy->roman,within-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),390,0.3,0.5026,0.6,0.3999,0.8513
+goal+ex,roman-noisy->roman,within-script,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),338,0.2929,0.4882,0.5888,0.3907,0.855
+goal+ex,roman-noisy->roman,within-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),390,0.3154,0.5103,0.5718,0.4101,0.8282
+goal+ex,roman-noisy->roman,within-script,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),338,0.2988,0.5089,0.5769,0.3993,0.8373
+goal+ex,roman-noisy->roman,within-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),390,0.2026,0.3744,0.5103,0.2958,0.759
+goal+ex,roman-noisy->roman,within-script,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),338,0.1923,0.3462,0.4882,0.2814,0.7663
+goal+ex,urdu->urdu,within-script,all,BM25,Lexical (no transliteration),390,0.3615,0.5205,0.5744,0.4361,0.759
+goal+ex,urdu->urdu,within-script,all,BM25F (app),Lexical (no transliteration),390,0.359,0.5256,0.5795,0.4371,0.7487
+goal+ex,urdu->urdu,within-script,all,Translit+BM25,Transliteration + BM25,390,0.2923,0.459,0.5231,0.3706,0.7179
+goal+ex,urdu->urdu,within-script,all,Char n-gram TF-IDF,Lexical (no transliteration),390,0.3513,0.5256,0.5769,0.4326,0.7897
+goal+ex,urdu->urdu,within-script,all,MiniLM-L12 (multilingual),Multilingual embedding,390,0.3615,0.5385,0.6128,0.4494,0.8564
+goal+ex,urdu->urdu,within-script,all,mE5-small,Multilingual embedding,390,0.4231,0.5974,0.6718,0.509,0.9103
+goal+ex,urdu->urdu,within-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),390,0.3923,0.5692,0.6359,0.4789,0.8744
+goal+ex,urdu->urdu,within-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),390,0.3949,0.5538,0.6128,0.4698,0.8538
+goal+ex,urdu->urdu,within-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),390,0.3821,0.5641,0.6308,0.4706,0.8718
+goal+ex,roman->urdu,cross-script,all,BM25,Lexical (no transliteration),390,0.0205,0.0256,0.0256,0.0231,0.0256
+goal+ex,roman->urdu,cross-script,roman-clean,BM25,Lexical (no transliteration),338,0.0207,0.0266,0.0266,0.0237,0.0266
+goal+ex,roman->urdu,cross-script,all,BM25F (app),Lexical (no transliteration),390,0.0205,0.0256,0.0256,0.0231,0.0256
+goal+ex,roman->urdu,cross-script,roman-clean,BM25F (app),Lexical (no transliteration),338,0.0207,0.0266,0.0266,0.0237,0.0266
+goal+ex,roman->urdu,cross-script,all,Translit+BM25,Transliteration + BM25,390,0.1949,0.3821,0.4308,0.2765,0.6308
+goal+ex,roman->urdu,cross-script,roman-clean,Translit+BM25,Transliteration + BM25,338,0.216,0.4053,0.4615,0.3004,0.6834
+goal+ex,roman->urdu,cross-script,all,Char n-gram TF-IDF,Lexical (no transliteration),390,0.0231,0.0308,0.0308,0.0269,0.0308
+goal+ex,roman->urdu,cross-script,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),338,0.0237,0.0325,0.0325,0.0281,0.0325
+goal+ex,roman->urdu,cross-script,all,MiniLM-L12 (multilingual),Multilingual embedding,390,0.0769,0.1538,0.2051,0.1251,0.5256
+goal+ex,roman->urdu,cross-script,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,338,0.0533,0.1154,0.1568,0.0952,0.4911
+goal+ex,roman->urdu,cross-script,all,mE5-small,Multilingual embedding,390,0.1436,0.2718,0.3359,0.2148,0.6949
+goal+ex,roman->urdu,cross-script,roman-clean,mE5-small,Multilingual embedding,338,0.1183,0.2337,0.3018,0.1863,0.6805
+goal+ex,roman->urdu,cross-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),390,0.1436,0.2744,0.3385,0.2143,0.6974
+goal+ex,roman->urdu,cross-script,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),338,0.1183,0.2367,0.3047,0.186,0.6834
+goal+ex,roman->urdu,cross-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),390,0.1974,0.3821,0.4769,0.2935,0.7872
+goal+ex,roman->urdu,cross-script,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),338,0.1893,0.3876,0.4763,0.29,0.787
+goal+ex,roman->urdu,cross-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),390,0.0795,0.1641,0.2128,0.1296,0.5308
+goal+ex,roman->urdu,cross-script,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),338,0.0562,0.1272,0.1657,0.1008,0.497
+goal+ex,roman-noisy->urdu,cross-script,all,BM25,Lexical (no transliteration),390,0.0179,0.0231,0.0231,0.0205,0.0231
+goal+ex,roman-noisy->urdu,cross-script,roman-clean,BM25,Lexical (no transliteration),338,0.0178,0.0237,0.0237,0.0207,0.0237
+goal+ex,roman-noisy->urdu,cross-script,all,BM25F (app),Lexical (no transliteration),390,0.0205,0.0256,0.0256,0.0231,0.0256
+goal+ex,roman-noisy->urdu,cross-script,roman-clean,BM25F (app),Lexical (no transliteration),338,0.0207,0.0266,0.0266,0.0237,0.0266
+goal+ex,roman-noisy->urdu,cross-script,all,Translit+BM25,Transliteration + BM25,390,0.1974,0.3846,0.4333,0.2797,0.6308
+goal+ex,roman-noisy->urdu,cross-script,roman-clean,Translit+BM25,Transliteration + BM25,338,0.2189,0.4083,0.4645,0.304,0.6834
+goal+ex,roman-noisy->urdu,cross-script,all,Char n-gram TF-IDF,Lexical (no transliteration),390,0.0231,0.0308,0.0308,0.0269,0.0308
+goal+ex,roman-noisy->urdu,cross-script,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),338,0.0237,0.0325,0.0325,0.0281,0.0325
+goal+ex,roman-noisy->urdu,cross-script,all,MiniLM-L12 (multilingual),Multilingual embedding,390,0.0462,0.1,0.1333,0.0823,0.459
+goal+ex,roman-noisy->urdu,cross-script,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,338,0.0296,0.071,0.1006,0.0586,0.4379
+goal+ex,roman-noisy->urdu,cross-script,all,mE5-small,Multilingual embedding,390,0.1462,0.2359,0.2923,0.2015,0.6718
+goal+ex,roman-noisy->urdu,cross-script,roman-clean,mE5-small,Multilingual embedding,338,0.1213,0.2071,0.2663,0.1757,0.645
+goal+ex,roman-noisy->urdu,cross-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),390,0.1436,0.2385,0.2949,0.1996,0.6744
+goal+ex,roman-noisy->urdu,cross-script,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),338,0.1183,0.2101,0.2692,0.174,0.6479
+goal+ex,roman-noisy->urdu,cross-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),390,0.1949,0.3487,0.4513,0.2793,0.7795
+goal+ex,roman-noisy->urdu,cross-script,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),338,0.1893,0.3491,0.4556,0.277,0.7722
+goal+ex,roman-noisy->urdu,cross-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),390,0.0513,0.1154,0.1462,0.0909,0.4641
+goal+ex,roman-noisy->urdu,cross-script,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),338,0.0355,0.0888,0.1154,0.0687,0.4438
+goal,mixed: roman,mixed-index,all,BM25,Lexical (no transliteration),776,0.2397,0.3982,0.4497,0.3084,0.5541
+goal,mixed: roman,mixed-index,roman-clean,BM25,Lexical (no transliteration),673,0.2244,0.3834,0.4413,0.2945,0.5468
+goal,mixed: roman,mixed-index,all,BM25F (app),Lexical (no transliteration),776,0.2345,0.3982,0.4588,0.3091,0.5722
+goal,mixed: roman,mixed-index,roman-clean,BM25F (app),Lexical (no transliteration),673,0.2184,0.3819,0.4487,0.294,0.5646
+goal,mixed: roman,mixed-index,all,Translit+BM25,Transliteration + BM25,776,0.2126,0.3454,0.4098,0.2746,0.5606
+goal,mixed: roman,mixed-index,roman-clean,Translit+BM25,Transliteration + BM25,673,0.208,0.3373,0.4071,0.2703,0.5721
+goal,mixed: roman,mixed-index,all,Char n-gram TF-IDF,Lexical (no transliteration),776,0.2577,0.4111,0.4691,0.3325,0.674
+goal,mixed: roman,mixed-index,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),673,0.2496,0.4027,0.4591,0.3241,0.6672
+goal,mixed: roman,mixed-index,all,MiniLM-L12 (multilingual),Multilingual embedding,776,0.1198,0.1894,0.241,0.1651,0.5657
+goal,mixed: roman,mixed-index,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,673,0.0966,0.1456,0.1917,0.1341,0.5334
+goal,mixed: roman,mixed-index,all,mE5-small,Multilingual embedding,776,0.1843,0.2848,0.3402,0.2433,0.6353
+goal,mixed: roman,mixed-index,roman-clean,mE5-small,Multilingual embedding,673,0.1679,0.2585,0.318,0.2229,0.6181
+goal,mixed: roman,mixed-index,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),776,0.2487,0.3866,0.4588,0.3204,0.6959
+goal,mixed: roman,mixed-index,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),673,0.2288,0.3685,0.4443,0.3017,0.6895
+goal,mixed: roman,mixed-index,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),776,0.2307,0.3711,0.442,0.3023,0.692
+goal,mixed: roman,mixed-index,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),673,0.2169,0.3566,0.4279,0.2882,0.6835
+goal,mixed: roman,mixed-index,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),776,0.183,0.3363,0.4201,0.2593,0.6933
+goal,mixed: roman,mixed-index,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),673,0.1575,0.3105,0.3952,0.2336,0.6761
+goal,mixed: urdu,mixed-index,all,BM25,Lexical (no transliteration),776,0.2307,0.357,0.4253,0.2933,0.549
+goal,mixed: urdu,mixed-index,all,BM25F (app),Lexical (no transliteration),776,0.2268,0.3634,0.4394,0.2942,0.567
+goal,mixed: urdu,mixed-index,all,Translit+BM25,Transliteration + BM25,776,0.1946,0.3376,0.4046,0.2619,0.5619
+goal,mixed: urdu,mixed-index,all,Char n-gram TF-IDF,Lexical (no transliteration),776,0.2268,0.384,0.4523,0.3011,0.6289
+goal,mixed: urdu,mixed-index,all,MiniLM-L12 (multilingual),Multilingual embedding,776,0.2423,0.4072,0.4845,0.3226,0.7552
+goal,mixed: urdu,mixed-index,all,mE5-small,Multilingual embedding,776,0.2642,0.4265,0.4987,0.3432,0.759
+goal,mixed: urdu,mixed-index,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),776,0.268,0.4446,0.5013,0.3512,0.7629
+goal,mixed: urdu,mixed-index,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),776,0.2784,0.4175,0.4858,0.3493,0.7693
+goal,mixed: urdu,mixed-index,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),776,0.2719,0.433,0.4807,0.3499,0.7603
+goal,mixed: roman-noisy,mixed-index,all,BM25,Lexical (no transliteration),776,0.1753,0.3093,0.3518,0.2343,0.4188
+goal,mixed: roman-noisy,mixed-index,roman-clean,BM25,Lexical (no transliteration),673,0.1679,0.3031,0.3462,0.2282,0.4146
+goal,mixed: roman-noisy,mixed-index,all,BM25F (app),Lexical (no transliteration),776,0.2049,0.3505,0.4188,0.2742,0.5528
+goal,mixed: roman-noisy,mixed-index,roman-clean,BM25F (app),Lexical (no transliteration),673,0.1947,0.3358,0.4071,0.2637,0.5498
+goal,mixed: roman-noisy,mixed-index,all,Translit+BM25,Transliteration + BM25,776,0.2126,0.3454,0.4098,0.2752,0.5606
+goal,mixed: roman-noisy,mixed-index,roman-clean,Translit+BM25,Transliteration + BM25,673,0.208,0.3373,0.4071,0.271,0.5721
+goal,mixed: roman-noisy,mixed-index,all,Char n-gram TF-IDF,Lexical (no transliteration),776,0.2216,0.3853,0.4485,0.299,0.6559
+goal,mixed: roman-noisy,mixed-index,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),673,0.2184,0.3759,0.4383,0.2928,0.6523
+goal,mixed: roman-noisy,mixed-index,all,MiniLM-L12 (multilingual),Multilingual embedding,776,0.0619,0.125,0.1559,0.1021,0.4845
+goal,mixed: roman-noisy,mixed-index,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,673,0.0505,0.1129,0.1412,0.0899,0.4591
+goal,mixed: roman-noisy,mixed-index,all,mE5-small,Multilingual embedding,776,0.1186,0.2178,0.2732,0.175,0.6173
+goal,mixed: roman-noisy,mixed-index,roman-clean,mE5-small,Multilingual embedding,673,0.1144,0.2036,0.26,0.166,0.5988
+goal,mixed: roman-noisy,mixed-index,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),776,0.1894,0.3492,0.4369,0.2682,0.6804
+goal,mixed: roman-noisy,mixed-index,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),673,0.1753,0.3343,0.422,0.2522,0.6686
+goal,mixed: roman-noisy,mixed-index,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),776,0.2062,0.3441,0.424,0.2768,0.683
+goal,mixed: roman-noisy,mixed-index,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),673,0.1961,0.3328,0.416,0.2648,0.6746
+goal,mixed: roman-noisy,mixed-index,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),776,0.1314,0.2796,0.3686,0.2086,0.6521
+goal,mixed: roman-noisy,mixed-index,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),673,0.1233,0.2615,0.3551,0.197,0.6419
+goal,roman->roman,within-script,all,BM25,Lexical (no transliteration),776,0.2229,0.357,0.4188,0.2858,0.5129
+goal,roman->roman,within-script,roman-clean,BM25,Lexical (no transliteration),673,0.2184,0.3626,0.4324,0.2859,0.5349
+goal,roman->roman,within-script,all,BM25F (app),Lexical (no transliteration),776,0.2255,0.3608,0.4265,0.2907,0.5284
+goal,roman->roman,within-script,roman-clean,BM25F (app),Lexical (no transliteration),673,0.2214,0.367,0.4398,0.2909,0.5498
+goal,roman->roman,within-script,all,Translit+BM25,Transliteration + BM25,776,0.2139,0.3247,0.3892,0.2691,0.5399
+goal,roman->roman,within-script,roman-clean,Translit+BM25,Transliteration + BM25,673,0.2169,0.3284,0.4027,0.2739,0.5661
+goal,roman->roman,within-script,all,Char n-gram TF-IDF,Lexical (no transliteration),776,0.2371,0.3763,0.4381,0.3032,0.6289
+goal,roman->roman,within-script,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),673,0.2318,0.3774,0.4458,0.3019,0.6538
+goal,roman->roman,within-script,all,MiniLM-L12 (multilingual),Multilingual embedding,776,0.1005,0.1469,0.1765,0.1326,0.5219
+goal,roman->roman,within-script,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,673,0.0892,0.1308,0.1605,0.1202,0.5126
+goal,roman->roman,within-script,all,mE5-small,Multilingual embedding,776,0.1662,0.259,0.3183,0.2222,0.643
+goal,roman->roman,within-script,roman-clean,mE5-small,Multilingual embedding,673,0.162,0.2511,0.3165,0.2173,0.6374
+goal,roman->roman,within-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),776,0.2268,0.3634,0.4265,0.2946,0.6817
+goal,roman->roman,within-script,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),673,0.2199,0.3655,0.4324,0.2913,0.6865
+goal,roman->roman,within-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),776,0.2229,0.3505,0.4201,0.2883,0.6817
+goal,roman->roman,within-script,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),673,0.2214,0.3522,0.425,0.2876,0.6835
+goal,roman->roman,within-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),776,0.1637,0.3041,0.3879,0.2337,0.6392
+goal,roman->roman,within-script,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),673,0.1545,0.3031,0.3893,0.2269,0.6389
+goal,urdu->roman,cross-script,all,BM25,Lexical (no transliteration),776,0.0,0.0,0.0,0.0,0.0
+goal,urdu->roman,cross-script,all,BM25F (app),Lexical (no transliteration),776,0.0,0.0,0.0,0.0,0.0
+goal,urdu->roman,cross-script,all,Translit+BM25,Transliteration + BM25,776,0.143,0.2693,0.3389,0.2044,0.5077
+goal,urdu->roman,cross-script,all,Char n-gram TF-IDF,Lexical (no transliteration),776,0.0,0.0,0.0,0.0,0.0
+goal,urdu->roman,cross-script,all,MiniLM-L12 (multilingual),Multilingual embedding,776,0.0387,0.116,0.1521,0.0816,0.3969
+goal,urdu->roman,cross-script,all,mE5-small,Multilingual embedding,776,0.0696,0.143,0.2036,0.1191,0.5683
+goal,urdu->roman,cross-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),776,0.0696,0.143,0.2036,0.1189,0.5683
+goal,urdu->roman,cross-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),776,0.1379,0.2758,0.3505,0.2109,0.6894
+goal,urdu->roman,cross-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),776,0.0387,0.116,0.1521,0.0816,0.3969
+goal,roman-noisy->roman,within-script,all,BM25,Lexical (no transliteration),776,0.1701,0.2861,0.326,0.2218,0.3827
+goal,roman-noisy->roman,within-script,roman-clean,BM25,Lexical (no transliteration),673,0.1709,0.2972,0.3388,0.2272,0.4042
+goal,roman-noisy->roman,within-script,all,BM25F (app),Lexical (no transliteration),776,0.1972,0.3247,0.3905,0.259,0.5129
+goal,roman-noisy->roman,within-script,roman-clean,BM25F (app),Lexical (no transliteration),673,0.1961,0.3299,0.3997,0.2602,0.5349
+goal,roman-noisy->roman,within-script,all,Translit+BM25,Transliteration + BM25,776,0.2113,0.3247,0.3879,0.2682,0.5387
+goal,roman-noisy->roman,within-script,roman-clean,Translit+BM25,Transliteration + BM25,673,0.2155,0.3284,0.4012,0.2736,0.5646
+goal,roman-noisy->roman,within-script,all,Char n-gram TF-IDF,Lexical (no transliteration),776,0.2062,0.3454,0.4137,0.2753,0.616
+goal,roman-noisy->roman,within-script,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),673,0.2065,0.3477,0.4235,0.2768,0.6434
+goal,roman-noisy->roman,within-script,all,MiniLM-L12 (multilingual),Multilingual embedding,776,0.0515,0.1005,0.1237,0.0842,0.4523
+goal,roman-noisy->roman,within-script,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,673,0.0475,0.1025,0.1293,0.0831,0.4547
+goal,roman-noisy->roman,within-script,all,mE5-small,Multilingual embedding,776,0.1082,0.1972,0.2526,0.161,0.607
+goal,roman-noisy->roman,within-script,roman-clean,mE5-small,Multilingual embedding,673,0.1085,0.1991,0.2571,0.1617,0.6048
+goal,roman-noisy->roman,within-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),776,0.1894,0.3299,0.4085,0.2583,0.6572
+goal,roman-noisy->roman,within-script,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),673,0.1857,0.3299,0.416,0.2574,0.6657
+goal,roman-noisy->roman,within-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),776,0.1985,0.3286,0.4034,0.2634,0.6727
+goal,roman-noisy->roman,within-script,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),673,0.1976,0.3328,0.4101,0.265,0.6776
+goal,roman-noisy->roman,within-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),776,0.116,0.2616,0.3505,0.1899,0.6147
+goal,roman-noisy->roman,within-script,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),673,0.1129,0.2615,0.3596,0.1897,0.6241
+goal,urdu->urdu,within-script,all,BM25,Lexical (no transliteration),776,0.2294,0.3595,0.4291,0.293,0.5477
+goal,urdu->urdu,within-script,all,BM25F (app),Lexical (no transliteration),776,0.2307,0.3621,0.4433,0.2958,0.5657
+goal,urdu->urdu,within-script,all,Translit+BM25,Transliteration + BM25,776,0.2036,0.3376,0.4046,0.2648,0.5631
+goal,urdu->urdu,within-script,all,Char n-gram TF-IDF,Lexical (no transliteration),776,0.2332,0.3737,0.4472,0.3019,0.6314
+goal,urdu->urdu,within-script,all,MiniLM-L12 (multilingual),Multilingual embedding,776,0.2371,0.3982,0.4794,0.319,0.7513
+goal,urdu->urdu,within-script,all,mE5-small,Multilingual embedding,776,0.259,0.4124,0.4794,0.3324,0.7642
+goal,urdu->urdu,within-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),776,0.2603,0.4278,0.482,0.3411,0.7577
+goal,urdu->urdu,within-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),776,0.2577,0.4059,0.4755,0.3333,0.7461
+goal,urdu->urdu,within-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),776,0.2745,0.4227,0.482,0.3505,0.759
+goal,roman->urdu,cross-script,all,BM25,Lexical (no transliteration),776,0.0,0.0,0.0,0.0,0.0
+goal,roman->urdu,cross-script,roman-clean,BM25,Lexical (no transliteration),673,0.0,0.0,0.0,0.0,0.0
+goal,roman->urdu,cross-script,all,BM25F (app),Lexical (no transliteration),776,0.0,0.0,0.0,0.0,0.0
+goal,roman->urdu,cross-script,roman-clean,BM25F (app),Lexical (no transliteration),673,0.0,0.0,0.0,0.0,0.0
+goal,roman->urdu,cross-script,all,Translit+BM25,Transliteration + BM25,776,0.1353,0.2603,0.3222,0.1919,0.4858
+goal,roman->urdu,cross-script,roman-clean,Translit+BM25,Transliteration + BM25,673,0.1486,0.2749,0.3447,0.2065,0.5245
+goal,roman->urdu,cross-script,all,Char n-gram TF-IDF,Lexical (no transliteration),776,0.0,0.0,0.0,0.0,0.0
+goal,roman->urdu,cross-script,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),673,0.0,0.0,0.0,0.0,0.0
+goal,roman->urdu,cross-script,all,MiniLM-L12 (multilingual),Multilingual embedding,776,0.0593,0.1276,0.1649,0.102,0.4845
+goal,roman->urdu,cross-script,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,673,0.0371,0.0847,0.1159,0.0709,0.4517
+goal,roman->urdu,cross-script,all,mE5-small,Multilingual embedding,776,0.0928,0.1997,0.2487,0.1525,0.5992
+goal,roman->urdu,cross-script,roman-clean,mE5-small,Multilingual embedding,673,0.0684,0.1649,0.2155,0.1241,0.5825
+goal,roman->urdu,cross-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),776,0.0928,0.1997,0.2487,0.1525,0.5992
+goal,roman->urdu,cross-script,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),673,0.0684,0.1649,0.2155,0.1241,0.5825
+goal,roman->urdu,cross-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),776,0.1418,0.299,0.3814,0.2226,0.6997
+goal,roman->urdu,cross-script,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),673,0.1397,0.2823,0.3655,0.2156,0.6939
+goal,roman->urdu,cross-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),776,0.0593,0.1276,0.1649,0.102,0.4845
+goal,roman->urdu,cross-script,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),673,0.0371,0.0847,0.1159,0.0709,0.4517
+goal,roman-noisy->urdu,cross-script,all,BM25,Lexical (no transliteration),776,0.0,0.0,0.0,0.0,0.0
+goal,roman-noisy->urdu,cross-script,roman-clean,BM25,Lexical (no transliteration),673,0.0,0.0,0.0,0.0,0.0
+goal,roman-noisy->urdu,cross-script,all,BM25F (app),Lexical (no transliteration),776,0.0,0.0,0.0,0.0,0.0
+goal,roman-noisy->urdu,cross-script,roman-clean,BM25F (app),Lexical (no transliteration),673,0.0,0.0,0.0,0.0,0.0
+goal,roman-noisy->urdu,cross-script,all,Translit+BM25,Transliteration + BM25,776,0.1366,0.2629,0.3247,0.1941,0.4884
+goal,roman-noisy->urdu,cross-script,roman-clean,Translit+BM25,Transliteration + BM25,673,0.1501,0.2764,0.3462,0.2086,0.526
+goal,roman-noisy->urdu,cross-script,all,Char n-gram TF-IDF,Lexical (no transliteration),776,0.0,0.0,0.0,0.0,0.0
+goal,roman-noisy->urdu,cross-script,roman-clean,Char n-gram TF-IDF,Lexical (no transliteration),673,0.0,0.0,0.0,0.0,0.0
+goal,roman-noisy->urdu,cross-script,all,MiniLM-L12 (multilingual),Multilingual embedding,776,0.0335,0.0747,0.1082,0.0656,0.424
+goal,roman-noisy->urdu,cross-script,roman-clean,MiniLM-L12 (multilingual),Multilingual embedding,673,0.0208,0.0461,0.0713,0.0453,0.3982
+goal,roman-noisy->urdu,cross-script,all,mE5-small,Multilingual embedding,776,0.0722,0.1521,0.2075,0.124,0.5709
+goal,roman-noisy->urdu,cross-script,roman-clean,mE5-small,Multilingual embedding,673,0.0594,0.1263,0.1828,0.1055,0.5527
+goal,roman-noisy->urdu,cross-script,all,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),776,0.0722,0.1521,0.2075,0.124,0.5709
+goal,roman-noisy->urdu,cross-script,roman-clean,Hybrid RRF: BM25F(app)+mE5-small,Hybrid (RRF),673,0.0594,0.1263,0.1828,0.1055,0.5527
+goal,roman-noisy->urdu,cross-script,all,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),776,0.1353,0.2899,0.3531,0.2155,0.6856
+goal,roman-noisy->urdu,cross-script,roman-clean,Hybrid RRF: Translit+BM25+mE5-small,Hybrid (RRF),673,0.1308,0.2808,0.3462,0.2091,0.6761
+goal,roman-noisy->urdu,cross-script,all,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),776,0.0335,0.0747,0.1082,0.0656,0.424
+goal,roman-noisy->urdu,cross-script,roman-clean,Hybrid RRF: BM25F(app)+MiniLM,Hybrid (RRF),673,0.0208,0.0461,0.0713,0.0453,0.3982

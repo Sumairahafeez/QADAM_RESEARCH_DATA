@@ -1,0 +1,4 @@
+reproduction: max |diff| = 0.000
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  39%|███▉      | 78/199 [00:00<00:00, 762.12it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1313.63it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 64/199 [00:00<00:00, 619.52it/s]Loading weights:  63%|██████▎   | 126/199 [00:00<00:00, 592.73it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 890.24it/s]
+wrote E:\7th Sem\FYP\research_paper\results\taskA_per_query.csv

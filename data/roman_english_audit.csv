@@ -1,0 +1,104 @@
+query_id,text,heuristic_flag,manual_label
+B00053,"Hi, I am good. How are you?",1,english
+B00055,"Hello, I am fine. And you?",1,english
+B00057,I want to improve my training. What can I do?,1,english
+B00059,I need help with my training. Any tips?,1,english
+B00061,"Okay, I will try increasing mileage.",1,english
+B00063,"Sure, I can add more distance.",1,english
+B00065,"Thank you, coach. Goodbye!",1,english
+B00067,Thanks a lot. See you later!,1,english
+B00093,"Shukriya, main ideas sochna shuru karunga. Alvida",1,roman_urdu_or_mixed
+B00193,"Do roti aur barah anda, please.",1,roman_urdu_or_mixed
+B00195,"Do roti aur barah anda, please.",1,roman_urdu_or_mixed
+B00213,Maine saare kapde hamper mein daal diye.,1,roman_urdu_or_mixed
+B00273,Barah-e-karam poore baal kaat dein.,1,roman_urdu_or_mixed
+B00277,"Sirf saara, barah-e-karam.",1,roman_urdu_or_mixed
+B00337,"Thanks, alvida!",1,roman_urdu_or_mixed
+B00355,Aapka din kaisa guzra?,1,roman_urdu_or_mixed
+B00365,Maine tickets le liye.,1,roman_urdu_or_mixed
+B00385,Team ne earn kiya.,1,roman_urdu_or_mixed
+B00467,Shukriya for the service!,1,roman_urdu_or_mixed
+B00515,"Shukriya, Maa. Agar zaroorat hui to bataungi.",1,roman_urdu_or_mixed
+B00521,Sirf aam kaam.,1,roman_urdu_or_mixed
+B00561,Agli dafa main sach bataunga,1,roman_urdu_or_mixed
+B00605,"Khayaal rakhna, alvida!",1,roman_urdu_or_mixed
+B00607,"Good morning, mother!",1,english
+B00609,Good morning!,1,english
+B00611,I dreamed I could fly.,1,english
+B00613,I dreamed about flying.,1,english
+B00615,I would like cereal.,1,english
+B00617,"Cereal, please.",1,english
+B00667,"Sure, main dekh leta hoon.",1,roman_urdu_or_mixed
+B00709,"Thanks, alvida.",1,roman_urdu_or_mixed
+B00711,Hello!,1,english
+B00713,Hi!,1,english
+B00753,"Main musician hoon, zyada tar rock music",1,roman_urdu_or_mixed
+B00757,"Thanks, alvida!",1,roman_urdu_or_mixed
+B00763,Chalo video games khelein.,1,roman_urdu_or_mixed
+B00771,"Hi, I am ready for the lesson.",1,english
+B00773,"Hello, I’m ready to start.",1,english
+B00775,I always buckle my seatbelt before driving.,1,english
+B00777,I will put on my seatbelt now.,1,english
+B00779,I will hold the wheel with both hands and turn smoothly.,1,english
+B00781,I keep both hands on the wheel and turn gently.,1,english
+B00783,"Thank you, see you next time. Goodbye!",1,english
+B00785,"Thanks, see you later. Bye!",1,english
+B00817,Maine 200 meter dash jeet li!,1,roman_urdu_or_mixed
+B00851,"Sure, main tumhe corner pe pick kar lunga.",1,roman_urdu_or_mixed
+B00855,Main school gate pe 7:30 baje hon ga.,1,roman_urdu_or_mixed
+B00895,"Hi, I am looking for food.",1,english
+B00897,"Hello, I need food.",1,english
+B00899,Do you need any help?,1,english
+B00901,Can I help you?,1,english
+B00903,"I would like to buy some food, please. The price is 10 rupees.",1,english
+B00905,I want to buy food. It costs 10 rupees.,1,english
+B00907,Thank you. Goodbye.,1,english
+B00909,Thanks. See you later.,1,english
+B00931,"Thanks for listening, baad mein baat karenge. Bye!",1,roman_urdu_or_mixed
+B00969,Maine nayi kitab padh li,1,roman_urdu_or_mixed
+B00987,I understand I haven't been meeting expectations,1,english
+B00989,"Sorry, I know my work hasn't been good",1,english
+B00991,Can you tell me where I need to improve?,1,english
+B00993,What should I work on more?,1,english
+B00995,What should I do next?,1,english
+B00997,How can I move forward from here?,1,english
+B00999,"Thank you, goodbye",1,english
+B01001,"Thanks for your time, see you later",1,english
+B01027,"Hello, grandma. I am fine, thank you.",1,english
+B01029,"Hi grandma, I am good, thanks.",1,english
+B01031,I have a new job at a tech company.,1,english
+B01033,I just started a new job in tech.,1,english
+B01035,I hope to get a promotion soon.,1,english
+B01037,I am aiming for a promotion next month.,1,english
+B01039,"Thank you, grandma. Goodbye.",1,english
+B01041,"Thanks, grandma. See you later.",1,english
+B01075,"I'll have a Coke, please.",1,english
+B01077,Can I get a Coke?,1,english
+B01079,What do you recommend?,1,english
+B01081,Anything special here?,1,english
+B01083,"I'll have the chicken biryani, please.",1,english
+B01085,"Chicken biryani for me, thanks.",1,english
+B01087,"Thank you, goodbye.",1,english
+B01089,"Thanks, see you later.",1,english
+B01095,Main is dress ko lenge.,1,roman_urdu_or_mixed
+B01149,Main ne dinner pakaya aur TV dekha.,1,roman_urdu_or_mixed
+B01153,"Thanks, kal milte hain.",1,roman_urdu_or_mixed
+B01171,"Main chicken biryani lena chahta hoon, please.",1,roman_urdu_or_mixed
+B01211,Maine customer service ka masla handle kiya jo aaya.,1,roman_urdu_or_mixed
+B01213,Maine customer service ka masla hal kiya jo samnay aaya.,1,roman_urdu_or_mixed
+B01313,"Ek Coke, please.",1,roman_urdu_or_mixed
+B01321,"Mujhe ek medium latte do, do pumps vanilla aur ek pump caramel.",1,roman_urdu_or_mixed
+B01347,Thanks for listening. Bye.,1,english
+B01349,"I'll have the crab cakes, please.",1,english
+B01351,Can I get the crab cakes as a starter?,1,english
+B01353,"These are really good, thank you.",1,english
+B01355,"The crab cakes taste great, thanks!",1,english
+B01357,"Thank you, goodbye.",1,english
+B01359,"Thanks, see you later!",1,english
+B01369,Saddar aaye to bata dijiye ga.,1,roman_urdu_or_mixed
+B01381,Medium size.,1,english
+B01443,Main ne ek saal dukaan pe kaam kiya hai.,1,roman_urdu_or_mixed
+B01489,"Walaikum assalam, sab khairiyat.",1,roman_urdu_or_mixed
+B01495,Main shaam tak wapas kar doon ga.,1,roman_urdu_or_mixed
+B01521,Daal aur do roti le aayein.,1,roman_urdu_or_mixed
+B01529,"Bill le aayein, please.",1,roman_urdu_or_mixed
