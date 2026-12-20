@@ -1,0 +1,267 @@
+You are helping build a test set for a Pakistani conversation-practice app. People practise
+everyday situations (shops, offices, restaurants) by talking to a character, one step at a time.
+
+For each scenario below you get: its title, a summary of the situation, and its steps in order,
+each with a GOAL in English. Imagine you are a real Pakistani person in that situation, typing a
+reply on your phone to the other person, so that your reply achieves the step's goal.
+
+Write replies as 3 different people:
+- P1: university student, texts casually, short, mixes English words, sloppy spelling
+  (e.g. "kia", "h", "nai", "plz", "thx"), little punctuation, often no capital letters.
+- P2: office worker in their 30s, fairly standard spelling, polite, full sentences.
+- P3: older person, not used to typing, spells by sound (e.g. "kitnay", "shukrya",
+  "mujay"), may make typos, sometimes adds "ji" / "bhai" / "beta".
+
+For EVERY step, write:
+- roman: one reply per person in ROMAN URDU (Urdu written in Latin letters). Some English
+  words are fine, as Pakistanis mix them, but the reply must be mainly Urdu, never a fully
+  English sentence.
+- urdu: one reply per person in URDU SCRIPT. Write these INDEPENDENTLY: they must NOT be
+  transliterations or translations of the roman replies. Use different wording.
+
+Rules:
+1. Reply TO the other person, in the moment, as speech ("Bhai yeh kitne ka hai?"), not as a
+   description of the goal ("I am asking the price").
+2. Do not reuse the goal's wording. Say it the way a person naturally would.
+3. 2 to 15 words each. Vary length and sentence structure across the three people.
+4. Each person spells the same word differently, as real people do (hai/he/h,
+   kya/kia, nahi/nai/nahin, shukriya/shukria/shukrya, theek/thik, acha/achha).
+5. Think in Urdu, do not translate from English. Use the phrasing a Pakistani would
+   actually say ("Mujhe paseena aa raha hai", not "Main paseena aa raha hoon"; "Yeh kitab
+   hai", not "Yeh hai kitab"). Avoid bookish words like "barah-e-karam" or "qadr" unless
+   that person would really use them.
+6. Replies for different steps must sound different; do not answer every closing step with
+   the same "shukriya, alvida".
+7. No real people's names, phone numbers or addresses. Nothing offensive.
+8. Also, for each scenario, write 2 SEARCH queries a user would type in the app's search
+   box to FIND this scenario: 1 in Roman Urdu and 1 in Urdu script, 1 to 4 words each.
+
+Return ONLY valid JSON, no commentary, in exactly this shape:
+{
+  "scenarios": [
+    {
+      "scenario": "<scenario id, copied exactly>",
+      "search": {"roman": "...", "urdu": "..."},
+      "steps": [
+        {
+          "intent_id": "<copied exactly>",
+          "roman": {"P1": "...", "P2": "...", "P3": "..."},
+          "urdu":  {"P1": "...", "P2": "...", "P3": "..."}
+        }
+      ]
+    }
+  ]
+}
+
+This batch has 10 scenarios and 34 steps. Include EVERY scenario and EVERY step
+below, in the same order. Do not stop early.
+
+SCENARIOS:
+[
+ {
+  "scenario": "soda_1940559",
+  "title": "New Job Interview",
+  "summary": "You meet a new boss to talk about your new job.",
+  "steps": [
+   {
+    "intent_id": "soda_1940559::introduce_yourself",
+    "goal": "Introduce yourself"
+   },
+   {
+    "intent_id": "soda_1940559::ask_job",
+    "goal": "Ask about the boss's job"
+   },
+   {
+    "intent_id": "soda_1940559::share_interest",
+    "goal": "Share your interest"
+   },
+   {
+    "intent_id": "soda_1940559::say_goodbye",
+    "goal": "Close the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_2004982",
+  "title": "Finished Race",
+  "summary": "You talk about finishing a race and feeling tired.",
+  "steps": [
+   {
+    "intent_id": "soda_2004982::express_excitement",
+    "goal": "Show excitement about finishing."
+   },
+   {
+    "intent_id": "soda_2004982::mention_tiredness",
+    "goal": "Tell the coach you feel tired."
+   },
+   {
+    "intent_id": "soda_2004982::receive_advice",
+    "goal": "Acknowledge the coach's suggestion to get water."
+   },
+   {
+    "intent_id": "soda_2004982::close_conversation",
+    "goal": "Politely end the chat."
+   }
+  ]
+ },
+ {
+  "scenario": "soda_2039031",
+  "title": "Street Sale",
+  "summary": "You sell an item to a passerby",
+  "steps": [
+   {
+    "intent_id": "soda_2039031::show_items",
+    "goal": "Show what you have for sale"
+   },
+   {
+    "intent_id": "soda_2039031::ask_price",
+    "goal": "Tell the price of the shirt"
+   },
+   {
+    "intent_id": "soda_2039031::accept_payment",
+    "goal": "Thank the customer and close politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_2142436",
+  "title": "Game Start",
+  "summary": "You agree to play in the soccer match.",
+  "steps": [
+   {
+    "intent_id": "soda_2142436::agree_to_play",
+    "goal": "Tell the coach you are ready to play."
+   },
+   {
+    "intent_id": "soda_2142436::confirm_start",
+    "goal": "Ask the coach if you will start the game."
+   },
+   {
+    "intent_id": "soda_2142436::thank_goodbye",
+    "goal": "Thank the coach and say goodbye."
+   }
+  ]
+ },
+ {
+  "scenario": "soda_2146390",
+  "title": "Buy an Ice Cream",
+  "summary": "You buy a strawberry ice cream at a local shop.",
+  "steps": [
+   {
+    "intent_id": "soda_2146390::ask_for_icecream",
+    "goal": "Ask for a strawberry ice cream"
+   },
+   {
+    "intent_id": "soda_2146390::pay_and_receive",
+    "goal": "Pay and receive the ice cream"
+   },
+   {
+    "intent_id": "soda_2146390::close_conversation",
+    "goal": "Thank the cashier and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_2162131",
+  "title": "Catching the Bus",
+  "summary": "You run to catch the bus and chat with the driver.",
+  "steps": [
+   {
+    "intent_id": "soda_2162131::thank_driver",
+    "goal": "Thank the driver for letting you on."
+   },
+   {
+    "intent_id": "soda_2162131::ask_about_day",
+    "goal": "Ask how the driver's day is going."
+   },
+   {
+    "intent_id": "soda_2162131::close_conversation",
+    "goal": "Say goodbye and end the chat."
+   }
+  ]
+ },
+ {
+  "scenario": "soda_2243333",
+  "title": "Concert Tickets",
+  "summary": "You buy tickets to see your favorite band and talk about the concert with a friend.",
+  "steps": [
+   {
+    "intent_id": "soda_2243333::talk_about_tickets",
+    "goal": "Tell your friend you bought tickets"
+   },
+   {
+    "intent_id": "soda_2243333::ask_about_seats",
+    "goal": "Ask if the seats are good"
+   },
+   {
+    "intent_id": "soda_2243333::share_first_time",
+    "goal": "Tell your friend it's your first concert"
+   },
+   {
+    "intent_id": "soda_2243333::goodbye",
+    "goal": "Thank your friend and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_224613",
+  "title": "Victory Celebration",
+  "summary": "You will talk about winning a football match and thank your coach.",
+  "steps": [
+   {
+    "intent_id": "soda_224613::thank_coach",
+    "goal": "Thank the coach for the opportunity"
+   },
+   {
+    "intent_id": "soda_224613::acknowledge_teammates",
+    "goal": "Mention teammates deserve credit"
+   },
+   {
+    "intent_id": "soda_224613::express_future",
+    "goal": "Talk about future in football"
+   },
+   {
+    "intent_id": "soda_224613::close_conversation",
+    "goal": "Thank the coach and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_2322221",
+  "title": "New Car Search",
+  "summary": "You visit a car shop to find a new car.",
+  "steps": [
+   {
+    "intent_id": "soda_2322221::ask_type",
+    "goal": "Ask what kind of car you want"
+   },
+   {
+    "intent_id": "soda_2322221::show_features",
+    "goal": "Ask about car features"
+   },
+   {
+    "intent_id": "soda_2322221::close_conversation",
+    "goal": "Thank the assistant and leave"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_2337112",
+  "title": "Discussing Mistakes",
+  "summary": "You talk to your boss about recent work mistakes and how to improve",
+  "steps": [
+   {
+    "intent_id": "soda_2337112::explain_first_mistake",
+    "goal": "Explain the first mistake and why it happened"
+   },
+   {
+    "intent_id": "soda_2337112::explain_second_mistake",
+    "goal": "Explain the second mistake and how it happened"
+   },
+   {
+    "intent_id": "soda_2337112::close_conversation",
+    "goal": "Close the talk politely, thanking the boss"
+   }
+  ]
+ }
+]

@@ -1,0 +1,208 @@
+{
+  "labels": [
+    {
+      "query_id": "B01313",
+      "best_step": "order_drink",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00362",
+      "best_step": "close_conversation",
+      "also_acceptable": [
+        "thank_driver"
+      ],
+      "language": "urdu_script",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00487",
+      "best_step": "confirm_ready",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B01476",
+      "best_step": "ask_price",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00594",
+      "best_step": "greet_back",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00992",
+      "best_step": "ask_feedback",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00909",
+      "best_step": "thank_and_leave",
+      "also_acceptable": [],
+      "language": "english",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00367",
+      "best_step": "none",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "yes",
+      "confidence": "medium"
+    },
+    {
+      "query_id": "B01287",
+      "best_step": "ask_about_grandmother",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B01452",
+      "best_step": "close",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00807",
+      "best_step": "none",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "yes",
+      "confidence": "medium"
+    },
+    {
+      "query_id": "B00757",
+      "best_step": "close_conversation",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00128",
+      "best_step": "greet_and_ask",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00224",
+      "best_step": "vacuum_floor",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B01335",
+      "best_step": "close_conversation",
+      "also_acceptable": [
+        "pay_and_greet"
+      ],
+      "language": "roman_urdu",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B01047",
+      "best_step": "ask_price",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B01004",
+      "best_step": "offer_help",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B01169",
+      "best_step": "ask_main_details",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B01228",
+      "best_step": "closing",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "no",
+      "confidence": "medium"
+    },
+    {
+      "query_id": "B00770",
+      "best_step": "close_conversation",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00852",
+      "best_step": "offer_ride",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00640",
+      "best_step": "close_conversation",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00847",
+      "best_step": "plan_next",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00651",
+      "best_step": "state_resignation",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00997",
+      "best_step": "ask_next_steps",
+      "also_acceptable": [],
+      "language": "english",
+      "natural": "yes",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "scenarios": [
+    {
+      "scenario": "soda_3108865",
+      "search": {
+        "roman": "bicycle ride plan",
+        "urdu": "سائیکل کی سواری"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_3108865::confirm_meeting_spot",
+          "roman": {
+            "P1": "park k gate pe milna h na final btao",
+            "P2": "Tasdeeq kar dein, hum chowk wale petrol pump par milenge na?",
+            "P3": "beta masjid kay bahar milain gay na paka bata do"
+          },
+          "urdu": {
+            "P1": "یار مین مارکیٹ والے اسٹاپ پہ آنا ہے نا کنفرم کر دے",
+            "P2": "تو کل صبح ہم دونوں نہر کے پُل پر جمع ہو رہے ہیں؟",
+            "P3": "اے بھیا دروازے کے باہر انتظار کروں یا اندر میدان میں آؤں"
+          }
+        },
+        {
+          "intent_id": "soda_3108865::talk_motivation",
+          "roman": {
+            "P1": "yr fit rehne k lye cycle chala rha sath chalo motivation do",
+            "P2": "Main sehat behtar karna chahta hoon, aap hosla barhayein to roz chalaunga.",
+            "P3": "beta tabyat sust rehti he himmat bandhao ta k roz niklun"
+          },
+          "urdu": {
+            "P1": "تھوڑا وزن کم کرنا ہے یار، بس تو حوصلہ دیتا رہنا",
+            "P2": "آج کل بیٹھے رہنے سے تھکن ہوتی ہے، آپ کا ساتھ حوصلہ دے گا۔",
+            "P3": "دل چاہتا ہے ہوا کھا کر تندرست رہوں، ذرا تم بھی ساتھ دیا کرو"
+          }
+        },
+        {
+          "intent_id": "soda_3108865::choose_route",
+          "roman": {
+            "P1": "chlo service road se chlte hn seedha aur khula h",
+            "P2": "Mere khayal mein park ke andar wala track sab se asan rahega.",
+            "P3": "chalo kachi sarak say chaltay han garian wahan kam hoti han"
+          },
+          "urdu": {
+            "P1": "یار کالونی کا راؤنڈ لگا لیتے ہیں، ٹریفک نہیں ہوگا",
+            "P2": "ہم جھیل والی جانب سے سیدھے راستے جا کر واپس آجائیں تو بہتر ہے۔",
+            "P3": "بیٹا درختوں کے نیچے والا سادہ راستہ پکڑ لو آرام رہے گا"
+          }
+        },
+        {
+          "intent_id": "soda_3108865::close_conversation",
+          "roman": {
+            "P1": "done scene thx bro subah ready rehna",
+            "P2": "Mashware ka bohot shukriya, kal subah waqt par mulaqat hogi.",
+            "P3": "shukrya bacha ab sota hun fajar kay bad milain gay"
+          },
+          "urdu": {
+            "P1": "صحیح ہو گیا یار، سائیکل ریڈی رکھنا بائے",
+            "P2": "اچھی منصوبہ بندی کا شکریہ، کل ملاقات رہے گی۔",
+            "P3": "بڑی مہربانی بیٹا، اب آرام کرتا ہوں صبح سویرے نکلیں گے"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_3114782",
+      "search": {
+        "roman": "cake khane ki maafi",
+        "urdu": "کیک پر معافی"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_3114782::admit_lie",
+          "roman": {
+            "P1": "sorry yar jhot bola tha last cake maine hi khaya tha",
+            "P2": "Main sach batana chahta hoon, aakhri cake ka tukra maine khaya tha.",
+            "P3": "muaf karna ji wo aakhri cake mujh say hi khaya gya tha"
+          },
+          "urdu": {
+            "P1": "سچ بتا رہا ہوں اب، فریج والا کیک میں نے ہی اڑایا تھا",
+            "P2": "مجھے افسوس ہے میں نے بات چھپائی، حقیقت یہ ہے وہ میں نے کھایا۔",
+            "P3": "شرمندہ ہوں بیٹا، رات کو بھوک لگی تھی تو جھوٹ بول گیا"
+          }
+        },
+        {
+          "intent_id": "soda_3114782::promise_truth",
+          "roman": {
+            "P1": "pkka promise agli bar seedha sach bolun ga",
+            "P2": "Main waada karta hoon aainda hamesha sach aur imandari se kaam lunga.",
+            "P3": "wada he ji ab say kabhi jhot nahin bolun ga"
+          },
+          "urdu": {
+            "P1": "پکی بات ہے یار آئندہ کبھی ڈراما نہیں کروں گا سیدھا بتا دوں گا",
+            "P2": "آپ بھروسہ رکھیں، مستقبل میں ہمیشہ سچائی کے ساتھ پیش آؤں گا۔",
+            "P3": "اللہ گواہ ہے اب کبھی بات نہیں چھپاؤں گا تم سے"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_3245159",
+      "search": {
+        "roman": "shirt khareedna dukaan",
+        "urdu": "قمیص خریداری"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_3245159::ask_for_recommendation",
+          "roman": {
+            "P1": "bhai koi achi casual shirt recommend kro na",
+            "P2": "Mujhe office ke liye koi saaf aur decent shirt dikha sakte hain?",
+            "P3": "beta koi halka phulka suthra kurta ya shirt dikha do"
+          },
+          "urdu": {
+            "P1": "کوئی ٹرینڈی سی شرٹ سجیسٹ کرو یار اچھی لگے جو",
+            "P2": "میں ایسی قمیص ڈھونڈ رہا ہوں جو گرمی میں آرام دہ ہو، تجویز کریں۔",
+            "P3": "بھائی ذرا نئے ڈیزائن میں پکی سلائی والی شرٹ بتاؤ"
+          }
+        },
+        {
+          "intent_id": "soda_3245159::express_preference",
+          "roman": {
+            "P1": "ye white check wali bht fit lg rhi h",
+            "P2": "Mujhe yeh neeli aur saadi wali shirt zyada pasand aa rahi hai.",
+            "P3": "ye halkay sabz rang wali meri pasand ki he beta"
+          },
+          "urdu": {
+            "P1": "یار یہ مہرون والی زیادہ اٹریکٹو لگ رہی ہے مجھے",
+            "P2": "دوسری قطار میں لٹکی ہوئی گرے قمیص مجھے بہتر لگ رہی ہے۔",
+            "P3": "اے بیٹا وہ دھاری دار والی نکال دو دل کو بھائی ہے"
+          }
+        },
+        {
+          "intent_id": "soda_3245159::ask_price",
+          "roman": {
+            "P1": "iska kitna rate h bhai btao",
+            "P2": "Kya aap bata sakte hain is shirt ki qeemat kya hogi?",
+            "P3": "zara bolna bacha is kay kitnay lagay han"
+          },
+          "urdu": {
+            "P1": "اس قمیص کے پیسے کتنے ہیں ذرا چیک کرنا",
+            "P2": "مجھے اس لباس کا حتمی بھاؤ بتا دیجیے۔",
+            "P3": "بھائی جی اس کے دام کیا رکھے ہیں، صاف صاف بتانا"
+          }
+        },
+        {
+          "intent_id": "soda_3245159::close_purchase",
+          "roman": {
+            "P1": "ok ye pack kr do thx bhai",
+            "P2": "Theek hai main yeh khareed raha hoon, madad ka bohot shukriya.",
+            "P3": "chalo ji yehi bandh do bht meharbani beta"
+          },
+          "urdu": {
+            "P1": "ڈن ہے یہی لے رہا ہوں تھینکس بھائی",
+            "P2": "میں یہ قمیص خریدنے کو تیار ہوں، آپ کے وقت کا شکریہ۔",
+            "P3": "پکی بات ہے یہ لے لی میں نے، بہت نوازش بیٹا"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_3246856",
+      "search": {
+        "roman": "race khatam coach",
+        "urdu": "دوڑ مکمل کوچ"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_3246856::share_feeling",
+          "roman": {
+            "P1": "yr aj bht halka aur khush feel ho rha race k bad",
+            "P2": "Aaj daud khatam karke mujhe bohot sukoon aur itminan mila hai.",
+            "P3": "beta bara sukoon aya he akhir tak ja kar"
+          },
+          "urdu": {
+            "P1": "سر فل انرجی تھی آج مزہ آ گیا دوڑنے میں",
+            "P2": "ریس مکمل کرتے ہوئے مجھے بے حد فخر اور خوشی ہوئی۔",
+            "P3": "اللہ کا شکر ہے آج دل خوش ہو گیا، بہت اچھا لگا"
+          }
+        },
+        {
+          "intent_id": "soda_3246856::talk_time",
+          "roman": {
+            "P1": "is bar apna timing 2 min behtar hua h",
+            "P2": "Pichli dafa ke muqable mein mera waqt kaafi behtar raha hai.",
+            "P3": "aaj pehlay say thora jaldi pohancha hun ustad ji"
+          },
+          "urdu": {
+            "P1": "کوچ دیکھیں کل سے کتنے سیکنڈ تیز بھاگا ہوں میں",
+            "P2": "مجھے خوشی ہے کہ اس بار میں نے مقررہ وقت سے پہلے دوڑ ختم کی۔",
+            "P3": "سنا ہے آج میں نے اپنے پرانے وقت کو پیچھے چھوڑ دیا ہے"
+          }
+        },
+        {
+          "intent_id": "soda_3246856::thank_coach",
+          "roman": {
+            "P1": "thx coach sb apki mehnat ki waja se hua",
+            "P2": "Aapki lagatar rehnumai aur tawajjo ke liye bohot shukriya sir.",
+            "P3": "meharbani bacha teri sikhlai kay beghair mushkil tha"
+          },
+          "urdu": {
+            "P1": "بہت شکریہ سر، آپ کے ٹپس بڑے کام آئے",
+            "P2": "آپ نے بہت حوصلہ دیا، میں اس کا شکر گزار ہوں۔",
+            "P3": "اللہ تمہیں کامیاب کرے استاد، تمہاری وجہ سے یہ ممکن ہوا"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_3423044",
+      "search": {
+        "roman": "padosi se rozana baat",
+        "urdu": "پڑوسی کی آمد"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_3423044::greet_back",
+          "roman": {
+            "P1": "wsalam bhai kse ho ap",
+            "P2": "Walaikum assalam, main bilkul theek hoon aap kaise hain?",
+            "P3": "walikum slam ji aap sunao kaise han"
+          },
+          "urdu": {
+            "P1": "وعلیکم سلام انکل، خیریت سے ہیں نا",
+            "P2": "جی وعلیکم السلام، بڑا اچھا لگا آپ سے مل کر۔",
+            "P3": "سلام بھیا، اللہ کا کرم ہے آپ سناؤ کیسے آنا ہوا"
+          }
+        },
+        {
+          "intent_id": "soda_3423044::ask_day",
+          "roman": {
+            "P1": "aj kl kia scene chl rha apka",
+            "P2": "Aaj ke din aapne kya kya masroofiyat rakhi hai?",
+            "P3": "or sunao aj subah say kia kartay rahay ho ji"
+          },
+          "urdu": {
+            "P1": "آج کل کیا چل رہا ہے گھر میں سب ٹھیک",
+            "P2": "پوچھنا تھا کہ آج کا دن آپ کا کیسا گزر رہا ہے؟",
+            "P3": "بھائی آج کون سے کام نمٹائے ہیں ذرا حال سناؤ"
+          }
+        },
+        {
+          "intent_id": "soda_3423044::share_activity",
+          "roman": {
+            "P1": "subah jogging k lye gya tha park bht thnda mosam tha",
+            "P2": "Main aaj subah sawere sair aur daud ke liye park gaya tha.",
+            "P3": "fajar k baad thora taiz chala tha bagh main maza aya"
+          },
+          "urdu": {
+            "P1": "میں تو آج سویرے ہی دوڑ لگا کے آیا ہوں گراؤنڈ میں",
+            "P2": "میں نے اپنی صبح کی ورزش اور دوڑ مکمل کر لی ہے۔",
+            "P3": "جی صبح اٹھ کر نہر کے ساتھ دوڑنے نکل گیا تھا"
+          }
+        },
+        {
+          "intent_id": "soda_3423044::close_conversation",
+          "roman": {
+            "P1": "chlo bhai andar jata hn milte hn phir",
+            "P2": "Aapse guftugu karke acha laga, ab main chalta hoon Allah hafiz.",
+            "P3": "acha bacha ab chaye peeni he phir gap lagay gi"
+          },
+          "urdu": {
+            "P1": "اوکے انکل ملتے رہیں گے اللہ حافظ",
+            "P2": "اچھا اب گھر میں کام یاد آیا، اپنا خیال رکھیے گا۔",
+            "P3": "اللہ حافظ بیٹا، تم سے مل کر خوشی ہوئی چلتا ہوں"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_3556217",
+      "search": {
+        "roman": "subah ammi nashta",
+        "urdu": "صبح سلام ناشتہ"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_3556217::greet_mother",
+          "roman": {
+            "P1": "aoa ammi morning kesi hn ap",
+            "P2": "Assalam o alaikum ammi jaan, subah bakhair aap kaisi hain?",
+            "P3": "salam maa ji rat neend kaisi aayi tabiyat theek he"
+          },
+          "urdu": {
+            "P1": "صبح بخیر امی، اٹھ گئی ہیں آپ",
+            "P2": "سلام امی جان، امید ہے آپ نے اچھی نیند لی ہوگی۔",
+            "P3": "وعلیکم السلام امی جی، آج صبح بہت سکون کی لگ رہی ہے"
+          }
+        },
+        {
+          "intent_id": "soda_3556217::talk_dream",
+          "roman": {
+            "P1": "ammi raat bht ajeeb khwab dekha m urh rha tha",
+            "P2": "Raat ko maine ek dilchasp khwab dekha ke main paharon par hoon.",
+            "P3": "raat ko khwab main purana ghar or bachpan kay dost dekhay"
+          },
+          "urdu": {
+            "P1": "آج عجیب سپنا آیا امی لگ رہا تھا میں پیپر بھول گیا",
+            "P2": "مجھے رات ایک خوبصورت خواب آیا تھا جس میں سمندر نظر آیا۔",
+            "P3": "اے جی رات آنکھ لگی تو گاؤں کا پرانا باغ یاد آیا خواب میں"
+          }
+        },
+        {
+          "intent_id": "soda_3556217::choose_breakfast",
+          "roman": {
+            "P1": "nashte m paratha aur chai bna dein plz",
+            "P2": "Aaj nashte mein main anda toast aur chai lena pasand karunga.",
+            "P3": "mujay to sada doodh patti or makhan roti dy do"
+          },
+          "urdu": {
+            "P1": "امی آج آملیٹ اور پراٹھا کھانے کا موڈ ہے",
+            "P2": "میں آج دلیہ اور ایک کپ قہوہ لوں گا، شکریہ۔",
+            "P3": "اگر چنے اور حلوہ پوری مل جائے تو مزہ آ جائے جی"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_362929",
+      "search": {
+        "roman": "aram deh kapray dost",
+        "urdu": "آرام دہ کپڑے"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_362929::talk_about_comfort",
+          "roman": {
+            "P1": "uff ye track suit pehn k jan aa gai bht comfy h",
+            "P2": "Ghar aakar khule aur naram kapre pehan kar bara sukoon mila hai.",
+            "P3": "ye dheela shalwar qameez pehn kr ab bara aram aya he"
+          },
+          "urdu": {
+            "P1": "یار یہ نئے ٹراؤزر اتنے سوفٹ ہیں مزہ آ گیا پہن کے",
+            "P2": "تبدیل کرنے کے بعد واقعی جسم کو کافی راحت محسوس ہو رہی ہے۔",
+            "P3": "ہائے رب کا شکر ہے ڈھیلا جوڑا پہن کر سانس آیا"
+          }
+        },
+        {
+          "intent_id": "soda_362929::share_job_thoughts",
+          "roman": {
+            "P1": "yr soch rha hn job switch kr lun yahan mza nai rha",
+            "P2": "Aaj kal main soch raha hoon ke apni maujooda naukri tabdeel kar loon.",
+            "P3": "dil kar raha he ab kisi aur jaga kaam dekh lun"
+          },
+          "urdu": {
+            "P1": "سچ بتاؤں تو میرا مائنڈ بن رہا ہے نئی جاب ڈھونڈنے کا",
+            "P2": "میرا ارادہ بن رہا ہے کہ کسی بہتر ادارے میں کوشش کروں۔",
+            "P3": "اے بھائی یہاں دل نہیں لگ رہا، سوچتا ہوں کام بدل لوں"
+          }
+        },
+        {
+          "intent_id": "soda_362929::close_conversation",
+          "roman": {
+            "P1": "thx sunne k lye yar ab sota hn bye",
+            "P2": "Meri baat samajhne ka shukriya, phir kisi din mulaqat hogi Allah hafiz.",
+            "P3": "shukrya bacha gup shup kr k halka ho gya chalta hun"
+          },
+          "urdu": {
+            "P1": "اچھا یار تھینکس اب کل چائے پہ بات کرتے ہیں",
+            "P2": "اتنی توجہ سے سننے کا شکریہ، شب بخیر۔",
+            "P3": "اللہ تجھے خوش رکھے بھائی، اب آرام کرنے جا رہا ہوں"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_3692675",
+      "search": {
+        "roman": "bhai se haal chaal",
+        "urdu": "بھائی سے گفتگو"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_3692675::share_update",
+          "roman": {
+            "P1": "bas bhai aaj kl assignment aur office m phasa hun",
+            "P2": "Pichle kuch hafton se main apne kaam aur ghar mein masroof tha.",
+            "P3": "beta aaj kl bas subah sair or bazar k chakar chal rahay han"
+          },
+          "urdu": {
+            "P1": "یار آج کل بس نئی جاب کی بھاگ دوڑ چل رہی ہے",
+            "P2": "پچھلے دنوں کافی مصروف رہا ہوں، اب جا کر فرصت ملی ہے۔",
+            "P3": "اللہ کا شکر ہے بھائی، بس روزمرہ کے کاموں میں لگا رہا"
+          }
+        },
+        {
+          "intent_id": "soda_3692675::talk_future_plans",
+          "roman": {
+            "P1": "wese soch rha hn dobara uni join kr k degri puri krun",
+            "P2": "Main sanjeedgi se soch raha hoon ke apni adhoori taleem dobara shuru karoon.",
+            "P3": "meray dil mein khyal he k koi naya course seekhnay school jaun"
+          },
+          "urdu": {
+            "P1": "اب میرا پلان ہے اگلے سمسٹر سے پھر کالج جوائن کر لوں",
+            "P2": "میں سوچ رہا ہوں کہ مزید پڑھائی کے لیے دوبارہ داخلہ لے لوں۔",
+            "P3": "جی میرا من ہے پڑھنے کا، شاید شام کی کلاسیں شروع کر دوں"
+          }
+        },
+        {
+          "intent_id": "soda_3692675::close_conversation",
+          "roman": {
+            "P1": "ok bro dua rakhna bad m call krun ga",
+            "P2": "Aapse baat karke bohot acha laga bhai, apna khayal rakhiyega.",
+            "P3": "bht shukrya beta ab phone rakhta hun Allah hafiz"
+          },
+          "urdu": {
+            "P1": "صحیح ہے بھائی پھر ملتے ہیں، ٹیک کیئر",
+            "P2": "بہت خوشی ہوئی آپ کی خیریت سن کر، خدا حافظ۔",
+            "P3": "اللہ تمہیں اپنے حفظ میں رکھے بھیا، سب کو سلام کہنا"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_3694672",
+      "search": {
+        "roman": "pencil udhaar dost",
+        "urdu": "پنسل مانگنا دوست"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_3694672::ask_pencil",
+          "roman": {
+            "P1": "oy extra pencil h kia dena zara",
+            "P2": "Maaf kijiye, kya aap mujhe ek minute ke liye pencil de sakte hain?",
+            "P3": "beta agar faltu pensil pari ho to zara dena"
+          },
+          "urdu": {
+            "P1": "یار ایک پنسل پکڑا دے میرا والا گم ہو گیا",
+            "P2": "کیا آپ کے پاس کوئی اضافی پنسل موجود ہے، استعمال کرنی تھی؟",
+            "P3": "اے بھائی ذرا پنسل ادھار دو لکھ کر ابھی دے دوں گا"
+          }
+        },
+        {
+          "intent_id": "soda_3694672::thank_friend",
+          "roman": {
+            "P1": "thx bro bach gya aj to",
+            "P2": "Bohot shukriya, kaam khatam karke main foran wapas kar doonga.",
+            "P3": "shukrya bacha khush raho baray waqt pay kam aayi"
+          },
+          "urdu": {
+            "P1": "تھینک یو جانی، لیفٹ ہو جاتا ورنہ آج",
+            "P2": "مدد کے لیے شکریہ، ابھی واپس لوٹا دیتا ہوں۔",
+            "P3": "بڑی مہربانی بھیا، اللہ تجھے برکت دے"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_3816495",
+      "search": {
+        "roman": "naukri chhorna school job",
+        "urdu": "استعفیٰ نئی نوکری"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_3816495::state_resignation",
+          "roman": {
+            "P1": "sir main job chor rha hn aj btaane aya tha",
+            "P2": "Sir, afsos ke sath batana hai ke main apni naukri chhor raha hoon.",
+            "P3": "sahib main nay soch lia he k ye nokri ab chhorni paray gi"
+          },
+          "urdu": {
+            "P1": "باس ایک اپڈیٹ تھی میں یہاں سے ری زائن کر رہا ہوں",
+            "P2": "جناب، میں باقاعدہ اس عہدے سے دستبردار ہونے کا اعلان کر رہا ہوں۔",
+            "P3": "جی معاف کرنا صاحب، اب مزید یہاں کام نہیں کر پاؤں گا"
+          }
+        },
+        {
+          "intent_id": "soda_3816495::explain_new_job",
+          "roman": {
+            "P1": "pas walay school m safai wali job mil gai h",
+            "P2": "Mujhe ilaqay ke school mein safai ka kaam mil gaya hai jo asaan hai.",
+            "P3": "muhallay kay ischool main safai ki nokri lag gai he beta"
+          },
+          "urdu": {
+            "P1": "محلے کے اسکول میں کلینر کی جگہ مل گئی تھی اس لیے",
+            "P2": "دراصل گھر کے قریب ایک اسکول میں صفائی ستھرائی کا کام مل گیا ہے۔",
+            "P3": "سامنے والے مدرسے میں جھاڑو صفائی کا کام پکا ہو گیا ہے جی"
+          }
+        },
+        {
+          "intent_id": "soda_3816495::confirm_decision",
+          "roman": {
+            "P1": "han g full sure hn faisla kr lia h",
+            "P2": "Ji main poori tarah mutmain hoon, yeh mera final faisla hai.",
+            "P3": "haan sahib pakki bat he soch samaj kar faisla kia he"
+          },
+          "urdu": {
+            "P1": "بالکل کنفرم ہے سر، کوئی شک نہیں ہے اب",
+            "P2": "جی، میں نے بہت سوچ بچار کے بعد یہ حتمی فیصلہ کیا ہے۔",
+            "P3": "جی صاحب اب پیچھے نہیں ہٹوں گا، یہی ٹھیک لگتا ہے"
+          }
+        },
+        {
+          "intent_id": "soda_3816495::polite_closing",
+          "roman": {
+            "P1": "thx sir itna time rakhne k lye bye",
+            "P2": "Ab tak ke tawun ka bohot shukriya sir, Allah hafiz.",
+            "P3": "bht meharbani sahib Allah aapko khush rakhay"
+          },
+          "urdu": {
+            "P1": "شکریہ باس، سب اچھا رہا آپ کے ساتھ اللہ حافظ",
+            "P2": "آپ کے رویے اور تعاون کا شکر گزار ہوں، اجازت دیجیے۔",
+            "P3": "بڑی نوازش جی، دعاؤں میں یاد رکھیے گا اب جاتا ہوں"
+          }
+        }
+      ]
+    }
+  ]
+}

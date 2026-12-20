@@ -1,0 +1,201 @@
+query_id,script,text,scenario,gold_step,gold_intent_id,roman_text_is_english,source
+B00347,roman,"Shukriya, goodbye!",soda_2146390,close_conversation,soda_2146390::close_conversation,0,groq-synthetic:openai/gpt-oss-20b
+B00852,urdu,سور، میں تمہیں کارنر پر پک کر لوں گا۔,soda_462584,offer_ride,soda_462584::offer_ride,0,groq-synthetic:openai/gpt-oss-120b
+B01413,roman,Acha lag raha hai. Kitne paise?,soda_haircut,pay,soda_haircut::pay,0,handwritten-template
+B01544,urdu,سائز غلط ہے۔,soda_return_item,explain_problem,soda_return_item::explain_problem,0,handwritten-template
+B01297,roman,Mujhe 2 baje raat tak neend nahi aayi.,soda_841239,mention_tiredness,soda_841239::mention_tiredness,0,groq-synthetic:openai/gpt-oss-120b
+B00584,urdu,میرا وقت 25 منٹ تھا,soda_3246856,talk_time,soda_3246856::talk_time,0,groq-synthetic:openai/gpt-oss-20b
+B00989,roman,"Sorry, I know my work hasn't been good",soda_520485,acknowledge_issue,soda_520485::acknowledge_issue,1,groq-synthetic:openai/gpt-oss-120b
+B00450,urdu,کل دام کیا ہے؟,soda_2490105,ask_price,soda_2490105::ask_price,0,groq-synthetic:openai/gpt-oss-120b
+B00981,roman,Mujhe kisi aur jagah jana hai.,soda_5186067,explain_reason,soda_5186067::explain_reason,0,groq-synthetic:openai/gpt-oss-20b
+B01052,urdu,مجھے ۹۰،۰۰۰ روپے پیش کرنا ہے۔,soda_53542,negotiate_price,soda_53542::negotiate_price,0,groq-synthetic:openai/gpt-oss-20b
+B00383,roman,Unhein tamam credit milna chahiye.,soda_224613,acknowledge_teammates,soda_224613::acknowledge_teammates,0,groq-synthetic:openai/gpt-oss-20b
+B01032,urdu,میرے پاس ایک نئی نوکری ہے ٹیک کمپنی میں۔,soda_5277441,share_job,soda_5277441::share_job,0,groq-synthetic:openai/gpt-oss-20b
+B01083,roman,"I'll have the chicken biryani, please.",soda_537909,place_food_order,soda_537909::place_food_order,1,groq-synthetic:openai/gpt-oss-120b
+B00486,urdu,آج صبح اٹھا اور سوچا کہ اب وقت ہے۔,soda_266322,explain_reason,soda_266322::explain_reason,0,groq-synthetic:openai/gpt-oss-120b
+B00019,roman,Bohat shukriya. Allah hafiz.,kiryana_shop,close,kiryana_shop::close,0,handwritten
+B00048,urdu,میرا نام علی ہے۔,reception,give_details,reception::give_details,0,handwritten
+B00759,roman,Aaj raat mere ghar aao.,soda_4170415,invite_to_house,soda_4170415::invite_to_house,0,groq-synthetic:qwen/qwen3.8-27b
+B01196,urdu,شکریہ ترقی کے لیے، میں قدر کرتا ہوں,soda_6211195,express_gratitude,soda_6211195::express_gratitude,0,groq-synthetic:openai/gpt-oss-120b
+B00885,roman,Mere paas tha jab mein zameen par baitha tha.,soda_4723166,describe_last_action,soda_4723166::describe_last_action,0,groq-synthetic:openai/gpt-oss-120b
+B00148,urdu,ہم چل کر جا سکتے ہیں,soda_1417467,plan_route,soda_1417467::plan_route,0,groq-synthetic:openai/gpt-oss-20b
+B00299,roman,Mujhe yaqeen nahi ke race khatam kar li!,soda_2004982,express_excitement,soda_2004982::express_excitement,0,groq-synthetic:openai/gpt-oss-120b
+B00478,urdu,ویک اینڈ کا انتظار ہے آرام کے لیے۔,soda_2587543,talk_about_weekend_plans,soda_2587543::talk_about_weekend_plans,0,groq-synthetic:openai/gpt-oss-120b
+B00487,roman,"Haan, ab main cut ke liye tayyar hoon.",soda_266322,confirm_ready,soda_266322::confirm_ready,0,groq-synthetic:openai/gpt-oss-120b
+B01434,urdu,بہت شکریہ۔ اللہ حافظ۔,soda_introductions,close,soda_introductions::close,0,handwritten-template
+B00099,roman,Kya koi kitabain hain?,soda_1289457,ask_books,soda_1289457::ask_books,0,groq-synthetic:openai/gpt-oss-20b
+B00906,urdu,میں کھانا خریدنا چاہتا ہوں۔ یہ 10 روپے کا ہے۔,soda_499461,buy_and_pay,soda_499461::buy_and_pay,0,groq-synthetic:openai/gpt-oss-20b
+B00839,roman,"Hello, dost! Mein bike chal raha hoon.",soda_4540116,greet_and_ride,soda_4540116::greet_and_ride,0,groq-synthetic:openai/gpt-oss-20b
+B01268,urdu,مجھے ایک بڑا آئسڈ لاتے چاہیے، پلیز۔,soda_780164,ask_order,soda_780164::ask_order,0,groq-synthetic:openai/gpt-oss-20b
+B00913,roman,Kya mujhe ek gallon dhoodh mil sakta hai?,soda_4994667,ask_for_milk,soda_4994667::ask_for_milk,0,groq-synthetic:openai/gpt-oss-20b
+B00086,urdu,آپ کا پہلا پروجیکٹ کیا ہے جس میں میں کام کروں؟,soda_1281651,ask_about_project,soda_1281651::ask_about_project,0,groq-synthetic:openai/gpt-oss-120b
+B00677,roman,Badlaav jald hi ho jayenge.,soda_3821573,confirm_changes,soda_3821573::confirm_changes,0,groq-synthetic:openai/gpt-oss-120b
+B01114,urdu,یہ الجھن بھرا ہے۔,soda_5741593,ask_problem,soda_5741593::ask_problem,0,groq-synthetic:openai/gpt-oss-20b
+B01017,roman,"Aap ka shukriya dekhne ke liye, coach!",soda_5266040,greet_and_celebrate,soda_5266040::greet_and_celebrate,0,groq-synthetic:openai/gpt-oss-20b
+B00246,urdu,شکریہ، ماں۔ الوداع!,soda_1730001,goodbye,soda_1730001::goodbye,0,groq-synthetic:openai/gpt-oss-20b
+B01325,roman,Yahan hai. Shukriya!,soda_853441,pay_and_greet,soda_853441::pay_and_greet,0,groq-synthetic:openai/gpt-oss-20b
+B00770,urdu,ٹھیک ہے، 8 بجے ملتے ہیں۔,soda_4170415,close_conversation,soda_4170415::close_conversation,0,groq-synthetic:qwen/qwen3.8-27b
+B00055,roman,"Hello, I am fine. And you?",soda_1012191,greet,soda_1012191::greet,1,groq-synthetic:openai/gpt-oss-20b
+B00318,urdu,میں شرٹس، کتابیں اور ٹرنکیٹس بیچ رہا ہوں۔,soda_2039031,show_items,soda_2039031::show_items,0,groq-synthetic:openai/gpt-oss-120b
+B00193,roman,"Do roti aur barah anda, please.",soda_1662305,confirm_items,soda_1662305::confirm_items,1,groq-synthetic:openai/gpt-oss-20b
+B00260,urdu,گاڑی اچھی طرح سے نہیں چل رہی تھی اور عجیب آواز آتی تھی۔,soda_1904649,ask_about_issue,soda_1904649::ask_about_issue,0,groq-synthetic:openai/gpt-oss-20b
+B00067,roman,Thanks a lot. See you later!,soda_1012191,close,soda_1012191::close,1,groq-synthetic:openai/gpt-oss-20b
+B00940,urdu,مجھے ایک گلاس پانی چاہیے، پلیز۔,soda_5153261,ask_for_water,soda_5153261::ask_for_water,0,groq-synthetic:openai/gpt-oss-20b
+B00337,roman,"Thanks, alvida!",soda_2142436,thank_goodbye,soda_2142436::thank_goodbye,1,groq-synthetic:openai/gpt-oss-120b
+B01124,urdu,مجھے لائبریری کارڈ چاہیے۔,soda_5849931,request_card,soda_5849931::request_card,0,groq-synthetic:qwen/qwen3.8-27b
+B00697,roman,Main groceries dhoond raha hoon.,soda_3871543,greet_and_state_need,soda_3871543::greet_and_state_need,0,groq-synthetic:openai/gpt-oss-120b
+B00830,urdu,پلیز مجھے وہ کھلونا دے۔,soda_4399330,ask_for_toy,soda_4399330::ask_for_toy,0,groq-synthetic:openai/gpt-oss-20b
+B00999,roman,"Thank you, goodbye",soda_520485,close_conversation,soda_520485::close_conversation,1,groq-synthetic:openai/gpt-oss-120b
+B00324,urdu,شکریہ، اچھا دن ہو!,soda_2039031,accept_payment,soda_2039031::accept_payment,0,groq-synthetic:openai/gpt-oss-120b
+B00387,roman,Mujhe ummeed hai ke main khelte rahunga.,soda_224613,express_future,soda_224613::express_future,0,groq-synthetic:openai/gpt-oss-20b
+B00084,urdu,مجھے خوشی ہے جائن کر کے سب کے ساتھ کام کرنے کی,soda_1281651,express_excitement,soda_1281651::express_excitement,0,groq-synthetic:openai/gpt-oss-120b
+B00967,roman,Maine abhi ek kitab khatam ki,soda_5181630,talk_about_reading,soda_5181630::talk_about_reading,0,groq-synthetic:openai/gpt-oss-20b
+B01490,urdu,وعلیکم السلام، سب خیریت۔,soda_neighbour,greet,soda_neighbour::greet,0,handwritten-template
+B00159,roman,"Main bohat acha mehsoos kar raha hoon, shukriya. Aap kaise hain?",soda_1581018,greet_and_compliment,soda_1581018::greet_and_compliment,0,groq-synthetic:openai/gpt-oss-120b
+B00410,urdu,میں ہڑبڑی کی وجہ سے پارٹس غلط جگہ رکھ دیا۔,soda_2337112,explain_first_mistake,soda_2337112::explain_first_mistake,0,groq-synthetic:openai/gpt-oss-120b
+B00445,roman,"Shukriya, kal milte hain.",soda_2417202,close_conversation,soda_2417202::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B01204,urdu,شکریہ، میں شروع کرنے کا انتظار کر رہا ہوں۔ خدا حافظ!,soda_6211195,close_conversation,soda_6211195::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B00169,roman,"Shukriya, phir milte hain! Bye!",soda_1581018,close_conversation,soda_1581018::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B00248,urdu,ٹماٹر کتنے کے ہیں؟,soda_178126,ask_price,soda_178126::ask_price,0,groq-synthetic:qwen/qwen3.8-27b
+B01147,roman,Main ne padhai ki aur bagh mein walk ki.,soda_5854693,share_own_day,soda_5854693::share_own_day,0,groq-synthetic:openai/gpt-oss-120b
+B01506,urdu,چلو ساتھ چائے پیتے ہیں۔,soda_plans,suggest,soda_plans::suggest,0,handwritten-template
+B01313,roman,"Ek Coke, please.",soda_849511,order_drink,soda_849511::order_drink,1,groq-synthetic:openai/gpt-oss-120b
+B00812,urdu,شکریہ۔ خدا حافظ!,soda_4279058,close_and_give_card,soda_4279058::close_and_give_card,0,groq-synthetic:openai/gpt-oss-20b
+B00413,roman,Galat form istemal ki aur orders swap ho gaye.,soda_2337112,explain_second_mistake,soda_2337112::explain_second_mistake,0,groq-synthetic:openai/gpt-oss-120b
+B00710,urdu,تھینکس، الوداع۔,soda_3871543,close_conversation,soda_3871543::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B01459,roman,Yeh lijiye.,soda_library,give_card,soda_library::give_card,0,handwritten-template
+B01102,urdu,سوری، مجھے جانا ضروری ہے۔,soda_5702086,tell_farewell,soda_5702086::tell_farewell,0,groq-synthetic:openai/gpt-oss-120b
+B00847,roman,Chalein lake ke paas chal kar.,soda_4540116,plan_next,soda_4540116::plan_next,0,groq-synthetic:openai/gpt-oss-20b
+B00602,urdu,آج صبح چھوٹی سی جاگ کی۔,soda_3423044,share_activity,soda_3423044::share_activity,0,groq-synthetic:openai/gpt-oss-120b
+B00753,roman,"Main musician hoon, zyada tar rock music",soda_4102287,mention_job,soda_4102287::mention_job,1,groq-synthetic:openai/gpt-oss-120b
+B00926,urdu,میں صرف کال کرنا چاہتا تھا اور بتانا چاہتا ہوں کہ کتنا ہیکٹک ہے,soda_5136271,greet_and_explain,soda_5136271::greet_and_explain,0,groq-synthetic:openai/gpt-oss-120b
+B01029,roman,"Hi grandma, I am good, thanks.",soda_5277441,greet,soda_5277441::greet,1,groq-synthetic:openai/gpt-oss-20b
+B00788,urdu,میں بھی نئی گیم کھیل رہا ہوں۔,soda_4260429,share_game_status,soda_4260429::share_game_status,0,groq-synthetic:qwen/qwen3.8-27b
+B00655,roman,Mujhe school mein safai ki naukari mili hai.,soda_3816495,explain_new_job,soda_3816495::explain_new_job,0,groq-synthetic:qwen/qwen3.8-27b
+B01366,urdu,کرایہ کتنا ہے؟,soda_bus_ticket,ask_fare,soda_bus_ticket::ask_fare,0,handwritten-template
+B01257,roman,Ab main gym regular ja raha hoon aur khane mein sabziyan zyada daal raha hoon.,soda_76001,share_changes,soda_76001::share_changes,0,groq-synthetic:openai/gpt-oss-120b
+B00544,urdu,مجھے تازہ ہوا اور ایکسرسائز چاہیے، آپ میری حمایت کریں گے؟,soda_3108865,talk_motivation,soda_3108865::talk_motivation,0,groq-synthetic:openai/gpt-oss-120b
+B00059,roman,I need help with my training. Any tips?,soda_1012191,talk_training,soda_1012191::talk_training,1,groq-synthetic:openai/gpt-oss-20b
+B00204,urdu,کیا آپ مجھے ڈریس ریکمینڈ کر سکتی ہیں؟,soda_1667305,ask_for_recommendations,soda_1667305::ask_for_recommendations,0,groq-synthetic:openai/gpt-oss-120b
+B00331,roman,Kya main game start karun?,soda_2142436,confirm_start,soda_2142436::confirm_start,0,groq-synthetic:openai/gpt-oss-120b
+B01026,urdu,آپ کا شکریہ، کوچ۔ الوداع!,soda_5266040,close_conversation,soda_5266040::close_conversation,0,groq-synthetic:openai/gpt-oss-20b
+B01501,roman,"Shukriya, phir milenge.",soda_neighbour,close,soda_neighbour::close,0,handwritten-template
+B01004,urdu,کیا آپ کو ٹائر کی مدد چاہیے؟,soda_5249101,offer_help,soda_5249101::offer_help,0,groq-synthetic:openai/gpt-oss-120b
+B01471,roman,Mujhe aadha kilo pyaz chahiye.,soda_market,ask_item,soda_market::ask_item,0,handwritten-template
+B01130,urdu,مجھے سانا کہتے ہیں۔,soda_5849931,provide_name,soda_5849931::provide_name,0,groq-synthetic:qwen/qwen3.8-27b
+B01077,roman,Can I get a Coke?,soda_537909,ask_for_drink,soda_537909::ask_for_drink,1,groq-synthetic:openai/gpt-oss-120b
+B00454,urdu,میرے پاس 1500 روپے ہیں۔,soda_2490105,pay_money,soda_2490105::pay_money,0,groq-synthetic:openai/gpt-oss-120b
+B01181,roman,"Thanks, phir milte hain.",soda_60293,close_conversation,soda_60293::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B00664,urdu,آپ کے وقت کے لیے شکریہ۔ الوداع۔,soda_3816495,polite_closing,soda_3816495::polite_closing,0,groq-synthetic:qwen/qwen3.8-27b
+B01151,roman,"Shukriya, goodnight.",soda_5854693,close_conversation,soda_5854693::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B00242,urdu,مجھے پسند آیا، تمہیں بھی!,soda_1730001,ask_like,soda_1730001::ask_like,0,groq-synthetic:openai/gpt-oss-20b
+B00363,roman,Maine tickets kharide hain.,soda_2243333,talk_about_tickets,soda_2243333::talk_about_tickets,0,groq-synthetic:openai/gpt-oss-20b
+B00362,urdu,پھر شکریہ۔ پھر ملیں گے۔,soda_2162131,close_conversation,soda_2162131::close_conversation,0,groq-synthetic:qwen/qwen3.8-27b
+B00725,roman,"Shukriya, baad mein milte hain!",soda_3905449,close,soda_3905449::close,0,groq-synthetic:openai/gpt-oss-20b
+B00692,urdu,مجھے لگتا ہے سمجھ گیا۔,soda_3835946,confirm_understanding,soda_3835946::confirm_understanding,0,groq-synthetic:openai/gpt-oss-20b
+B00719,roman,Mujhe ek kilo chawal kharidna hai.,soda_3905449,buy,soda_3905449::buy,0,groq-synthetic:openai/gpt-oss-20b
+B00640,urdu,شکریہ، بعد میں بات کریں گے!,soda_3692675,close_conversation,soda_3692675::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B00507,roman,Mujhe aap ka card udhar chahiye kitab kharidne ke liye.,soda_2874948,ask_borrow_card,soda_2874948::ask_borrow_card,0,groq-synthetic:openai/gpt-oss-20b
+B00224,urdu,اب زمین وییکوم ہو گئی ہے۔,soda_1669400,vacuum_floor,soda_1669400::vacuum_floor,0,groq-synthetic:openai/gpt-oss-20b
+B00357,roman,Kya aapke liye busy din hai?,soda_2162131,ask_about_day,soda_2162131::ask_about_day,0,groq-synthetic:qwen/qwen3.8-27b
+B00156,urdu,شکریہ، بعد میں ملتے ہیں!,soda_1417467,close_conversation,soda_1417467::close_conversation,0,groq-synthetic:openai/gpt-oss-20b
+B00367,roman,Umeed hai acchi seats milengi.,soda_2243333,ask_about_seats,soda_2243333::ask_about_seats,0,groq-synthetic:openai/gpt-oss-20b
+B01476,urdu,کتنے کا ہے؟,soda_market,ask_price,soda_market::ask_price,0,handwritten-template
+B00785,roman,"Thanks, see you later. Bye!",soda_4227407,close_conversation,soda_4227407::close_conversation,1,groq-synthetic:openai/gpt-oss-120b
+B01232,urdu,میں ٹھیک ہوں، شکریہ!,soda_663923,greet_and_ask,soda_663923::greet_and_ask,0,groq-synthetic:openai/gpt-oss-20b
+B00095,roman,"Thanks, main kuch ideas par kaam karunga aur kal milte hain",soda_1281651,close_conversation,soda_1281651::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B01066,urdu,"ایک سیڈان 60,000 کلومیٹر کے ساتھ اسی قیمت میں ہے۔",soda_5368152,show_option,soda_5368152::show_option,0,groq-synthetic:openai/gpt-oss-120b
+B00495,roman,Mujhe ganit ki test mein A mila,soda_2794636,share_math_grade,soda_2794636::share_math_grade,0,groq-synthetic:openai/gpt-oss-20b
+B01452,urdu,شکریہ، پھر ملیں گے۔,soda_job_interview,close,soda_job_interview::close,0,handwritten-template
+B00339,roman,"Mujhe ek strawberry ice cream chahiye, please.",soda_2146390,ask_for_icecream,soda_2146390::ask_for_icecream,0,groq-synthetic:openai/gpt-oss-20b
+B01492,urdu,کیا آپ اپنی سیڑھی دے سکتے ہیں؟,soda_neighbour,ask_borrow,soda_neighbour::ask_borrow,0,handwritten-template
+B01169,roman,Kya chicken biryani mein koi side hai?,soda_60293,ask_main_details,soda_60293::ask_main_details,0,groq-synthetic:openai/gpt-oss-120b
+B01226,urdu,پریوار ٹھیک ہے؟,soda_654857,family_update,soda_654857::family_update,0,groq-synthetic:unrecorded
+B01047,roman,Iski keemat kitni hai?,soda_53542,ask_price,soda_53542::ask_price,0,groq-synthetic:openai/gpt-oss-20b
+B00772,urdu,ہی، آئی ایم ریڈی فار دی لیسن۔,soda_4227407,greet_teacher,soda_4227407::greet_teacher,0,groq-synthetic:openai/gpt-oss-120b
+B00511,roman,Mujhe mukhtalif cultures ki kitab kharidni hai.,soda_2874948,choose_book,soda_2874948::choose_book,0,groq-synthetic:openai/gpt-oss-20b
+B01162,urdu,کچھ خبر کچن کی؟,soda_6001878,request_update,soda_6001878::request_update,0,groq-synthetic:openai/gpt-oss-20b
+B01117,roman,X ko hum solve karte hain.,soda_5741593,identify_variable,soda_5741593::identify_variable,0,groq-synthetic:openai/gpt-oss-20b
+B01228,urdu,ملنے کا شکریہ!,soda_654857,closing,soda_654857::closing,0,groq-synthetic:unrecorded
+B00897,roman,"Hello, I need food.",soda_499461,greet_and_look,soda_499461::greet_and_look,1,groq-synthetic:openai/gpt-oss-20b
+B01122,urdu,جواب 6 ہے۔,soda_5741593,solve_step,soda_5741593::solve_step,0,groq-synthetic:openai/gpt-oss-20b
+B00997,roman,How can I move forward from here?,soda_520485,ask_next_steps,soda_520485::ask_next_steps,1,groq-synthetic:openai/gpt-oss-120b
+B00128,urdu,ٹھیک ہوں، شکریہ۔ اور آپ؟,soda_133915,greet_and_ask,soda_133915::greet_and_ask,0,groq-synthetic:openai/gpt-oss-120b
+B00605,roman,"Khayaal rakhna, alvida!",soda_3423044,close_conversation,soda_3423044::close_conversation,1,groq-synthetic:openai/gpt-oss-120b
+B00116,urdu,میں ایک چھوٹی دکان کھولنے کا پلان کر رہا ہوں۔,soda_1316257,give_reason,soda_1316257::give_reason,0,groq-synthetic:openai/gpt-oss-120b
+B00535,roman,"Shukriya, phir milenge!",soda_3055896,say_goodbye,soda_3055896::say_goodbye,0,groq-synthetic:openai/gpt-oss-20b
+B00594,urdu,ٹھیک ہوں، شکریہ!,soda_3423044,greet_back,soda_3423044::greet_back,0,groq-synthetic:openai/gpt-oss-120b
+B01423,roman,"Salam, main Ahmed hoon.",soda_introductions,say_name,soda_introductions::say_name,0,handwritten-template
+B01546,urdu,جی، یہ رسید ہے۔ بدل دیں۔,soda_return_item,choose_option,soda_return_item::choose_option,0,handwritten-template
+B00515,roman,"Shukriya, Maa. Agar zaroorat hui to bataungi.",soda_2874948,thank_and_close,soda_2874948::thank_and_close,1,groq-synthetic:openai/gpt-oss-20b
+B01192,urdu,شکریہ، میں اس کی قدر کرتا ہوں۔,soda_6041105,close_polite_thanks,soda_6041105::close_polite_thanks,0,groq-synthetic:openai/gpt-oss-120b
+B00807,roman,Mujhe try karna hai,soda_4279058,try_on_and_size,soda_4279058::try_on_and_size,0,groq-synthetic:openai/gpt-oss-20b
+B01106,urdu,لگ بھگ ریڈی ہوں، صرف کچھ چیزیں باقی ہیں۔,soda_5702086,confirm_packing,soda_5702086::confirm_packing,0,groq-synthetic:openai/gpt-oss-120b
+B00901,roman,Can I help you?,soda_499461,ask_for_help,soda_499461::ask_for_help,1,groq-synthetic:openai/gpt-oss-20b
+B01156,urdu,میرا کھانا کب تیار ہوگا؟,soda_6001878,ask_wait_time,soda_6001878::ask_wait_time,0,groq-synthetic:openai/gpt-oss-20b
+B00667,roman,"Sure, main dekh leta hoon.",soda_3821573,acknowledge_request,soda_3821573::acknowledge_request,1,groq-synthetic:openai/gpt-oss-120b
+B00928,urdu,مجھے تھوڑا اوورویلمڈ لگ رہا ہے لیکن ٹھیک ہوں,soda_5136271,express_feelings,soda_5136271::express_feelings,0,groq-synthetic:openai/gpt-oss-120b
+B00163,roman,"Yeh bohat achi khabar hai, mubarak ho!",soda_1581018,congratulate_job,soda_1581018::congratulate_job,0,groq-synthetic:openai/gpt-oss-120b
+B01348,urdu,سنوائی کا شکریہ۔ الوداع۔,soda_883437,close_polite,soda_883437::close_polite,0,groq-synthetic:openai/gpt-oss-120b
+B00765,roman,Mujhe Call of Duty khelna hai.,soda_4170415,suggest_activity,soda_4170415::suggest_activity,0,groq-synthetic:qwen/qwen3.8-27b
+B01272,urdu,یہ 350 روپے کا ہوگا۔,soda_780164,confirm_price,soda_780164::confirm_price,0,groq-synthetic:openai/gpt-oss-20b
+B00503,roman,"Shukriya, dadi. Khuda hafiz!",soda_2794636,close_conversation,soda_2794636::close_conversation,0,groq-synthetic:openai/gpt-oss-20b
+B00062,urdu,ٹھیک ہے، میں میلج بڑھانے کی کوشش کروں گا۔,soda_1012191,suggest_mileage,soda_1012191::suggest_mileage,0,groq-synthetic:openai/gpt-oss-20b
+B00263,roman,Spark plugs ganday the aur air filter jam gaya tha.,soda_1904649,confirm_fix,soda_1904649::confirm_fix,0,groq-synthetic:openai/gpt-oss-20b
+B01082,urdu,کچھ خاص ہے یہاں؟,soda_537909,ask_for_recommendation,soda_537909::ask_for_recommendation,0,groq-synthetic:openai/gpt-oss-120b
+B00671,roman,Mujhe kya likhna chahiye?,soda_3821573,ask_for_notes,soda_3821573::ask_for_notes,0,groq-synthetic:openai/gpt-oss-120b
+B00554,urdu,میں آپ کا شکریہ ادا کرتا ہوں، الوداع!,soda_3108865,close_conversation,soda_3108865::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B00945,roman,"Shukriya, baad mein milte hain!",soda_5153261,close_conversation,soda_5153261::close_conversation,0,groq-synthetic:openai/gpt-oss-20b
+B00992,urdu,کیا آپ بتا سکتے ہیں کہ مجھے کہاں بہتر ہونا چاہیے؟,soda_520485,ask_feedback,soda_520485::ask_feedback,0,groq-synthetic:openai/gpt-oss-120b
+B01525,roman,Ek cup chai de dein.,soda_restaurant,choose_drink,soda_restaurant::choose_drink,0,handwritten-template
+B01430,urdu,اور آپ کیا کرتے ہیں؟,soda_introductions,ask_back,soda_introductions::ask_back,0,handwritten-template
+B00237,roman,"Shukriya, alvida!",soda_1724169,close_conversation,soda_1724169::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B01014,urdu,شکریہ، پھر ملتے ہیں!,soda_5249101,close_conversation,soda_5249101::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B01515,roman,Bohat shukriya. Allah hafiz.,soda_plans,close,soda_plans::close,0,handwritten-template
+B01514,urdu,پہلے میرے گھر آ جاؤ۔,soda_plans,set_place,soda_plans::set_place,0,handwritten-template
+B00819,roman,Mujhe khud par bohat ghuroor hai.,soda_4299074,express_pride,soda_4299074::express_pride,0,groq-synthetic:qwen/qwen3.8-27b
+B00168,urdu,یہاں آرام سے بیٹھ جاؤ۔,soda_1581018,invite_to_stay,soda_1581018::invite_to_stay,0,groq-synthetic:openai/gpt-oss-120b
+B00909,roman,Thanks. See you later.,soda_499461,thank_and_leave,soda_499461::thank_and_leave,1,groq-synthetic:openai/gpt-oss-20b
+B00392,urdu,شکریہ، کوچ۔ خدا حافظ۔,soda_224613,close_conversation,soda_224613::close_conversation,0,groq-synthetic:openai/gpt-oss-20b
+B00627,roman,"Shukriya sunne ke liye, alvida!",soda_362929,close_conversation,soda_362929::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B01246,urdu,کیا میں کافی لے سکتا ہوں؟,soda_73280,order_coffee,soda_73280::order_coffee,0,groq-synthetic:openai/gpt-oss-20b
+B00435,roman,"Kya aap mujhe thoda feedback de sakte hain, please?",soda_2417202,request_feedback,soda_2417202::request_feedback,0,groq-synthetic:openai/gpt-oss-120b
+B00500,urdu,مجھے اسکول پلے میں لیڈ مل رہا ہے,soda_2794636,share_play_role,soda_2794636::share_play_role,0,groq-synthetic:openai/gpt-oss-20b
+B01055,roman,"Abhi 90,000 aur baad mein 10,000 dene ka irada hai.",soda_53542,final_agreement,soda_53542::final_agreement,0,groq-synthetic:openai/gpt-oss-20b
+B00870,urdu,مجھے اپنی سلیری کے لیے رپورٹ کرنا ہے,soda_4694001,report_introduction,soda_4694001::report_introduction,0,groq-synthetic:openai/gpt-oss-20b
+B00951,roman,Mere paas paise nahi bache,soda_5181068,state_budget,soda_5181068::state_budget,0,groq-synthetic:openai/gpt-oss-20b
+B00320,urdu,شرٹ کی قیمت دو روپے ہے۔,soda_2039031,ask_price,soda_2039031::ask_price,0,groq-synthetic:openai/gpt-oss-120b
+B00983,roman,"Shukriya, alvida.",soda_5186067,close_conversation,soda_5186067::close_conversation,0,groq-synthetic:openai/gpt-oss-20b
+B01254,urdu,شکریہ، بعد میں ملتے ہیں۔,soda_73280,close,soda_73280::close,0,groq-synthetic:openai/gpt-oss-20b
+B00617,roman,"Cereal, please.",soda_3556217,choose_breakfast,soda_3556217::choose_breakfast,1,groq-synthetic:openai/gpt-oss-20b
+B00286,urdu,ہیلو، میں آپ ہوں۔,soda_1940559,introduce_yourself,soda_1940559::introduce_yourself,0,groq-synthetic:openai/gpt-oss-20b
+B01335,roman,Shukriya. Aapka din shandar ho!,soda_853441,close_conversation,soda_853441::close_conversation,0,groq-synthetic:openai/gpt-oss-20b
+B00792,urdu,مجھے آپ کو دکھانے دیں کہ میں کیسے کھیلتا ہوں۔,soda_4260429,offer_help,soda_4260429::offer_help,0,groq-synthetic:qwen/qwen3.8-27b
+B00757,roman,"Thanks, alvida!",soda_4102287,close_conversation,soda_4102287::close_conversation,1,groq-synthetic:openai/gpt-oss-120b
+B00002,urdu,مجھے ایک لیٹر دودھ چاہیے۔,kiryana_shop,greet_and_ask_item,kiryana_shop::greet_and_ask_item,0,handwritten
+B00397,roman,"Sirf naya car, shukriya.",soda_2322221,ask_type,soda_2322221::ask_type,0,groq-synthetic:openai/gpt-oss-20b
+B01376,urdu,شکریہ، پھر ملیں گے۔,soda_bus_ticket,close,soda_bus_ticket::close,0,handwritten-template
+B00143,roman,Kya main saath aa sakta hoon?,soda_1417467,ask_to_join,soda_1417467::ask_to_join,0,groq-synthetic:openai/gpt-oss-20b
+B00736,urdu,کیا ہم آئس کریم لے لیں؟,soda_3955250,suggest_icecream,soda_3955250::suggest_icecream,0,groq-synthetic:openai/gpt-oss-120b
+B00035,roman,Jab tayyar ho jaye to kya aap mujhe email par bata denge?,office,request_followup,office::request_followup,0,handwritten
+B00276,urdu,نہیں، کوئی بال نہیں رہنا چاہیے۔,soda_1936875,confirm_shave,soda_1936875::confirm_shave,0,groq-synthetic:openai/gpt-oss-20b
+B00607,roman,"Good morning, mother!",soda_3556217,greet_mother,soda_3556217::greet_mother,1,groq-synthetic:openai/gpt-oss-20b
+B01088,urdu,شکریہ، الوداع۔,soda_537909,close_conversation,soda_537909::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B00651,roman,"Mujhe afsos hai, lekin main apni naukari chhod raha hoon.",soda_3816495,state_resignation,soda_3816495::state_resignation,0,groq-synthetic:qwen/qwen3.8-27b
+B01380,urdu,کیا نیلا کرتا ہے؟,soda_clothes_shop,say_item,soda_clothes_shop::say_item,0,handwritten-template
+B01287,roman,Mujhe batayein aap ne abhi kya kiya hai.,soda_781533,ask_about_grandmother,soda_781533::ask_about_grandmother,0,groq-synthetic:openai/gpt-oss-120b
+B00434,urdu,میرے ٹاسکس آج کے لیے پورے ہو گئے ہیں۔,soda_2417202,inform_completion,soda_2417202::inform_completion,0,groq-synthetic:openai/gpt-oss-120b
+B00267,roman,Shukriya gaari theek karne ke liye. Alvida.,soda_1904649,thank_and_leave,soda_1904649::thank_and_leave,0,groq-synthetic:openai/gpt-oss-20b
+B01306,urdu,شکریہ، خدا حافظ۔,soda_841239,close_conversation,soda_841239::close_conversation,0,groq-synthetic:openai/gpt-oss-120b
+B00423,roman,Aap kahan se yahan aaye hain?,soda_2360745,ask_about_neighbour,soda_2360745::ask_about_neighbour,0,groq-synthetic:openai/gpt-oss-120b
+B01098,urdu,میں اس ڈریس کو چاہتا ہوں۔,soda_5656082,choose_dress,soda_5656082::choose_dress,0,groq-synthetic:openai/gpt-oss-20b
+B00877,roman,Main aap ke wapas aane se pehle kaam pura kar lunga,soda_4694001,confirm_completion,soda_4694001::confirm_completion,0,groq-synthetic:openai/gpt-oss-20b
+B00152,urdu,مجھے انڈے اور کافی چاہیے,soda_1417467,list_items,soda_1417467::list_items,0,groq-synthetic:openai/gpt-oss-20b
+B01329,roman,Main ek law firm mein intern hoon. Maine abhi class khatam ki aur ab kaam ja raha hoon.,soda_853441,chat_about_day,soda_853441::chat_about_day,0,groq-synthetic:openai/gpt-oss-20b
+B00118,urdu,کیا آپ مجھے کوئی مشورہ دے سکتے ہیں؟,soda_1316257,ask_for_support,soda_1316257::ask_for_support,0,groq-synthetic:openai/gpt-oss-120b
+B01405,roman,Baal kaat dein. Side se chhote.,soda_haircut,ask_haircut,soda_haircut::ask_haircut,0,handwritten-template
+B00960,urdu,مجھے تمہیں کتاب دینی ہے,soda_5181630,offer_book,soda_5181630::offer_book,0,groq-synthetic:openai/gpt-oss-20b
+B01237,roman,"Maine padhai ki, kaam kiya, aur doston ke saath waqt guzara.",soda_663923,share_daily_life,soda_663923::share_daily_life,0,groq-synthetic:openai/gpt-oss-20b
+B00838,urdu,شکریہ، بعد میں ملتے ہیں!,soda_4399330,thank_and_give_up,soda_4399330::thank_and_give_up,0,groq-synthetic:openai/gpt-oss-20b
+B01275,roman,"Shukriya, alvida!",soda_780164,close_conversation,soda_780164::close_conversation,0,groq-synthetic:openai/gpt-oss-20b
+B00468,urdu,شکریہ for the service!,soda_2557598,give_thanks,soda_2557598::give_thanks,0,groq-synthetic:openai/gpt-oss-20b

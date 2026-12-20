@@ -1,0 +1,533 @@
+You are an annotator checking a dataset for a Pakistani conversation-practice app.
+Each item has a scenario, its steps (each with an id and an English goal), and one reply a
+user typed in Roman Urdu or Urdu script. Decide which step the reply is doing.
+
+For each item give:
+- best_step: the step id the reply most clearly fulfils, or "none" if it fits no step.
+- also_acceptable: other step ids of the SAME scenario that the reply would also
+  reasonably fulfil (empty list if none).
+- language: "roman_urdu", "urdu_script", "english" (a fully English sentence), or
+  "mixed" (Roman Urdu with some English words).
+- natural: "yes" if a Pakistani speaker would naturally say it this way, "no" if it is
+  wrong, word-for-word translated from English, or unnaturally formal.
+- confidence: "high", "medium" or "low".
+
+Judge only from the text of the reply and the goals. Do not guess what the dataset author
+intended. Label every item, in the same order.
+
+Return ONLY valid JSON, no commentary:
+{"labels": [{"query_id": "...", "best_step": "...", "also_acceptable": [],
+             "language": "...", "natural": "...", "confidence": "..."}]}
+
+This batch has 25 items. Label ALL of them.
+
+ITEMS:
+[
+ {
+  "query_id": "B01102",
+  "scenario": "Leaving for Train: You tell your friend you must leave for the train and say goodbye.",
+  "steps": [
+   {
+    "id": "tell_farewell",
+    "goal": "Tell the friend you have to go now."
+   },
+   {
+    "id": "confirm_packing",
+    "goal": "Confirm you are packed and ready."
+   },
+   {
+    "id": "thank_and_goodbye",
+    "goal": "Thank the friend and say goodbye."
+   }
+  ],
+  "reply": "سوری، مجھے جانا ضروری ہے۔"
+ },
+ {
+  "query_id": "B00511",
+  "scenario": "Book Shopping: You will ask your mother to borrow her card to buy a book about cultures.",
+  "steps": [
+   {
+    "id": "ask_borrow_card",
+    "goal": "Ask to borrow the card"
+   },
+   {
+    "id": "choose_book",
+    "goal": "Ask which book to buy"
+   },
+   {
+    "id": "thank_and_close",
+    "goal": "Thank and close conversation"
+   }
+  ],
+  "reply": "Mujhe mukhtalif cultures ki kitab kharidni hai."
+ },
+ {
+  "query_id": "B00276",
+  "scenario": "Shave Your Head: You will ask the hairdresser to shave all of your hair.",
+  "steps": [
+   {
+    "id": "ask_shave",
+    "goal": "Ask to shave all your hair"
+   },
+   {
+    "id": "confirm_shave",
+    "goal": "Confirm you want no hair left"
+   },
+   {
+    "id": "final_thank",
+    "goal": "Thank the hairdresser and say goodbye"
+   }
+  ],
+  "reply": "نہیں، کوئی بال نہیں رہنا چاہیے۔"
+ },
+ {
+  "query_id": "B00152",
+  "scenario": "Going to the market: You ask the neighbour to go to the market together",
+  "steps": [
+   {
+    "id": "ask_to_join",
+    "goal": "Ask to join"
+   },
+   {
+    "id": "plan_route",
+    "goal": "Plan the route"
+   },
+   {
+    "id": "list_items",
+    "goal": "Ask what the neighbour needs"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Thank the neighbour"
+   }
+  ],
+  "reply": "مجھے انڈے اور کافی چاہیے"
+ },
+ {
+  "query_id": "B01268",
+  "scenario": "Coffee shop chat: You greet a customer and take their order at a local coffee shop.",
+  "steps": [
+   {
+    "id": "ask_order",
+    "goal": "Ask what the customer wants"
+   },
+   {
+    "id": "confirm_price",
+    "goal": "Confirm the price"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Close the conversation politely"
+   }
+  ],
+  "reply": "مجھے ایک بڑا آئسڈ لاتے چاہیے، پلیز۔"
+ },
+ {
+  "query_id": "B00870",
+  "scenario": "Report for Pay: You report to your boss to get paid.",
+  "steps": [
+   {
+    "id": "report_introduction",
+    "goal": "Say you are here to report and get paid"
+   },
+   {
+    "id": "receive_task",
+    "goal": "Ask what work you need to do"
+   },
+   {
+    "id": "confirm_completion",
+    "goal": "Tell the boss you will finish it by the end of the day"
+   }
+  ],
+  "reply": "مجھے اپنی سلیری کے لیے رپورٹ کرنا ہے"
+ },
+ {
+  "query_id": "B01156",
+  "scenario": "Waiting for Food: You will politely ask the waiter about your food",
+  "steps": [
+   {
+    "id": "ask_wait_time",
+    "goal": "Ask when the food will be ready"
+   },
+   {
+    "id": "request_update",
+    "goal": "Ask for an update on the kitchen status"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Thank the waiter and leave politely"
+   }
+  ],
+  "reply": "میرا کھانا کب تیار ہوگا؟"
+ },
+ {
+  "query_id": "B00960",
+  "scenario": "Giving a Book: You give a friend a new book and chat about reading",
+  "steps": [
+   {
+    "id": "offer_book",
+    "goal": "Offer the book"
+   },
+   {
+    "id": "thank_friend",
+    "goal": "Thank the friend"
+   },
+   {
+    "id": "talk_about_reading",
+    "goal": "Ask about recent reading"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Close politely"
+   }
+  ],
+  "reply": "مجھے تمہیں کتاب دینی ہے"
+ },
+ {
+  "query_id": "B01254",
+  "scenario": "Get a coffee: You will order a coffee at a local cafe and chat with the worker.",
+  "steps": [
+   {
+    "id": "order_coffee",
+    "goal": "Order a coffee"
+   },
+   {
+    "id": "chat",
+    "goal": "Ask about the worker's day"
+   },
+   {
+    "id": "close",
+    "goal": "Thank the worker"
+   }
+  ],
+  "reply": "شکریہ، بعد میں ملتے ہیں۔"
+ },
+ {
+  "query_id": "B00246",
+  "scenario": "New Haircut: You talk to your mother about your new haircut.",
+  "steps": [
+   {
+    "id": "ask_like",
+    "goal": "Ask if the mother likes the haircut"
+   },
+   {
+    "id": "compliments",
+    "goal": "Ask if friends complimented the haircut"
+   },
+   {
+    "id": "goodbye",
+    "goal": "Thank the mother and say goodbye"
+   }
+  ],
+  "reply": "شکریہ، ماں۔ الوداع!"
+ },
+ {
+  "query_id": "B00062",
+  "scenario": "Running Training: You talk to the coach about improving your running schedule.",
+  "steps": [
+   {
+    "id": "greet",
+    "goal": "Say hello and ask how you are"
+   },
+   {
+    "id": "talk_training",
+    "goal": "Mention training and ask for advice"
+   },
+   {
+    "id": "suggest_mileage",
+    "goal": "Accept mileage advice and agree to try"
+   },
+   {
+    "id": "close",
+    "goal": "Thank coach and say goodbye"
+   }
+  ],
+  "reply": "ٹھیک ہے، میں میلج بڑھانے کی کوشش کروں گا۔"
+ },
+ {
+  "query_id": "B01246",
+  "scenario": "Get a coffee: You will order a coffee at a local cafe and chat with the worker.",
+  "steps": [
+   {
+    "id": "order_coffee",
+    "goal": "Order a coffee"
+   },
+   {
+    "id": "chat",
+    "goal": "Ask about the worker's day"
+   },
+   {
+    "id": "close",
+    "goal": "Thank the worker"
+   }
+  ],
+  "reply": "کیا میں کافی لے سکتا ہوں؟"
+ },
+ {
+  "query_id": "B00830",
+  "scenario": "Toy in the Window: You want to buy a toy you saw in a shop window.",
+  "steps": [
+   {
+    "id": "ask_for_toy",
+    "goal": "Ask for the toy"
+   },
+   {
+    "id": "talk_about_hobbies",
+    "goal": "Talk about hobbies"
+   },
+   {
+    "id": "thank_and_give_up",
+    "goal": "Thank the shop assistant"
+   }
+  ],
+  "reply": "پلیز مجھے وہ کھلونا دے۔"
+ },
+ {
+  "query_id": "B01232",
+  "scenario": "Visit Dad: You visit your father and chat about everyday life.",
+  "steps": [
+   {
+    "id": "greet_and_ask",
+    "goal": "Ask how the father is doing"
+   },
+   {
+    "id": "share_daily_life",
+    "goal": "Tell about your day"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Say goodbye politely"
+   }
+  ],
+  "reply": "میں ٹھیک ہوں، شکریہ!"
+ },
+ {
+  "query_id": "B00812",
+  "scenario": "Find a winter coat: You help a customer find a winter coat and give them your card.",
+  "steps": [
+   {
+    "id": "greet_and_ask",
+    "goal": "Ask what the customer wants"
+   },
+   {
+    "id": "show_and_ask_price",
+    "goal": "Show a coat and ask its price"
+   },
+   {
+    "id": "try_on_and_size",
+    "goal": "Offer fitting room and check size"
+   },
+   {
+    "id": "close_and_give_card",
+    "goal": "Thank the customer and give card"
+   }
+  ],
+  "reply": "شکریہ۔ خدا حافظ!"
+ },
+ {
+  "query_id": "B00478",
+  "scenario": "Chat with the boss: You talk briefly with your boss about work and the weekend",
+  "steps": [
+   {
+    "id": "greet_and_ask_about_work",
+    "goal": "Respond and ask how the boss is doing"
+   },
+   {
+    "id": "talk_about_weekend_plans",
+    "goal": "Mention looking forward to the weekend"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Thank the boss and say goodbye"
+   }
+  ],
+  "reply": "ویک اینڈ کا انتظار ہے آرام کے لیے۔"
+ },
+ {
+  "query_id": "B00725",
+  "scenario": "Buying Food: You buy food for yourself at a local grocery store.",
+  "steps": [
+   {
+    "id": "greet",
+    "goal": "Greet the shop assistant"
+   },
+   {
+    "id": "ask_help",
+    "goal": "Ask for help finding items"
+   },
+   {
+    "id": "buy",
+    "goal": "Tell the assistant you are buying the items"
+   },
+   {
+    "id": "close",
+    "goal": "Thank the shop assistant and say goodbye"
+   }
+  ],
+  "reply": "Shukriya, baad mein milte hain!"
+ },
+ {
+  "query_id": "B01162",
+  "scenario": "Waiting for Food: You will politely ask the waiter about your food",
+  "steps": [
+   {
+    "id": "ask_wait_time",
+    "goal": "Ask when the food will be ready"
+   },
+   {
+    "id": "request_update",
+    "goal": "Ask for an update on the kitchen status"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Thank the waiter and leave politely"
+   }
+  ],
+  "reply": "کچھ خبر کچن کی؟"
+ },
+ {
+  "query_id": "B01366",
+  "scenario": "Buying a bus ticket: Tell the conductor where you are going, ask the fare, and ask where to get off.",
+  "steps": [
+   {
+    "id": "say_destination",
+    "goal": "Say where you are going"
+   },
+   {
+    "id": "ask_fare",
+    "goal": "Ask the fare"
+   },
+   {
+    "id": "ask_stop",
+    "goal": "Ask where to get off"
+   },
+   {
+    "id": "close",
+    "goal": "Finish the conversation politely"
+   }
+  ],
+  "reply": "کرایہ کتنا ہے؟"
+ },
+ {
+  "query_id": "B00263",
+  "scenario": "Car Pickup: You pick up your car from the mechanic after it was fixed.",
+  "steps": [
+   {
+    "id": "ask_about_issue",
+    "goal": "Ask what was wrong with the car."
+   },
+   {
+    "id": "confirm_fix",
+    "goal": "Confirm what was fixed."
+   },
+   {
+    "id": "thank_and_leave",
+    "goal": "Thank the mechanic and say goodbye."
+   }
+  ],
+  "reply": "Spark plugs ganday the aur air filter jam gaya tha."
+ },
+ {
+  "query_id": "B01106",
+  "scenario": "Leaving for Train: You tell your friend you must leave for the train and say goodbye.",
+  "steps": [
+   {
+    "id": "tell_farewell",
+    "goal": "Tell the friend you have to go now."
+   },
+   {
+    "id": "confirm_packing",
+    "goal": "Confirm you are packed and ready."
+   },
+   {
+    "id": "thank_and_goodbye",
+    "goal": "Thank the friend and say goodbye."
+   }
+  ],
+  "reply": "لگ بھگ ریڈی ہوں، صرف کچھ چیزیں باقی ہیں۔"
+ },
+ {
+  "query_id": "B00248",
+  "scenario": "Buying Fresh Vegetables: You will politely ask for a small discount on vegetables at the local market.",
+  "steps": [
+   {
+    "id": "ask_price",
+    "goal": "Ask the price of the tomatoes."
+   },
+   {
+    "id": "ask_discount",
+    "goal": "Politely ask for a small discount."
+   },
+   {
+    "id": "accept_price",
+    "goal": "Accept the final price and say thank you."
+   }
+  ],
+  "reply": "ٹماٹر کتنے کے ہیں؟"
+ },
+ {
+  "query_id": "B00159",
+  "scenario": "Cousin Visit: You greet your cousin and chat about his new job and your home",
+  "steps": [
+   {
+    "id": "greet_and_compliment",
+    "goal": "Reply to the cousin’s compliment and ask how he is doing"
+   },
+   {
+    "id": "congratulate_job",
+    "goal": "Congratulate the cousin on his new job"
+   },
+   {
+    "id": "invite_to_stay",
+    "goal": "Invite the cousin to make himself at home"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Thank the cousin and say goodbye politely"
+   }
+  ],
+  "reply": "Main bohat acha mehsoos kar raha hoon, shukriya. Aap kaise hain?"
+ },
+ {
+  "query_id": "B01066",
+  "scenario": "Buying a Used Car: You ask about a used car and complete the purchase.",
+  "steps": [
+   {
+    "id": "ask_budget",
+    "goal": "Ask the customer’s budget"
+   },
+   {
+    "id": "show_option",
+    "goal": "Offer a sedan within the budget"
+   },
+   {
+    "id": "ask_mileage",
+    "goal": "Ask about the car’s mileage"
+   },
+   {
+    "id": "confirm_purchase",
+    "goal": "Confirm the purchase and say thank you"
+   }
+  ],
+  "reply": "ایک سیڈان 60,000 کلومیٹر کے ساتھ اسی قیمت میں ہے۔"
+ },
+ {
+  "query_id": "B00877",
+  "scenario": "Report for Pay: You report to your boss to get paid.",
+  "steps": [
+   {
+    "id": "report_introduction",
+    "goal": "Say you are here to report and get paid"
+   },
+   {
+    "id": "receive_task",
+    "goal": "Ask what work you need to do"
+   },
+   {
+    "id": "confirm_completion",
+    "goal": "Tell the boss you will finish it by the end of the day"
+   }
+  ],
+  "reply": "Main aap ke wapas aane se pehle kaam pura kar lunga"
+ }
+]

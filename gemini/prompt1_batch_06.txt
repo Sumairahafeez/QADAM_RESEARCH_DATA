@@ -1,0 +1,279 @@
+You are helping build a test set for a Pakistani conversation-practice app. People practise
+everyday situations (shops, offices, restaurants) by talking to a character, one step at a time.
+
+For each scenario below you get: its title, a summary of the situation, and its steps in order,
+each with a GOAL in English. Imagine you are a real Pakistani person in that situation, typing a
+reply on your phone to the other person, so that your reply achieves the step's goal.
+
+Write replies as 3 different people:
+- P1: university student, texts casually, short, mixes English words, sloppy spelling
+  (e.g. "kia", "h", "nai", "plz", "thx"), little punctuation, often no capital letters.
+- P2: office worker in their 30s, fairly standard spelling, polite, full sentences.
+- P3: older person, not used to typing, spells by sound (e.g. "kitnay", "shukrya",
+  "mujay"), may make typos, sometimes adds "ji" / "bhai" / "beta".
+
+For EVERY step, write:
+- roman: one reply per person in ROMAN URDU (Urdu written in Latin letters). Some English
+  words are fine, as Pakistanis mix them, but the reply must be mainly Urdu, never a fully
+  English sentence.
+- urdu: one reply per person in URDU SCRIPT. Write these INDEPENDENTLY: they must NOT be
+  transliterations or translations of the roman replies. Use different wording.
+
+Rules:
+1. Reply TO the other person, in the moment, as speech ("Bhai yeh kitne ka hai?"), not as a
+   description of the goal ("I am asking the price").
+2. Do not reuse the goal's wording. Say it the way a person naturally would.
+3. 2 to 15 words each. Vary length and sentence structure across the three people.
+4. Each person spells the same word differently, as real people do (hai/he/h,
+   kya/kia, nahi/nai/nahin, shukriya/shukria/shukrya, theek/thik, acha/achha).
+5. Think in Urdu, do not translate from English. Use the phrasing a Pakistani would
+   actually say ("Mujhe paseena aa raha hai", not "Main paseena aa raha hoon"; "Yeh kitab
+   hai", not "Yeh hai kitab"). Avoid bookish words like "barah-e-karam" or "qadr" unless
+   that person would really use them.
+6. Replies for different steps must sound different; do not answer every closing step with
+   the same "shukriya, alvida".
+7. No real people's names, phone numbers or addresses. Nothing offensive.
+8. Also, for each scenario, write 2 SEARCH queries a user would type in the app's search
+   box to FIND this scenario: 1 in Roman Urdu and 1 in Urdu script, 1 to 4 words each.
+
+Return ONLY valid JSON, no commentary, in exactly this shape:
+{
+  "scenarios": [
+    {
+      "scenario": "<scenario id, copied exactly>",
+      "search": {"roman": "...", "urdu": "..."},
+      "steps": [
+        {
+          "intent_id": "<copied exactly>",
+          "roman": {"P1": "...", "P2": "...", "P3": "..."},
+          "urdu":  {"P1": "...", "P2": "...", "P3": "..."}
+        }
+      ]
+    }
+  ]
+}
+
+This batch has 10 scenarios and 37 steps. Include EVERY scenario and EVERY step
+below, in the same order. Do not stop early.
+
+SCENARIOS:
+[
+ {
+  "scenario": "soda_3821573",
+  "title": "Review Report",
+  "summary": "You help the boss review a report",
+  "steps": [
+   {
+    "intent_id": "soda_3821573::acknowledge_request",
+    "goal": "Confirm you will review the report"
+   },
+   {
+    "intent_id": "soda_3821573::ask_for_notes",
+    "goal": "Ask what to note down"
+   },
+   {
+    "intent_id": "soda_3821573::confirm_changes",
+    "goal": "Confirm you will make changes"
+   },
+   {
+    "intent_id": "soda_3821573::close_conversation",
+    "goal": "Politely end the chat"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_3835946",
+  "title": "Help with Math Homework",
+  "summary": "You help your sister with her math homework and explain the steps.",
+  "steps": [
+   {
+    "intent_id": "soda_3835946::ask_for_problem",
+    "goal": "Ask which problem she needs help with"
+   },
+   {
+    "intent_id": "soda_3835946::explain_step",
+    "goal": "Explain the first step to find the common denominator"
+   },
+   {
+    "intent_id": "soda_3835946::confirm_understanding",
+    "goal": "Confirm she understands the solution"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_3871543",
+  "title": "Grocery Shopping",
+  "summary": "You go to a local shop to buy fruits and other items.",
+  "steps": [
+   {
+    "intent_id": "soda_3871543::greet_and_state_need",
+    "goal": "Tell the shop assistant you are looking for groceries."
+   },
+   {
+    "intent_id": "soda_3871543::ask_for_apples",
+    "goal": "Ask if the shop has apples."
+   },
+   {
+    "intent_id": "soda_3871543::choose_apple_type",
+    "goal": "Specify the type of apple you want."
+   },
+   {
+    "intent_id": "soda_3871543::close_conversation",
+    "goal": "Thank the shop assistant and say goodbye."
+   }
+  ]
+ },
+ {
+  "scenario": "soda_3905449",
+  "title": "Buying Food",
+  "summary": "You buy food for yourself at a local grocery store.",
+  "steps": [
+   {
+    "intent_id": "soda_3905449::greet",
+    "goal": "Greet the shop assistant"
+   },
+   {
+    "intent_id": "soda_3905449::ask_help",
+    "goal": "Ask for help finding items"
+   },
+   {
+    "intent_id": "soda_3905449::buy",
+    "goal": "Tell the assistant you are buying the items"
+   },
+   {
+    "intent_id": "soda_3905449::close",
+    "goal": "Thank the shop assistant and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_3955250",
+  "title": "Seeing Dad",
+  "summary": "You run to your dad, hug him and talk about what to do together.",
+  "steps": [
+   {
+    "intent_id": "soda_3955250::greet_father",
+    "goal": "Say hello and show happiness to your dad"
+   },
+   {
+    "intent_id": "soda_3955250::ask_activity",
+    "goal": "Ask what to do together"
+   },
+   {
+    "intent_id": "soda_3955250::suggest_icecream",
+    "goal": "Suggest getting ice cream"
+   },
+   {
+    "intent_id": "soda_3955250::close_conversation",
+    "goal": "Thank dad and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_4102287",
+  "title": "Haircut at the shop",
+  "summary": "You talk with the hairdresser after your haircut",
+  "steps": [
+   {
+    "intent_id": "soda_4102287::express_satisfaction",
+    "goal": "Tell the hairdresser you like the haircut"
+   },
+   {
+    "intent_id": "soda_4102287::share_feeling",
+    "goal": "Say the haircut makes you feel good"
+   },
+   {
+    "intent_id": "soda_4102287::mention_job",
+    "goal": "Tell the hairdresser you are a musician"
+   },
+   {
+    "intent_id": "soda_4102287::close_conversation",
+    "goal": "Thank the hairdresser and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_4170415",
+  "title": "Game Night Invite",
+  "summary": "You invite your friend to your house to play video games and hang out.",
+  "steps": [
+   {
+    "intent_id": "soda_4170415::invite_to_house",
+    "goal": "Invite the friend to your house"
+   },
+   {
+    "intent_id": "soda_4170415::suggest_activity",
+    "goal": "Suggest playing video games"
+   },
+   {
+    "intent_id": "soda_4170415::close_conversation",
+    "goal": "Say goodbye and confirm the plan"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_4227407",
+  "title": "Driving Lesson Basics",
+  "summary": "You practice basic driving safety with the teacher",
+  "steps": [
+   {
+    "intent_id": "soda_4227407::greet_teacher",
+    "goal": "Greet the teacher and confirm you are ready for the lesson"
+   },
+   {
+    "intent_id": "soda_4227407::seatbelt_check",
+    "goal": "Tell the teacher you will buckle your seatbelt"
+   },
+   {
+    "intent_id": "soda_4227407::turning_wheel",
+    "goal": "Explain how you will hold the wheel while turning"
+   },
+   {
+    "intent_id": "soda_4227407::close_conversation",
+    "goal": "Thank the teacher and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_4260429",
+  "title": "Talking About Games",
+  "summary": "You call your friend to talk about the new video game you are both playing.",
+  "steps": [
+   {
+    "intent_id": "soda_4260429::share_game_status",
+    "goal": "Tell the friend you are playing the new game too."
+   },
+   {
+    "intent_id": "soda_4260429::offer_help",
+    "goal": "Offer to show the friend how to play better."
+   },
+   {
+    "intent_id": "soda_4260429::close_conversation",
+    "goal": "Say goodbye politely."
+   }
+  ]
+ },
+ {
+  "scenario": "soda_4279058",
+  "title": "Find a winter coat",
+  "summary": "You help a customer find a winter coat and give them your card.",
+  "steps": [
+   {
+    "intent_id": "soda_4279058::greet_and_ask",
+    "goal": "Ask what the customer wants"
+   },
+   {
+    "intent_id": "soda_4279058::show_and_ask_price",
+    "goal": "Show a coat and ask its price"
+   },
+   {
+    "intent_id": "soda_4279058::try_on_and_size",
+    "goal": "Offer fitting room and check size"
+   },
+   {
+    "intent_id": "soda_4279058::close_and_give_card",
+    "goal": "Thank the customer and give card"
+   }
+  ]
+ }
+]

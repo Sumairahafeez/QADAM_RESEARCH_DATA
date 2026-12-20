@@ -1,0 +1,275 @@
+You are helping build a test set for a Pakistani conversation-practice app. People practise
+everyday situations (shops, offices, restaurants) by talking to a character, one step at a time.
+
+For each scenario below you get: its title, a summary of the situation, and its steps in order,
+each with a GOAL in English. Imagine you are a real Pakistani person in that situation, typing a
+reply on your phone to the other person, so that your reply achieves the step's goal.
+
+Write replies as 3 different people:
+- P1: university student, texts casually, short, mixes English words, sloppy spelling
+  (e.g. "kia", "h", "nai", "plz", "thx"), little punctuation, often no capital letters.
+- P2: office worker in their 30s, fairly standard spelling, polite, full sentences.
+- P3: older person, not used to typing, spells by sound (e.g. "kitnay", "shukrya",
+  "mujay"), may make typos, sometimes adds "ji" / "bhai" / "beta".
+
+For EVERY step, write:
+- roman: one reply per person in ROMAN URDU (Urdu written in Latin letters). Some English
+  words are fine, as Pakistanis mix them, but the reply must be mainly Urdu, never a fully
+  English sentence.
+- urdu: one reply per person in URDU SCRIPT. Write these INDEPENDENTLY: they must NOT be
+  transliterations or translations of the roman replies. Use different wording.
+
+Rules:
+1. Reply TO the other person, in the moment, as speech ("Bhai yeh kitne ka hai?"), not as a
+   description of the goal ("I am asking the price").
+2. Do not reuse the goal's wording. Say it the way a person naturally would.
+3. 2 to 15 words each. Vary length and sentence structure across the three people.
+4. Each person spells the same word differently, as real people do (hai/he/h,
+   kya/kia, nahi/nai/nahin, shukriya/shukria/shukrya, theek/thik, acha/achha).
+5. Think in Urdu, do not translate from English. Use the phrasing a Pakistani would
+   actually say ("Mujhe paseena aa raha hai", not "Main paseena aa raha hoon"; "Yeh kitab
+   hai", not "Yeh hai kitab"). Avoid bookish words like "barah-e-karam" or "qadr" unless
+   that person would really use them.
+6. Replies for different steps must sound different; do not answer every closing step with
+   the same "shukriya, alvida".
+7. No real people's names, phone numbers or addresses. Nothing offensive.
+8. Also, for each scenario, write 2 SEARCH queries a user would type in the app's search
+   box to FIND this scenario: 1 in Roman Urdu and 1 in Urdu script, 1 to 4 words each.
+
+Return ONLY valid JSON, no commentary, in exactly this shape:
+{
+  "scenarios": [
+    {
+      "scenario": "<scenario id, copied exactly>",
+      "search": {"roman": "...", "urdu": "..."},
+      "steps": [
+        {
+          "intent_id": "<copied exactly>",
+          "roman": {"P1": "...", "P2": "...", "P3": "..."},
+          "urdu":  {"P1": "...", "P2": "...", "P3": "..."}
+        }
+      ]
+    }
+  ]
+}
+
+This batch has 10 scenarios and 36 steps. Include EVERY scenario and EVERY step
+below, in the same order. Do not stop early.
+
+SCENARIOS:
+[
+ {
+  "scenario": "kiryana_shop",
+  "title": "Kiryana shop",
+  "summary": "Ask the shopkeeper for an item, check the price, and finish politely.",
+  "steps": [
+   {
+    "intent_id": "kiryana_shop::greet_and_ask_item",
+    "goal": "Ask for an item you want to buy"
+   },
+   {
+    "intent_id": "kiryana_shop::check_price",
+    "goal": "Ask how much it costs"
+   },
+   {
+    "intent_id": "kiryana_shop::handle_out_of_stock",
+    "goal": "Respond when something is not available"
+   },
+   {
+    "intent_id": "kiryana_shop::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "office",
+  "title": "University office",
+  "summary": "Ask the office for information and request a follow-up.",
+  "steps": [
+   {
+    "intent_id": "office::ask_for_information",
+    "goal": "Ask for the information you need"
+   },
+   {
+    "intent_id": "office::clarify",
+    "goal": "Ask a follow-up to understand clearly"
+   },
+   {
+    "intent_id": "office::request_followup",
+    "goal": "Ask them to follow up with you"
+   }
+  ]
+ },
+ {
+  "scenario": "reception",
+  "title": "Hospital reception",
+  "summary": "State why you have come, get a parchi made, and learn the next step.",
+  "steps": [
+   {
+    "intent_id": "reception::state_reason",
+    "goal": "Say why you have come"
+   },
+   {
+    "intent_id": "reception::give_details",
+    "goal": "Give your name for the parchi"
+   },
+   {
+    "intent_id": "reception::understand_next_step",
+    "goal": "Ask what to do next"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1012191",
+  "title": "Running Training",
+  "summary": "You talk to the coach about improving your running schedule.",
+  "steps": [
+   {
+    "intent_id": "soda_1012191::greet",
+    "goal": "Say hello and ask how you are"
+   },
+   {
+    "intent_id": "soda_1012191::talk_training",
+    "goal": "Mention training and ask for advice"
+   },
+   {
+    "intent_id": "soda_1012191::suggest_mileage",
+    "goal": "Accept mileage advice and agree to try"
+   },
+   {
+    "intent_id": "soda_1012191::close",
+    "goal": "Thank coach and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1227377",
+  "title": "Playing Games",
+  "summary": "You suggest a fun game to play together",
+  "steps": [
+   {
+    "intent_id": "soda_1227377::suggest_game",
+    "goal": "Ask the friend for a game idea"
+   },
+   {
+    "intent_id": "soda_1227377::agree_play",
+    "goal": "Agree to start the game"
+   },
+   {
+    "intent_id": "soda_1227377::close_conversation",
+    "goal": "Politely end the conversation"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1281651",
+  "title": "New Job Briefing",
+  "summary": "You discuss your first project with the boss",
+  "steps": [
+   {
+    "intent_id": "soda_1281651::express_excitement",
+    "goal": "Show your enthusiasm for the new job"
+   },
+   {
+    "intent_id": "soda_1281651::ask_about_project",
+    "goal": "Ask what the first project is"
+   },
+   {
+    "intent_id": "soda_1281651::suggest_idea",
+    "goal": "Offer a simple idea for the campaign"
+   },
+   {
+    "intent_id": "soda_1281651::close_conversation",
+    "goal": "Thank the boss and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1289457",
+  "title": "Visit an Antique Bookshop",
+  "summary": "You visit an antique shop to buy a book.",
+  "steps": [
+   {
+    "intent_id": "soda_1289457::ask_books",
+    "goal": "Ask if there are any books"
+   },
+   {
+    "intent_id": "soda_1289457::choose_book",
+    "goal": "Choose a book to buy"
+   },
+   {
+    "intent_id": "soda_1289457::pay_and_leave",
+    "goal": "Pay for the book and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1316257",
+  "title": "Handing in Notice",
+  "summary": "You tell your boss you are leaving after two weeks.",
+  "steps": [
+   {
+    "intent_id": "soda_1316257::state_intention",
+    "goal": "Tell the boss you are giving two weeks notice."
+   },
+   {
+    "intent_id": "soda_1316257::give_reason",
+    "goal": "Explain briefly why you are leaving."
+   },
+   {
+    "intent_id": "soda_1316257::ask_for_support",
+    "goal": "Ask the boss if they can offer any advice."
+   },
+   {
+    "intent_id": "soda_1316257::close_conversation",
+    "goal": "Thank the boss and say goodbye politely."
+   }
+  ]
+ },
+ {
+  "scenario": "soda_133915",
+  "title": "Coffee catch-up",
+  "summary": "You chat with a friend at a café",
+  "steps": [
+   {
+    "intent_id": "soda_133915::greet_and_ask",
+    "goal": "Ask how the friend is doing"
+   },
+   {
+    "intent_id": "soda_133915::talk_family",
+    "goal": "Mention your family is doing well"
+   },
+   {
+    "intent_id": "soda_133915::mention_new_baby",
+    "goal": "Talk about a new baby in the family"
+   },
+   {
+    "intent_id": "soda_133915::close_conversation",
+    "goal": "Politely end the chat"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1417467",
+  "title": "Going to the market",
+  "summary": "You ask the neighbour to go to the market together",
+  "steps": [
+   {
+    "intent_id": "soda_1417467::ask_to_join",
+    "goal": "Ask to join"
+   },
+   {
+    "intent_id": "soda_1417467::plan_route",
+    "goal": "Plan the route"
+   },
+   {
+    "intent_id": "soda_1417467::list_items",
+    "goal": "Ask what the neighbour needs"
+   },
+   {
+    "intent_id": "soda_1417467::close_conversation",
+    "goal": "Thank the neighbour"
+   }
+  ]
+ }
+]

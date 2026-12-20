@@ -1,0 +1,283 @@
+You are helping build a test set for a Pakistani conversation-practice app. People practise
+everyday situations (shops, offices, restaurants) by talking to a character, one step at a time.
+
+For each scenario below you get: its title, a summary of the situation, and its steps in order,
+each with a GOAL in English. Imagine you are a real Pakistani person in that situation, typing a
+reply on your phone to the other person, so that your reply achieves the step's goal.
+
+Write replies as 3 different people:
+- P1: university student, texts casually, short, mixes English words, sloppy spelling
+  (e.g. "kia", "h", "nai", "plz", "thx"), little punctuation, often no capital letters.
+- P2: office worker in their 30s, fairly standard spelling, polite, full sentences.
+- P3: older person, not used to typing, spells by sound (e.g. "kitnay", "shukrya",
+  "mujay"), may make typos, sometimes adds "ji" / "bhai" / "beta".
+
+For EVERY step, write:
+- roman: one reply per person in ROMAN URDU (Urdu written in Latin letters). Some English
+  words are fine, as Pakistanis mix them, but the reply must be mainly Urdu, never a fully
+  English sentence.
+- urdu: one reply per person in URDU SCRIPT. Write these INDEPENDENTLY: they must NOT be
+  transliterations or translations of the roman replies. Use different wording.
+
+Rules:
+1. Reply TO the other person, in the moment, as speech ("Bhai yeh kitne ka hai?"), not as a
+   description of the goal ("I am asking the price").
+2. Do not reuse the goal's wording. Say it the way a person naturally would.
+3. 2 to 15 words each. Vary length and sentence structure across the three people.
+4. Each person spells the same word differently, as real people do (hai/he/h,
+   kya/kia, nahi/nai/nahin, shukriya/shukria/shukrya, theek/thik, acha/achha).
+5. Think in Urdu, do not translate from English. Use the phrasing a Pakistani would
+   actually say ("Mujhe paseena aa raha hai", not "Main paseena aa raha hoon"; "Yeh kitab
+   hai", not "Yeh hai kitab"). Avoid bookish words like "barah-e-karam" or "qadr" unless
+   that person would really use them.
+6. Replies for different steps must sound different; do not answer every closing step with
+   the same "shukriya, alvida".
+7. No real people's names, phone numbers or addresses. Nothing offensive.
+8. Also, for each scenario, write 2 SEARCH queries a user would type in the app's search
+   box to FIND this scenario: 1 in Roman Urdu and 1 in Urdu script, 1 to 4 words each.
+
+Return ONLY valid JSON, no commentary, in exactly this shape:
+{
+  "scenarios": [
+    {
+      "scenario": "<scenario id, copied exactly>",
+      "search": {"roman": "...", "urdu": "..."},
+      "steps": [
+        {
+          "intent_id": "<copied exactly>",
+          "roman": {"P1": "...", "P2": "...", "P3": "..."},
+          "urdu":  {"P1": "...", "P2": "...", "P3": "..."}
+        }
+      ]
+    }
+  ]
+}
+
+This batch has 10 scenarios and 38 steps. Include EVERY scenario and EVERY step
+below, in the same order. Do not stop early.
+
+SCENARIOS:
+[
+ {
+  "scenario": "soda_984858",
+  "title": "Seafood Dinner",
+  "summary": "You order and enjoy a seafood meal at a restaurant",
+  "steps": [
+   {
+    "intent_id": "soda_984858::order_starter",
+    "goal": "Order a starter"
+   },
+   {
+    "intent_id": "soda_984858::give_feedback",
+    "goal": "Tell the waiter you like the food"
+   },
+   {
+    "intent_id": "soda_984858::close_conversation",
+    "goal": "Thank and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_bus_ticket",
+  "title": "Buying a bus ticket",
+  "summary": "Tell the conductor where you are going, ask the fare, and ask where to get off.",
+  "steps": [
+   {
+    "intent_id": "soda_bus_ticket::say_destination",
+    "goal": "Say where you are going"
+   },
+   {
+    "intent_id": "soda_bus_ticket::ask_fare",
+    "goal": "Ask the fare"
+   },
+   {
+    "intent_id": "soda_bus_ticket::ask_stop",
+    "goal": "Ask where to get off"
+   },
+   {
+    "intent_id": "soda_bus_ticket::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_clothes_shop",
+  "title": "Buying clothes",
+  "summary": "Tell the shopkeeper what you are looking for, give your size, and ask the price.",
+  "steps": [
+   {
+    "intent_id": "soda_clothes_shop::say_item",
+    "goal": "Say what you are looking for"
+   },
+   {
+    "intent_id": "soda_clothes_shop::give_size",
+    "goal": "Give your size"
+   },
+   {
+    "intent_id": "soda_clothes_shop::ask_price",
+    "goal": "Ask the price"
+   },
+   {
+    "intent_id": "soda_clothes_shop::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_directions",
+  "title": "Asking for directions",
+  "summary": "Ask someone on the street how to get to a place, check you understood, and thank them.",
+  "steps": [
+   {
+    "intent_id": "soda_directions::ask_way",
+    "goal": "Ask the way to a place"
+   },
+   {
+    "intent_id": "soda_directions::check_understanding",
+    "goal": "Check you understood"
+   },
+   {
+    "intent_id": "soda_directions::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_haircut",
+  "title": "Getting a haircut",
+  "summary": "Tell the barber how you want your hair cut, answer a question, and pay.",
+  "steps": [
+   {
+    "intent_id": "soda_haircut::ask_haircut",
+    "goal": "Say what haircut you want"
+   },
+   {
+    "intent_id": "soda_haircut::answer_length",
+    "goal": "Answer the barber's question"
+   },
+   {
+    "intent_id": "soda_haircut::pay",
+    "goal": "Ask the price and pay"
+   },
+   {
+    "intent_id": "soda_haircut::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_introductions",
+  "title": "Meeting someone new",
+  "summary": "Introduce yourself to someone you have just met, and ask them a question back.",
+  "steps": [
+   {
+    "intent_id": "soda_introductions::say_name",
+    "goal": "Say your name"
+   },
+   {
+    "intent_id": "soda_introductions::share_about",
+    "goal": "Say something about yourself"
+   },
+   {
+    "intent_id": "soda_introductions::ask_back",
+    "goal": "Ask them a question"
+   },
+   {
+    "intent_id": "soda_introductions::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_job_interview",
+  "title": "A job interview",
+  "summary": "Introduce yourself to the interviewer, talk about your skills, and ask one question.",
+  "steps": [
+   {
+    "intent_id": "soda_job_interview::introduce",
+    "goal": "Introduce yourself"
+   },
+   {
+    "intent_id": "soda_job_interview::skills",
+    "goal": "Talk about what you can do"
+   },
+   {
+    "intent_id": "soda_job_interview::ask_question",
+    "goal": "Ask the interviewer a question"
+   },
+   {
+    "intent_id": "soda_job_interview::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_library",
+  "title": "Borrowing a library book",
+  "summary": "Ask the librarian for a book, give your card, and ask when to return it.",
+  "steps": [
+   {
+    "intent_id": "soda_library::ask_book",
+    "goal": "Ask for a book"
+   },
+   {
+    "intent_id": "soda_library::give_card",
+    "goal": "Give your library card"
+   },
+   {
+    "intent_id": "soda_library::ask_return_date",
+    "goal": "Ask when to return it"
+   },
+   {
+    "intent_id": "soda_library::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_market",
+  "title": "Buying fruit and vegetables",
+  "summary": "Ask the vendor for fruit or vegetables, ask the price, and pay.",
+  "steps": [
+   {
+    "intent_id": "soda_market::ask_item",
+    "goal": "Ask for what you want and how much"
+   },
+   {
+    "intent_id": "soda_market::ask_price",
+    "goal": "Ask the price"
+   },
+   {
+    "intent_id": "soda_market::pay",
+    "goal": "Agree and pay"
+   },
+   {
+    "intent_id": "soda_market::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_neighbour",
+  "title": "Asking a neighbour for help",
+  "summary": "Greet your neighbour, ask to borrow something, and say when you will bring it back.",
+  "steps": [
+   {
+    "intent_id": "soda_neighbour::greet",
+    "goal": "Greet your neighbour"
+   },
+   {
+    "intent_id": "soda_neighbour::ask_borrow",
+    "goal": "Ask to borrow something"
+   },
+   {
+    "intent_id": "soda_neighbour::say_when",
+    "goal": "Say when you will return it"
+   },
+   {
+    "intent_id": "soda_neighbour::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ }
+]

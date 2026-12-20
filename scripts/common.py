@@ -19,6 +19,7 @@ committed numbers in evaluation/search_results.md.
 from __future__ import annotations
 
 import math
+import os
 import random
 import re
 import sys
@@ -33,7 +34,7 @@ sys.dont_write_bytecode = True
 SCRIPTS = Path(__file__).resolve().parent
 RP = SCRIPTS.parent  # research_paper/
 WS = RP.parent  # workspace root containing the three repos
-BACKEND = WS / "QADAM-BACKEND"
+BACKEND = Path(os.environ.get("QADAM_BACKEND", WS / "QADAM-BACKEND")).expanduser()
 SCENARIO_DIR = BACKEND / "scenarios"
 QUERY_FILE = BACKEND / "evaluation" / "search_queries.yaml"
 DATA = RP / "data"

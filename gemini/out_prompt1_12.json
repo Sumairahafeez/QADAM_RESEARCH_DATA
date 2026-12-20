@@ -1,0 +1,187 @@
+{
+  "scenarios": [
+    {
+      "scenario": "soda_plans",
+      "search": {
+        "roman": "dost k sath plan",
+        "urdu": "دوست ساتھ منصوبہ"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_plans::suggest",
+          "roman": {
+            "P1": "oy weekend pe movie dekhne chalain kia",
+            "P2": "Kya khayal hai ke is itwar hum kahin bahar dinner karne chalein?",
+            "P3": "chalo beta kisi din park mein sair ko chalain"
+          },
+          "urdu": {
+            "P1": "یار کل کرکٹ میچ دیکھنے کا سین بنائیں کیا",
+            "P2": "اگر آپ فارغ ہوں تو ہفتے کی شام کسی اچھی جگہ چائے پینے چلتے ہیں۔",
+            "P3": "اے بھائی آؤ جمعہ کو اکٹھے کھانا کھاتے ہیں باہر"
+          }
+        },
+        {
+          "intent_id": "soda_plans::set_time",
+          "roman": {
+            "P1": "done 6 bje ka time set rkhte hn",
+            "P2": "Theek hai, shaam theek saat baje ka waqt bilkul munasib rahega.",
+            "P3": "chalo ji dopehar teen bajay paka kar laitay han"
+          },
+          "urdu": {
+            "P1": "صحیح ہے ساڑھے پانچ بجے فائنل ہے ٹائم",
+            "P2": "بہت اچھا، کل شام چھ بجے ملاقات کا وقت طے رہا۔",
+            "P3": "جی ٹھیک ہے، نماز عصر کے بعد ملنے کا پکا رکھ لو"
+          }
+        },
+        {
+          "intent_id": "soda_plans::set_place",
+          "roman": {
+            "P1": "mall k main gate pe milenge sai h",
+            "P2": "Hum canal road wale cafe mein mil lein to dono ko asani hogi.",
+            "P3": "us puranay bagh walay chawk pay aa jana"
+          },
+          "urdu": {
+            "P1": "یار مین بلیوارڈ والے برگر پوائنٹ پہ آجانا",
+            "P2": "ہم مرکزی بازار کے چائے خانے پر اکٹھے ہو جاتے ہیں، قریب رہے گا۔",
+            "P3": "بیٹا ریلوے پھاٹک والی مسجد کے باہر کھڑے ہونا میں آ جاؤں گا"
+          }
+        },
+        {
+          "intent_id": "soda_plans::close",
+          "roman": {
+            "P1": "ok bro done milte hn bye",
+            "P2": "Chalein phir waqt par mulaqat hogi, Allah hafiz.",
+            "P3": "acha bacha rab rakha ab tayari krun"
+          },
+          "urdu": {
+            "P1": "پکی بات ہے لیٹ نہ ہونا، اللہ حافظ",
+            "P2": "بہت خوشی ہوئی طے پا گیا، اب اجازت چاہتا ہوں۔",
+            "P3": "خوش رہو بیٹا، پھر اسی وقت پر ملتے ہیں"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_restaurant",
+      "search": {
+        "roman": "restaurant khana order",
+        "urdu": "ریسٹورنٹ کھانا آرڈر"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_restaurant::order_food",
+          "roman": {
+            "P1": "bhai ek chicken tikka aur garlic naan le ao",
+            "P2": "Assalam o alaikum, mujhe ek plate mutton biryani aur raita chahiye.",
+            "P3": "beta thori sabzi or do taazi rotiyan la dena"
+          },
+          "urdu": {
+            "P1": "یار ایک فل کڑاہی اور چار روغنی نان لگا دو",
+            "P2": "آرڈر لکھ لیجیے، ایک بیف پلاؤ اور ایک کباب پلیٹر دیجیے۔",
+            "P3": "بھیا ذرا اچھا سا نہاری کا پیالہ اور خمیری روٹی لے آؤ"
+          }
+        },
+        {
+          "intent_id": "soda_restaurant::choose_drink",
+          "roman": {
+            "P1": "sath ek thandi peach iced tea dena",
+            "P2": "Peene ke liye mujhe ek glass taza limbu pani de dijiye.",
+            "P3": "beta aik thandi meethi lassi ya doodh soda lay ao"
+          },
+          "urdu": {
+            "P1": "ایک بڑی کولڈ ڈرنک کی بوتل رکھ دو ٹیبل پہ",
+            "P2": "ساتھ ایک کپ سبز چائے اور ایک منرل واٹر بھیج دیجیے۔",
+            "P3": "جی پینے کے لیے سادہ گڑ والا شربت پلا دو"
+          }
+        },
+        {
+          "intent_id": "soda_restaurant::ask_bill",
+          "roman": {
+            "P1": "bhai zara bill le aana",
+            "P2": "Maaf kijiye, kya aap hamare khane ka bill le aayenge?",
+            "P3": "beta ab hisab ki parchi la do paise dy don"
+          },
+          "urdu": {
+            "P1": "بھیا ٹوٹل کروا دو کتنے بنے ہیں",
+            "P2": "کھانا مکمل ہو گیا ہے، مہربانی کر کے بل بھجوا دیجیے۔",
+            "P3": "اے بھائی ذرا بل نکال لاؤ میں رقم ادا کر دوں"
+          }
+        },
+        {
+          "intent_id": "soda_restaurant::close",
+          "roman": {
+            "P1": "thx bro khana mast tha bye",
+            "P2": "Achi khidmat aur lazeez khane ka bohot shukriya, Allah hafiz.",
+            "P3": "bht shukrya beta Allah barkat day"
+          },
+          "urdu": {
+            "P1": "تھینکس بھیا پھر آئیں گے اللہ حافظ",
+            "P2": "بہت شکریہ جناب، آپ کا انتظام واقعی قابل تعریف تھا۔",
+            "P3": "جیتے رہو بچہ، بہت لذیذ کھلایا اب چلتے ہیں"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "soda_return_item",
+      "search": {
+        "roman": "cheez wapas karna dukaan",
+        "urdu": "سامان واپسی دکان"
+      },
+      "steps": [
+        {
+          "intent_id": "soda_return_item::say_return",
+          "roman": {
+            "P1": "bhai ye cheez kal li thi wapas krni h",
+            "P2": "Assalam o alaikum, main yeh saman wapas karne aaya hoon.",
+            "P3": "beta ye kal khareeda tha ab lotanay aya hun"
+          },
+          "urdu": {
+            "P1": "بھیا یہ پروڈکٹ ریٹرن کروانا ہے رسید پڑی ہے",
+            "P2": "میں اپنی گزشتہ خریداری واپس جمع کروانے کے لیے حاضر ہوا ہوں۔",
+            "P3": "اے بھائی یہ چیز گھر لے جا کر پسند نہیں آئی واپس لو"
+          }
+        },
+        {
+          "intent_id": "soda_return_item::explain_problem",
+          "roman": {
+            "P1": "ye on hi nai ho rha bilkul kharab nikla",
+            "P2": "Is mein yeh kharabi hai ke iska button toot gaya hai aur chal nahi raha.",
+            "P3": "beta andar say phati hui nikli he ye cheez to"
+          },
+          "urdu": {
+            "P1": "اس میں کریک نکلا ہے اور سائز بھی بالکل ٹائٹ تھا",
+            "P2": "کھولنے پر پتہ چلا کہ اس کے اندر کا پرزہ پہلے سے ٹوٹا ہوا ہے۔",
+            "P3": "بھائی سچ بتاؤں تو گھر جا کر دیکھا، اس کا ڈھکن بند نہیں ہوتا"
+          }
+        },
+        {
+          "intent_id": "soda_return_item::choose_option",
+          "roman": {
+            "P1": "bhai isko exchange kr k naya piece de do",
+            "P2": "Mujhe naye piece ki zaroorat nahi, aap paise wapas kar dein.",
+            "P3": "acha beta dosra sahi wala badal do yehi behtar rahay ga"
+          },
+          "urdu": {
+            "P1": "یار ریفنڈ کر دو کیش میں چاہیے مجھے اب",
+            "P2": "اگر ممکن ہو تو اس خراب سامان کے بدلے نیا اور درست پیس دے دیں۔",
+            "P3": "بھیا میرے پیسے لوٹا دو، میں کوئی اور نہیں لینا چاہتا"
+          }
+        },
+        {
+          "intent_id": "soda_return_item::close",
+          "roman": {
+            "P1": "ok thx bhai masla hal ho gya bye",
+            "P2": "Aapke tawun aur jaldi hal karne ka bohot shukriya, Allah hafiz.",
+            "P3": "bht meharbani beta Allah khush rakhay"
+          },
+          "urdu": {
+            "P1": "تھینکس بھائی جان چلتا ہوں اللہ حافظ",
+            "P2": "معاملہ خوش اسلوبی سے نمٹانے کا شکریہ جناب۔",
+            "P3": "جیتے رہو بھیا، بڑا اچھا رویہ رکھا تم نے"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+You are helping build a test set for a Pakistani conversation-practice app. People practise
+everyday situations (shops, offices, restaurants) by talking to a character, one step at a time.
+
+For each scenario below you get: its title, a summary of the situation, and its steps in order,
+each with a GOAL in English. Imagine you are a real Pakistani person in that situation, typing a
+reply on your phone to the other person, so that your reply achieves the step's goal.
+
+Write replies as 3 different people:
+- P1: university student, texts casually, short, mixes English words, sloppy spelling
+  (e.g. "kia", "h", "nai", "plz", "thx"), little punctuation, often no capital letters.
+- P2: office worker in their 30s, fairly standard spelling, polite, full sentences.
+- P3: older person, not used to typing, spells by sound (e.g. "kitnay", "shukrya",
+  "mujay"), may make typos, sometimes adds "ji" / "bhai" / "beta".
+
+For EVERY step, write:
+- roman: one reply per person in ROMAN URDU (Urdu written in Latin letters). Some English
+  words are fine, as Pakistanis mix them, but the reply must be mainly Urdu, never a fully
+  English sentence.
+- urdu: one reply per person in URDU SCRIPT. Write these INDEPENDENTLY: they must NOT be
+  transliterations or translations of the roman replies. Use different wording.
+
+Rules:
+1. Reply TO the other person, in the moment, as speech ("Bhai yeh kitne ka hai?"), not as a
+   description of the goal ("I am asking the price").
+2. Do not reuse the goal's wording. Say it the way a person naturally would.
+3. 2 to 15 words each. Vary length and sentence structure across the three people.
+4. Each person spells the same word differently, as real people do (hai/he/h,
+   kya/kia, nahi/nai/nahin, shukriya/shukria/shukrya, theek/thik, acha/achha).
+5. Think in Urdu, do not translate from English. Use the phrasing a Pakistani would
+   actually say ("Mujhe paseena aa raha hai", not "Main paseena aa raha hoon"; "Yeh kitab
+   hai", not "Yeh hai kitab"). Avoid bookish words like "barah-e-karam" or "qadr" unless
+   that person would really use them.
+6. Replies for different steps must sound different; do not answer every closing step with
+   the same "shukriya, alvida".
+7. No real people's names, phone numbers or addresses. Nothing offensive.
+8. Also, for each scenario, write 2 SEARCH queries a user would type in the app's search
+   box to FIND this scenario: 1 in Roman Urdu and 1 in Urdu script, 1 to 4 words each.
+
+Return ONLY valid JSON, no commentary, in exactly this shape:
+{
+  "scenarios": [
+    {
+      "scenario": "<scenario id, copied exactly>",
+      "search": {"roman": "...", "urdu": "..."},
+      "steps": [
+        {
+          "intent_id": "<copied exactly>",
+          "roman": {"P1": "...", "P2": "...", "P3": "..."},
+          "urdu":  {"P1": "...", "P2": "...", "P3": "..."}
+        }
+      ]
+    }
+  ]
+}
+
+This batch has 3 scenarios and 12 steps. Include EVERY scenario and EVERY step
+below, in the same order. Do not stop early.
+
+SCENARIOS:
+[
+ {
+  "scenario": "soda_plans",
+  "title": "Making plans with a friend",
+  "summary": "Suggest something to do together, agree on a time, and choose where to meet.",
+  "steps": [
+   {
+    "intent_id": "soda_plans::suggest",
+    "goal": "Suggest something to do"
+   },
+   {
+    "intent_id": "soda_plans::set_time",
+    "goal": "Agree on a time"
+   },
+   {
+    "intent_id": "soda_plans::set_place",
+    "goal": "Choose where to meet"
+   },
+   {
+    "intent_id": "soda_plans::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_restaurant",
+  "title": "Ordering food",
+  "summary": "Order a meal from the waiter, choose a drink, and ask for the bill.",
+  "steps": [
+   {
+    "intent_id": "soda_restaurant::order_food",
+    "goal": "Order something to eat"
+   },
+   {
+    "intent_id": "soda_restaurant::choose_drink",
+    "goal": "Choose a drink"
+   },
+   {
+    "intent_id": "soda_restaurant::ask_bill",
+    "goal": "Ask for the bill"
+   },
+   {
+    "intent_id": "soda_restaurant::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_return_item",
+  "title": "Returning an item",
+  "summary": "Explain to the shopkeeper that something you bought has a problem, and ask to change it.",
+  "steps": [
+   {
+    "intent_id": "soda_return_item::say_return",
+    "goal": "Say you want to return something"
+   },
+   {
+    "intent_id": "soda_return_item::explain_problem",
+    "goal": "Explain the problem"
+   },
+   {
+    "intent_id": "soda_return_item::choose_option",
+    "goal": "Choose an exchange or refund"
+   },
+   {
+    "intent_id": "soda_return_item::close",
+    "goal": "Finish the conversation politely"
+   }
+  ]
+ }
+]

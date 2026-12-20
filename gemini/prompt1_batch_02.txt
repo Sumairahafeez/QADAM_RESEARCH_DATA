@@ -1,0 +1,263 @@
+You are helping build a test set for a Pakistani conversation-practice app. People practise
+everyday situations (shops, offices, restaurants) by talking to a character, one step at a time.
+
+For each scenario below you get: its title, a summary of the situation, and its steps in order,
+each with a GOAL in English. Imagine you are a real Pakistani person in that situation, typing a
+reply on your phone to the other person, so that your reply achieves the step's goal.
+
+Write replies as 3 different people:
+- P1: university student, texts casually, short, mixes English words, sloppy spelling
+  (e.g. "kia", "h", "nai", "plz", "thx"), little punctuation, often no capital letters.
+- P2: office worker in their 30s, fairly standard spelling, polite, full sentences.
+- P3: older person, not used to typing, spells by sound (e.g. "kitnay", "shukrya",
+  "mujay"), may make typos, sometimes adds "ji" / "bhai" / "beta".
+
+For EVERY step, write:
+- roman: one reply per person in ROMAN URDU (Urdu written in Latin letters). Some English
+  words are fine, as Pakistanis mix them, but the reply must be mainly Urdu, never a fully
+  English sentence.
+- urdu: one reply per person in URDU SCRIPT. Write these INDEPENDENTLY: they must NOT be
+  transliterations or translations of the roman replies. Use different wording.
+
+Rules:
+1. Reply TO the other person, in the moment, as speech ("Bhai yeh kitne ka hai?"), not as a
+   description of the goal ("I am asking the price").
+2. Do not reuse the goal's wording. Say it the way a person naturally would.
+3. 2 to 15 words each. Vary length and sentence structure across the three people.
+4. Each person spells the same word differently, as real people do (hai/he/h,
+   kya/kia, nahi/nai/nahin, shukriya/shukria/shukrya, theek/thik, acha/achha).
+5. Think in Urdu, do not translate from English. Use the phrasing a Pakistani would
+   actually say ("Mujhe paseena aa raha hai", not "Main paseena aa raha hoon"; "Yeh kitab
+   hai", not "Yeh hai kitab"). Avoid bookish words like "barah-e-karam" or "qadr" unless
+   that person would really use them.
+6. Replies for different steps must sound different; do not answer every closing step with
+   the same "shukriya, alvida".
+7. No real people's names, phone numbers or addresses. Nothing offensive.
+8. Also, for each scenario, write 2 SEARCH queries a user would type in the app's search
+   box to FIND this scenario: 1 in Roman Urdu and 1 in Urdu script, 1 to 4 words each.
+
+Return ONLY valid JSON, no commentary, in exactly this shape:
+{
+  "scenarios": [
+    {
+      "scenario": "<scenario id, copied exactly>",
+      "search": {"roman": "...", "urdu": "..."},
+      "steps": [
+        {
+          "intent_id": "<copied exactly>",
+          "roman": {"P1": "...", "P2": "...", "P3": "..."},
+          "urdu":  {"P1": "...", "P2": "...", "P3": "..."}
+        }
+      ]
+    }
+  ]
+}
+
+This batch has 10 scenarios and 33 steps. Include EVERY scenario and EVERY step
+below, in the same order. Do not stop early.
+
+SCENARIOS:
+[
+ {
+  "scenario": "soda_1581018",
+  "title": "Cousin Visit",
+  "summary": "You greet your cousin and chat about his new job and your home",
+  "steps": [
+   {
+    "intent_id": "soda_1581018::greet_and_compliment",
+    "goal": "Reply to the cousin’s compliment and ask how he is doing"
+   },
+   {
+    "intent_id": "soda_1581018::congratulate_job",
+    "goal": "Congratulate the cousin on his new job"
+   },
+   {
+    "intent_id": "soda_1581018::invite_to_stay",
+    "goal": "Invite the cousin to make himself at home"
+   },
+   {
+    "intent_id": "soda_1581018::close_conversation",
+    "goal": "Thank the cousin and say goodbye politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1630487",
+  "title": "Buying Shoes",
+  "summary": "You buy a pair of shoes you like",
+  "steps": [
+   {
+    "intent_id": "soda_1630487::ask_size",
+    "goal": "Ask if the shoes are in your size"
+   },
+   {
+    "intent_id": "soda_1630487::confirm_fit",
+    "goal": "Tell the assistant the shoes fit well"
+   },
+   {
+    "intent_id": "soda_1630487::decline_extra",
+    "goal": "Politely decline extra accessories"
+   },
+   {
+    "intent_id": "soda_1630487::pay_and_goodbye",
+    "goal": "Pay and say goodbye politely"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1662305",
+  "title": "Grocery Trip",
+  "summary": "You will go to a local shop to buy groceries for the week.",
+  "steps": [
+   {
+    "intent_id": "soda_1662305::list_items",
+    "goal": "Tell the assistant what you need to buy."
+   },
+   {
+    "intent_id": "soda_1662305::confirm_items",
+    "goal": "Confirm the items you will take."
+   },
+   {
+    "intent_id": "soda_1662305::close_conversation",
+    "goal": "Thank the assistant and say goodbye."
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1667305",
+  "title": "Shopping for a Dress",
+  "summary": "You look for a new dress in a local clothing store",
+  "steps": [
+   {
+    "intent_id": "soda_1667305::ask_for_recommendations",
+    "goal": "Ask the assistant for dress recommendations"
+   },
+   {
+    "intent_id": "soda_1667305::express_interest",
+    "goal": "Show interest in a specific dress"
+   },
+   {
+    "intent_id": "soda_1667305::thank_and_goodbye",
+    "goal": "Thank the assistant and end the conversation"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1669400",
+  "title": "Clean Your Room",
+  "summary": "You will finish cleaning your room and ask for help if needed.",
+  "steps": [
+   {
+    "intent_id": "soda_1669400::pick_up_clothes",
+    "goal": "Pick up all clothes from the floor and put them in the hamper."
+   },
+   {
+    "intent_id": "soda_1669400::dust_surfaces",
+    "goal": "Dust all surfaces in the room."
+   },
+   {
+    "intent_id": "soda_1669400::vacuum_floor",
+    "goal": "Vacuum the floor."
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1724169",
+  "title": "Buying a Car",
+  "summary": "You buy a car for a family member at a dealership",
+  "steps": [
+   {
+    "intent_id": "soda_1724169::ask_for_car_type",
+    "goal": "Ask for a safe and reliable car"
+   },
+   {
+    "intent_id": "soda_1724169::inquire_price",
+    "goal": "Ask about the price"
+   },
+   {
+    "intent_id": "soda_1724169::confirm_purchase",
+    "goal": "Confirm you want to buy the car"
+   },
+   {
+    "intent_id": "soda_1724169::close_conversation",
+    "goal": "Thank and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1730001",
+  "title": "New Haircut",
+  "summary": "You talk to your mother about your new haircut.",
+  "steps": [
+   {
+    "intent_id": "soda_1730001::ask_like",
+    "goal": "Ask if the mother likes the haircut"
+   },
+   {
+    "intent_id": "soda_1730001::compliments",
+    "goal": "Ask if friends complimented the haircut"
+   },
+   {
+    "intent_id": "soda_1730001::goodbye",
+    "goal": "Thank the mother and say goodbye"
+   }
+  ]
+ },
+ {
+  "scenario": "soda_178126",
+  "title": "Buying Fresh Vegetables",
+  "summary": "You will politely ask for a small discount on vegetables at the local market.",
+  "steps": [
+   {
+    "intent_id": "soda_178126::ask_price",
+    "goal": "Ask the price of the tomatoes."
+   },
+   {
+    "intent_id": "soda_178126::ask_discount",
+    "goal": "Politely ask for a small discount."
+   },
+   {
+    "intent_id": "soda_178126::accept_price",
+    "goal": "Accept the final price and say thank you."
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1904649",
+  "title": "Car Pickup",
+  "summary": "You pick up your car from the mechanic after it was fixed.",
+  "steps": [
+   {
+    "intent_id": "soda_1904649::ask_about_issue",
+    "goal": "Ask what was wrong with the car."
+   },
+   {
+    "intent_id": "soda_1904649::confirm_fix",
+    "goal": "Confirm what was fixed."
+   },
+   {
+    "intent_id": "soda_1904649::thank_and_leave",
+    "goal": "Thank the mechanic and say goodbye."
+   }
+  ]
+ },
+ {
+  "scenario": "soda_1936875",
+  "title": "Shave Your Head",
+  "summary": "You will ask the hairdresser to shave all of your hair.",
+  "steps": [
+   {
+    "intent_id": "soda_1936875::ask_shave",
+    "goal": "Ask to shave all your hair"
+   },
+   {
+    "intent_id": "soda_1936875::confirm_shave",
+    "goal": "Confirm you want no hair left"
+   },
+   {
+    "intent_id": "soda_1936875::final_thank",
+    "goal": "Thank the hairdresser and say goodbye"
+   }
+  ]
+ }
+]

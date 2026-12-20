@@ -1,0 +1,204 @@
+{
+  "labels": [
+    {
+      "query_id": "B00772",
+      "best_step": "greet_teacher",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00940",
+      "best_step": "ask_for_water",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00605",
+      "best_step": "close_conversation",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B01423",
+      "best_step": "say_name",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00719",
+      "best_step": "buy",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "no",
+      "confidence": "medium"
+    },
+    {
+      "query_id": "B00584",
+      "best_step": "talk_time",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00697",
+      "best_step": "greet_and_state_need",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00951",
+      "best_step": "state_budget",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00435",
+      "best_step": "request_feedback",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "yes",
+      "confidence": "medium"
+    },
+    {
+      "query_id": "B01055",
+      "best_step": "final_agreement",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "no",
+      "confidence": "medium"
+    },
+    {
+      "query_id": "B00163",
+      "best_step": "congratulate_job",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00168",
+      "best_step": "invite_to_stay",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00363",
+      "best_step": "talk_about_tickets",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "yes",
+      "confidence": "medium"
+    },
+    {
+      "query_id": "B00838",
+      "best_step": "thank_and_give_up",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00383",
+      "best_step": "acknowledge_teammates",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00515",
+      "best_step": "thank_and_close",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00445",
+      "best_step": "close_conversation",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00169",
+      "best_step": "close_conversation",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B01130",
+      "best_step": "provide_name",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00299",
+      "best_step": "express_excitement",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00339",
+      "best_step": "ask_for_icecream",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00667",
+      "best_step": "acknowledge_request",
+      "also_acceptable": [],
+      "language": "mixed",
+      "natural": "yes",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00267",
+      "best_step": "thank_and_leave",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00084",
+      "best_step": "express_excitement",
+      "also_acceptable": [],
+      "language": "urdu_script",
+      "natural": "no",
+      "confidence": "high"
+    },
+    {
+      "query_id": "B00143",
+      "best_step": "ask_to_join",
+      "also_acceptable": [],
+      "language": "roman_urdu",
+      "natural": "yes",
+      "confidence": "high"
+    }
+  ]
+}

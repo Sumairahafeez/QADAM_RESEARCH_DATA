@@ -1,0 +1,557 @@
+You are an annotator checking a dataset for a Pakistani conversation-practice app.
+Each item has a scenario, its steps (each with an id and an English goal), and one reply a
+user typed in Roman Urdu or Urdu script. Decide which step the reply is doing.
+
+For each item give:
+- best_step: the step id the reply most clearly fulfils, or "none" if it fits no step.
+- also_acceptable: other step ids of the SAME scenario that the reply would also
+  reasonably fulfil (empty list if none).
+- language: "roman_urdu", "urdu_script", "english" (a fully English sentence), or
+  "mixed" (Roman Urdu with some English words).
+- natural: "yes" if a Pakistani speaker would naturally say it this way, "no" if it is
+  wrong, word-for-word translated from English, or unnaturally formal.
+- confidence: "high", "medium" or "low".
+
+Judge only from the text of the reply and the goals. Do not guess what the dataset author
+intended. Label every item, in the same order.
+
+Return ONLY valid JSON, no commentary:
+{"labels": [{"query_id": "...", "best_step": "...", "also_acceptable": [],
+             "language": "...", "natural": "...", "confidence": "..."}]}
+
+This batch has 25 items. Label ALL of them.
+
+ITEMS:
+[
+ {
+  "query_id": "B01032",
+  "scenario": "Visit Grandma: You visit your grandmother and talk about your new job.",
+  "steps": [
+   {
+    "id": "greet",
+    "goal": "Say hello and ask how grandma is"
+   },
+   {
+    "id": "share_job",
+    "goal": "Tell grandma about your new job"
+   },
+   {
+    "id": "promotion",
+    "goal": "Ask grandma about your promotion hopes"
+   },
+   {
+    "id": "goodbye",
+    "goal": "Thank grandma and say goodbye"
+   }
+  ],
+  "reply": "میرے پاس ایک نئی نوکری ہے ٹیک کمپنی میں۔"
+ },
+ {
+  "query_id": "B00926",
+  "scenario": "Phone Call: You call a friend to talk about your busy day",
+  "steps": [
+   {
+    "id": "greet_and_explain",
+    "goal": "Tell the friend why you called"
+   },
+   {
+    "id": "express_feelings",
+    "goal": "Share how you feel about being busy"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Thank the friend and say goodbye"
+   }
+  ],
+  "reply": "میں صرف کال کرنا چاہتا تھا اور بتانا چاہتا ہوں کہ کتنا ہیکٹک ہے"
+ },
+ {
+  "query_id": "B00242",
+  "scenario": "New Haircut: You talk to your mother about your new haircut.",
+  "steps": [
+   {
+    "id": "ask_like",
+    "goal": "Ask if the mother likes the haircut"
+   },
+   {
+    "id": "compliments",
+    "goal": "Ask if friends complimented the haircut"
+   },
+   {
+    "id": "goodbye",
+    "goal": "Thank the mother and say goodbye"
+   }
+  ],
+  "reply": "مجھے پسند آیا، تمہیں بھی!"
+ },
+ {
+  "query_id": "B01098",
+  "scenario": "Shop Visit: You help a customer find a dress for their daughter.",
+  "steps": [
+   {
+    "id": "ask_for_dress",
+    "goal": "Ask if they need a dress"
+   },
+   {
+    "id": "choose_dress",
+    "goal": "Select a dress"
+   }
+  ],
+  "reply": "میں اس ڈریس کو چاہتا ہوں۔"
+ },
+ {
+  "query_id": "B00617",
+  "scenario": "Morning Greeting: You greet your mother and talk about breakfast.",
+  "steps": [
+   {
+    "id": "greet_mother",
+    "goal": "Say hello to the mother"
+   },
+   {
+    "id": "talk_dream",
+    "goal": "Share your dream"
+   },
+   {
+    "id": "choose_breakfast",
+    "goal": "Choose breakfast"
+   }
+  ],
+  "reply": "Cereal, please."
+ },
+ {
+  "query_id": "B01122",
+  "scenario": "Help with Math: You help your sister understand a math problem.",
+  "steps": [
+   {
+    "id": "ask_problem",
+    "goal": "Ask what the problem is"
+   },
+   {
+    "id": "identify_variable",
+    "goal": "Identify the variable to solve"
+   },
+   {
+    "id": "solve_step",
+    "goal": "Explain how to solve"
+   }
+  ],
+  "reply": "جواب 6 ہے۔"
+ },
+ {
+  "query_id": "B01380",
+  "scenario": "Buying clothes: Tell the shopkeeper what you are looking for, give your size, and ask the price.",
+  "steps": [
+   {
+    "id": "say_item",
+    "goal": "Say what you are looking for"
+   },
+   {
+    "id": "give_size",
+    "goal": "Give your size"
+   },
+   {
+    "id": "ask_price",
+    "goal": "Ask the price"
+   },
+   {
+    "id": "close",
+    "goal": "Finish the conversation politely"
+   }
+  ],
+  "reply": "کیا نیلا کرتا ہے؟"
+ },
+ {
+  "query_id": "B00055",
+  "scenario": "Running Training: You talk to the coach about improving your running schedule.",
+  "steps": [
+   {
+    "id": "greet",
+    "goal": "Say hello and ask how you are"
+   },
+   {
+    "id": "talk_training",
+    "goal": "Mention training and ask for advice"
+   },
+   {
+    "id": "suggest_mileage",
+    "goal": "Accept mileage advice and agree to try"
+   },
+   {
+    "id": "close",
+    "goal": "Thank coach and say goodbye"
+   }
+  ],
+  "reply": "Hello, I am fine. And you?"
+ },
+ {
+  "query_id": "B01325",
+  "scenario": "Get a latte: You order a latte at a local cafe and chat with the worker.",
+  "steps": [
+   {
+    "id": "order_latte",
+    "goal": "Order a medium latte with vanilla and caramel"
+   },
+   {
+    "id": "pay_and_greet",
+    "goal": "Pay and say thanks"
+   },
+   {
+    "id": "chat_about_day",
+    "goal": "Share what you are doing"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Say goodbye"
+   }
+  ],
+  "reply": "Yahan hai. Shukriya!"
+ },
+ {
+  "query_id": "B01114",
+  "scenario": "Help with Math: You help your sister understand a math problem.",
+  "steps": [
+   {
+    "id": "ask_problem",
+    "goal": "Ask what the problem is"
+   },
+   {
+    "id": "identify_variable",
+    "goal": "Identify the variable to solve"
+   },
+   {
+    "id": "solve_step",
+    "goal": "Explain how to solve"
+   }
+  ],
+  "reply": "یہ الجھن بھرا ہے۔"
+ },
+ {
+  "query_id": "B00627",
+  "scenario": "Changing into comfy clothes: You change into relaxed clothes and chat with a friend",
+  "steps": [
+   {
+    "id": "talk_about_comfort",
+    "goal": "Mention how the new clothes feel comfortable"
+   },
+   {
+    "id": "share_job_thoughts",
+    "goal": "Talk about thinking of changing jobs"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Thank the friend and say goodbye"
+   }
+  ],
+  "reply": "Shukriya sunne ke liye, alvida!"
+ },
+ {
+  "query_id": "B01490",
+  "scenario": "Asking a neighbour for help: Greet your neighbour, ask to borrow something, and say when you will bring it back.",
+  "steps": [
+   {
+    "id": "greet",
+    "goal": "Greet your neighbour"
+   },
+   {
+    "id": "ask_borrow",
+    "goal": "Ask to borrow something"
+   },
+   {
+    "id": "say_when",
+    "goal": "Say when you will return it"
+   },
+   {
+    "id": "close",
+    "goal": "Finish the conversation politely"
+   }
+  ],
+  "reply": "وعلیکم السلام، سب خیریت۔"
+ },
+ {
+  "query_id": "B00059",
+  "scenario": "Running Training: You talk to the coach about improving your running schedule.",
+  "steps": [
+   {
+    "id": "greet",
+    "goal": "Say hello and ask how you are"
+   },
+   {
+    "id": "talk_training",
+    "goal": "Mention training and ask for advice"
+   },
+   {
+    "id": "suggest_mileage",
+    "goal": "Accept mileage advice and agree to try"
+   },
+   {
+    "id": "close",
+    "goal": "Thank coach and say goodbye"
+   }
+  ],
+  "reply": "I need help with my training. Any tips?"
+ },
+ {
+  "query_id": "B00486",
+  "scenario": "Haircut Decision: You tell the hairdresser why you finally cut your hair.",
+  "steps": [
+   {
+    "id": "explain_reason",
+    "goal": "Explain why you wanted a haircut now"
+   },
+   {
+    "id": "confirm_ready",
+    "goal": "Confirm you are ready for the cut"
+   },
+   {
+    "id": "thank_goodbye",
+    "goal": "Close the conversation politely"
+   }
+  ],
+  "reply": "آج صبح اٹھا اور سوچا کہ اب وقت ہے۔"
+ },
+ {
+  "query_id": "B00664",
+  "scenario": "Resigning from Job: You tell the boss you are quitting to take a cleaner job at the school.",
+  "steps": [
+   {
+    "id": "state_resignation",
+    "goal": "Tell the boss you are quitting your job."
+   },
+   {
+    "id": "explain_new_job",
+    "goal": "Say you found a cleaner job at the local school."
+   },
+   {
+    "id": "confirm_decision",
+    "goal": "Confirm that you are sure about this choice."
+   },
+   {
+    "id": "polite_closing",
+    "goal": "Thank the boss and say goodbye."
+   }
+  ],
+  "reply": "آپ کے وقت کے لیے شکریہ۔ الوداع۔"
+ },
+ {
+  "query_id": "B00260",
+  "scenario": "Car Pickup: You pick up your car from the mechanic after it was fixed.",
+  "steps": [
+   {
+    "id": "ask_about_issue",
+    "goal": "Ask what was wrong with the car."
+   },
+   {
+    "id": "confirm_fix",
+    "goal": "Confirm what was fixed."
+   },
+   {
+    "id": "thank_and_leave",
+    "goal": "Thank the mechanic and say goodbye."
+   }
+  ],
+  "reply": "گاڑی اچھی طرح سے نہیں چل رہی تھی اور عجیب آواز آتی تھی۔"
+ },
+ {
+  "query_id": "B01546",
+  "scenario": "Returning an item: Explain to the shopkeeper that something you bought has a problem, and ask to change it.",
+  "steps": [
+   {
+    "id": "say_return",
+    "goal": "Say you want to return something"
+   },
+   {
+    "id": "explain_problem",
+    "goal": "Explain the problem"
+   },
+   {
+    "id": "choose_option",
+    "goal": "Choose an exchange or refund"
+   },
+   {
+    "id": "close",
+    "goal": "Finish the conversation politely"
+   }
+  ],
+  "reply": "جی، یہ رسید ہے۔ بدل دیں۔"
+ },
+ {
+  "query_id": "B01501",
+  "scenario": "Asking a neighbour for help: Greet your neighbour, ask to borrow something, and say when you will bring it back.",
+  "steps": [
+   {
+    "id": "greet",
+    "goal": "Greet your neighbour"
+   },
+   {
+    "id": "ask_borrow",
+    "goal": "Ask to borrow something"
+   },
+   {
+    "id": "say_when",
+    "goal": "Say when you will return it"
+   },
+   {
+    "id": "close",
+    "goal": "Finish the conversation politely"
+   }
+  ],
+  "reply": "Shukriya, phir milenge."
+ },
+ {
+  "query_id": "B01459",
+  "scenario": "Borrowing a library book: Ask the librarian for a book, give your card, and ask when to return it.",
+  "steps": [
+   {
+    "id": "ask_book",
+    "goal": "Ask for a book"
+   },
+   {
+    "id": "give_card",
+    "goal": "Give your library card"
+   },
+   {
+    "id": "ask_return_date",
+    "goal": "Ask when to return it"
+   },
+   {
+    "id": "close",
+    "goal": "Finish the conversation politely"
+   }
+  ],
+  "reply": "Yeh lijiye."
+ },
+ {
+  "query_id": "B00981",
+  "scenario": "Leaving the City: You say you are leaving and explain why.",
+  "steps": [
+   {
+    "id": "state_intention",
+    "goal": "State you are leaving"
+   },
+   {
+    "id": "explain_reason",
+    "goal": "Explain why you are leaving"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "End the conversation politely"
+   }
+  ],
+  "reply": "Mujhe kisi aur jagah jana hai."
+ },
+ {
+  "query_id": "B00067",
+  "scenario": "Running Training: You talk to the coach about improving your running schedule.",
+  "steps": [
+   {
+    "id": "greet",
+    "goal": "Say hello and ask how you are"
+   },
+   {
+    "id": "talk_training",
+    "goal": "Mention training and ask for advice"
+   },
+   {
+    "id": "suggest_mileage",
+    "goal": "Accept mileage advice and agree to try"
+   },
+   {
+    "id": "close",
+    "goal": "Thank coach and say goodbye"
+   }
+  ],
+  "reply": "Thanks a lot. See you later!"
+ },
+ {
+  "query_id": "B00116",
+  "scenario": "Handing in Notice: You tell your boss you are leaving after two weeks.",
+  "steps": [
+   {
+    "id": "state_intention",
+    "goal": "Tell the boss you are giving two weeks notice."
+   },
+   {
+    "id": "give_reason",
+    "goal": "Explain briefly why you are leaving."
+   },
+   {
+    "id": "ask_for_support",
+    "goal": "Ask the boss if they can offer any advice."
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Thank the boss and say goodbye politely."
+   }
+  ],
+  "reply": "میں ایک چھوٹی دکان کھولنے کا پلان کر رہا ہوں۔"
+ },
+ {
+  "query_id": "B00148",
+  "scenario": "Going to the market: You ask the neighbour to go to the market together",
+  "steps": [
+   {
+    "id": "ask_to_join",
+    "goal": "Ask to join"
+   },
+   {
+    "id": "plan_route",
+    "goal": "Plan the route"
+   },
+   {
+    "id": "list_items",
+    "goal": "Ask what the neighbour needs"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Thank the neighbour"
+   }
+  ],
+  "reply": "ہم چل کر جا سکتے ہیں"
+ },
+ {
+  "query_id": "B00655",
+  "scenario": "Resigning from Job: You tell the boss you are quitting to take a cleaner job at the school.",
+  "steps": [
+   {
+    "id": "state_resignation",
+    "goal": "Tell the boss you are quitting your job."
+   },
+   {
+    "id": "explain_new_job",
+    "goal": "Say you found a cleaner job at the local school."
+   },
+   {
+    "id": "confirm_decision",
+    "goal": "Confirm that you are sure about this choice."
+   },
+   {
+    "id": "polite_closing",
+    "goal": "Thank the boss and say goodbye."
+   }
+  ],
+  "reply": "Mujhe school mein safai ki naukari mili hai."
+ },
+ {
+  "query_id": "B00454",
+  "scenario": "Buying books: You buy three books at a local shop",
+  "steps": [
+   {
+    "id": "ask_price",
+    "goal": "Ask the price of the books"
+   },
+   {
+    "id": "pay_money",
+    "goal": "Give the money to the cashier"
+   },
+   {
+    "id": "decline_bag",
+    "goal": "Say you don't need a bag"
+   },
+   {
+    "id": "close_conversation",
+    "goal": "Thank the cashier and say goodbye"
+   }
+  ],
+  "reply": "میرے پاس 1500 روپے ہیں۔"
+ }
+]
