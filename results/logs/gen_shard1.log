@@ -1,0 +1,55 @@
+   3940026 rejected: bad Urdu or Roman Urdu: Say "I would like some bread, please."
+   3178882 ok (39/360) brother: Brother visits
+      2188 rejected: unsafe content
+   6042215 ok (40/360) father: Helping with Dishes
+    745578 rejected: bad Urdu or Roman Urdu: Try "Hello, I would like a haircut, please."
+   3329243 ok (41/360) mother: Clean Your Room
+   3087431 ok (42/360) mother: Help with Dishes
+   5167989 ok (43/360) shop assistant: Buying Shoes
+    262466 ok (44/360) sister: Chat with sister
+   2066632 ok (45/360) boss: Leaving the Company
+   4386985 ok (46/360) customer: Choosing a Gift
+    430962 ok (47/360) father: Laughing Together
+   1203358 ok (48/360) librarian: Find New Books
+   1259838 error: ValueError: zip() argument 2 is shorter than argument 1
+   2362889 ok (49/360) neighbour: Greeting the Neighbor
+   1371689 ok (50/360) shop assistant: Buying Groceries
+   6212742 ok (51/360) shop assistant: Grocery Shopping
+   2235046 ok (52/360) shop assistant: Car Price Haggling
+   2712354 ok (53/360) shop assistant: Buying a Suit
+   4863998 ok (54/360) waiter: Ordering at a Local Restaurant
+   5479517 error: ValueError: expected a {en, roman_ur, ur} object
+  openai/gpt-oss-20b is out of quota for now; next model
+  qwen/qwen3.8-27b is out of quota for now; next model
+   2169476 rejected: bad Urdu or Roman Urdu: Thank you for giving me a chance to try out.
+    650160 ok (55/360) customer: Beach stall sales
+   2538856 ok (56/360) customer: Rice Stall
+   4235597 ok (57/360) father: Helping on the Farm
+   2189848 ok (58/360) hairdresser: Hair Wash and Simple Style
+   2676855 error: UnicodeEncodeError: 'charmap' codec can't encode character '\u2011' in position 41: character maps to <undefined>
+   1716709 ok (60/360) mother: Warm Up
+   4886648 rejected: bad Urdu or Roman Urdu: What are we having for dinner?
+   5139840 ok (61/360) neighbour: Borrowing Sugar
+     75941 ok (62/360) shop assistant: Buying Apples
+   4062445 ok (63/360) teacher: Finding Area
+   6237772 ok (64/360) cashier: Buying a Book
+   3952243 ok (65/360) coach: Morning Swim Practice
+   1966275 ok (66/360) coach: Back to Swimming
+   4560417 ok (67/360) customer: Selling House
+   5426088 ok (68/360) father: Helping Dad with Paperwork
+   3325545 error: HTTPStatusError: Client error '400 Bad Request' for url 'https://api.groq.com/openai/v1/chat/completions'
+For more information check: htt
+   3091375 rejected: bad Urdu or Roman Urdu: Say "Thank you for fixing my car."
+    981628 ok (69/360) mother: Park Walk with Mother
+   1478102 rejected: unsafe content
+    144904 ok (70/360) teacher: Learning to Drive
+   1459604 error: ValueError: zip() argument 2 is shorter than argument 1
+   2804546 ok (71/360) brother: Talking about Hobbies
+   1154164 ok (72/360) cashier: Grocery Checkout
+   3523704 ok (73/360) coach: Joining Track Team
+   5974216 ok (74/360) coach: Race Training
+   3012915 ok (75/360) friend: Play Tag
+    877765 rejected: unsafe content
+   3950624 ok (76/360) boss: Project Extension Request
+  openai/gpt-oss-120b is out of quota for now; next model
+76 scenarios generated

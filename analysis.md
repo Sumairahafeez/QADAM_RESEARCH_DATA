@@ -336,3 +336,38 @@ part of the task.
 8. **Ecological validity.** Retrieval is used before practice (search) and, in this study, as a proxy
    for in-session step recognition. Neither was tested with participants, and no clinical review of
    the 98 generated scenarios has happened (README: shipped as approved for the MVP).
+
+## Addendum: clean-up and intent types (`scripts/cleanup_and_types.py`)
+
+- **Clean set.** Dropping the 64 English Roman replies and the 13 replies whose gold step fits no
+  step of the scenario (Gemini 'none', all gpt-oss-20b) changes MRR by at most 0.025 and does not
+  change the ranking: Roman mixed, char n-gram 0.448, hybrid BM25F+mE5 0.445, BM25F 0.436 (neither
+  is significant vs BM25F); Urdu mixed, mE5 0.508 (+0.067, p < 0.001); roman→urdu, Translit+BM25
+  0.292 and Translit+BM25+mE5 0.289 vs mE5 0.190 (`results/taskB_clean_summary.md`).
+- **gpt-oss-20b labels.** A rule that flags a reply when neither BM25F nor mE5 ranks its gold step
+  first within its scenario catches 5 of the 17 known disagreements, with 29 false alarms
+  (precision 0.15), so it cannot replace a second annotator. The rest of the gpt-oss-20b set is
+  still unchecked (`results/gpt20b_label_check.md`).
+- **Intent types (40).** Overall type accuracy is 0.47–0.51, against an exact-step R@1 of
+  0.35–0.38: about a fifth of the top-1 errors land on a step of the same type. The weakest types
+  are the closing clusters (R@1 0.00–0.14), because every scenario has a near-identical goodbye.
+  Goal-specific types (game idea, state reason, clarify) reach 0.5–0.7
+  (`results/taskB_by_intent_type.md`).
+
+## Addendum: accuracy, precision, recall, F1 and the FYP's classical models (`scripts/prf.py`)
+
+The 14 classical IR models from the FYP (`QADAM-BACKEND/scripts/eval_models.py`: BM25, BIM, VSM
+cosine, GVSM, LSI, TF-IDF sum, term overlap, Boolean, extended Boolean, fuzzy AND/OR, proximal
+nodes, overlapped and non-overlapped lists) now run on Task B as well, imported unchanged and
+returning full rankings. Task B: accuracy = top-1 correct, with macro P/R/F1 over intents.
+Task A: accuracy = Hit@1, with P/R/F1@10. Results are in `results/prf_summary.md` and
+`figures/prf_by_method.png`.
+
+- **Roman (clean).** The best F1 is the hybrid BM25F+mE5 (0.311), then char n-gram (0.302). The
+  best classical model is BM25 (0.294). LSI (0.20), fuzzy and Boolean (≈0.10) are far behind.
+- **Urdu.** mE5 is best on all four metrics (accuracy 0.413, F1 0.361). The best classical model
+  is BM25 (F1 ≈0.30).
+- **Roman→Urdu.** Every classical model scores ≈0.02 F1, because there is no shared vocabulary.
+  Only Translit+BM25 (F1 0.158) and the embeddings (0.09) work.
+- **Task A.** The hybrids lead on F1@10 (0.416) and accuracy (0.911). LSI and GVSM are the best
+  classical models, which matches the FYP's own comparison.

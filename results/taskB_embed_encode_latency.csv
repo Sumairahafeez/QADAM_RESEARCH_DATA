@@ -1,3 +1,3 @@
 model,median_ms,mean_ms,n,cpu,python
-MiniLM-L12 (multilingual),29.877,30.575,50,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.14.3
-mE5-small,29.715,29.194,50,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.14.3
+MiniLM-L12 (multilingual),29.335,29.536,50,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.14.3
+mE5-small,34.956,35.822,50,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.14.3

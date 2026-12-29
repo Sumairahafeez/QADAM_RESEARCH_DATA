@@ -1,0 +1,197 @@
+# Scenario: fixed, ordered steps. Reviewed by the supervisor / clinical advisor before real use.
+# success_keywords drive the interim keyword step judge; the LLM step judge replaces them.
+id: kiryana_shop
+version: 1
+status: approved
+icon: cart
+category: shopping
+title:
+  en: Kiryana shop
+  roman_ur: Kiryana dukaan
+  ur: کریانہ دکان
+summary:
+  en: Ask the shopkeeper for an item, check the price, and finish politely.
+  roman_ur: Dukandaar se cheez maangna, qeemat poochhna, aur baat mukammal karna.
+  ur: دکاندار سے چیز مانگنا، قیمت پوچھنا اور بات مکمل کرنا۔
+character:
+  role: shopkeeper
+  tone: friendly, patient
+languages:
+- ur
+- roman_ur
+- en
+- mixed
+opening_line:
+  en: Assalam o alaikum! Welcome. What can I get for you today?
+  roman_ur: Assalam o alaikum! Aaiye. Bataiye, aaj kya chahiye?
+  ur: السلام علیکم! آئیے۔ بتائیے، آج کیا چاہیے؟
+closing_line:
+  en: Thank you, come again!
+  roman_ur: Shukriya, dobara zaroor aaiye!
+  ur: شکریہ، دوبارہ ضرور آئیے!
+steps:
+- id: greet_and_ask_item
+  goal:
+    en: Ask for an item you want to buy
+    roman_ur: Koi cheez maangna
+    ur: کوئی چیز مانگنا
+  success: User names an item they want to buy
+  hint:
+    en: You can tell the shopkeeper what you need. For example, "I need…".
+    roman_ur: Aap dukandaar ko bata sakte hain ke aapko kya chahiye. Jaise, "Mujhe … chahiye".
+    ur: آپ دکاندار کو بتا سکتے ہیں کہ آپ کو کیا چاہیے۔ جیسے، "مجھے … چاہیے"۔
+  example_reply:
+    en: I need one litre of milk, please.
+    roman_ur: Mujhe ek litre doodh chahiye.
+    ur: مجھے ایک لیٹر دودھ چاہیے۔
+  easier: Shopkeeper offers two choices to pick from
+  fallback_line:
+    en: Please, tell me — what would you like?
+    roman_ur: Ji, bataiye, aapko kya chahiye?
+    ur: جی، بتائیے، آپ کو کیا چاہیے؟
+  success_keywords:
+  - milk
+  - doodh
+  - bread
+  - double roti
+  - sugar
+  - cheeni
+  - rice
+  - chawal
+  - egg
+  - anday
+  - oil
+  - tel
+  - chahiye
+  - want
+  - need
+  - de dein
+  - de do
+  suggested_replies:
+  - en: I need one litre of milk.
+    roman_ur: Mujhe ek litre doodh chahiye.
+    ur: مجھے ایک لیٹر دودھ چاہیے۔
+  - en: Do you have bread?
+    roman_ur: Kya aap ke paas double roti hai?
+    ur: کیا آپ کے پاس ڈبل روٹی ہے؟
+  - en: I want one kilo of sugar.
+    roman_ur: Mujhe ek kilo cheeni chahiye.
+    ur: مجھے ایک کلو چینی چاہیے۔
+- id: check_price
+  goal:
+    en: Ask how much it costs
+    roman_ur: Qeemat poochhna
+    ur: قیمت پوچھنا
+  success: User asks about the price
+  entry_line:
+    en: Sure, here you go.
+    roman_ur: Ji zaroor, yeh lijiye.
+    ur: جی ضرور، یہ لیجیے۔
+  hint:
+    en: Ask how much it costs. For example, "How much is it?".
+    roman_ur: Qeemat poochhein. Jaise, "Yeh kitne ka hai?".
+    ur: قیمت پوچھیں۔ جیسے، "یہ کتنے کا ہے؟"۔
+  example_reply:
+    en: How much is it?
+    roman_ur: Yeh kitne ka hai?
+    ur: یہ کتنے کا ہے؟
+  easier: Shopkeeper mentions the price first and asks if it is okay
+  fallback_line:
+    en: Is there anything you'd like to ask about it?
+    roman_ur: Iske baare mein kuch poochhna hai?
+    ur: اس کے بارے میں کچھ پوچھنا ہے؟
+  success_keywords:
+  - price
+  - cost
+  - kitne
+  - kitna
+  - qeemat
+  - how much
+  - paise
+  - rupees
+  - kya hua
+  - daam
+  suggested_replies:
+  - en: How much is it?
+    roman_ur: Yeh kitne ka hai?
+    ur: یہ کتنے کا ہے؟
+  - en: What is the price?
+    roman_ur: Qeemat kya hai?
+    ur: قیمت کیا ہے؟
+- id: handle_out_of_stock
+  goal:
+    en: Respond when something is not available
+    roman_ur: Cheez na milne par jawab dena
+    ur: چیز نہ ملنے پر جواب دینا
+  success: User responds to an out-of-stock item (asks for an alternative or accepts)
+  entry_line:
+    en: That's 180 rupees. Oh, and sorry, the bread is finished today. Would you like something else?
+    roman_ur: Yeh 180 rupay ka hai. Aur maaf kijiye, double roti aaj khatam hai. Koi aur cheez chahiye?
+    ur: یہ 180 روپے کا ہے۔ اور معاف کیجیے، ڈبل روٹی آج ختم ہے۔ کوئی اور چیز چاہیے؟
+  hint:
+    en: That item is finished. You can ask for something else, or say it is okay.
+    roman_ur: Woh cheez khatam hai. Aap koi aur cheez maang sakte hain, ya keh sakte hain koi baat nahi.
+    ur: وہ چیز ختم ہے۔ آپ کوئی اور چیز مانگ سکتے ہیں، یا کہہ سکتے ہیں کوئی بات نہیں۔
+  example_reply:
+    en: No problem. Do you have something similar?
+    roman_ur: Koi baat nahi. Koi aur milti julti cheez hai?
+    ur: کوئی بات نہیں۔ کوئی اور ملتی جلتی چیز ہے؟
+  easier: Shopkeeper suggests an alternative directly
+  fallback_line:
+    en: Sorry, that's finished. Would you like something else?
+    roman_ur: Maaf kijiye, woh khatam hai. Koi aur cheez chahiye?
+    ur: معاف کیجیے، وہ ختم ہے۔ کوئی اور چیز چاہیے؟
+  success_keywords:
+  - ok
+  - theek
+  - koi aur
+  - something else
+  - alternative
+  - doosra
+  - and kuch
+  - no problem
+  - koi baat nahi
+  - phir
+  suggested_replies:
+  - en: No problem, something else then.
+    roman_ur: Koi baat nahi, phir koi aur.
+    ur: کوئی بات نہیں، پھر کوئی اور۔
+  - en: Do you have an alternative?
+    roman_ur: Koi doosra option hai?
+    ur: کوئی دوسرا آپشن ہے؟
+- id: close
+  goal:
+    en: Finish the conversation politely
+    roman_ur: Baat shaistagi se mukammal karna
+    ur: بات شائستگی سے مکمل کرنا
+  success: User closes politely (thanks / goodbye)
+  entry_line:
+    en: Alright, I've packed it for you. Anything else?
+    roman_ur: Theek hai, maine pack kar diya. Aur kuch?
+    ur: ٹھیک ہے، میں نے پیک کر دیا۔ اور کچھ؟
+  hint:
+    en: You can finish by saying thank you.
+    roman_ur: Aap shukriya keh kar baat mukammal kar sakte hain.
+    ur: آپ شکریہ کہہ کر بات مکمل کر سکتے ہیں۔
+  example_reply:
+    en: Thank you very much. Goodbye.
+    roman_ur: Bohat shukriya. Allah hafiz.
+    ur: بہت شکریہ۔ اللہ حافظ۔
+  easier: Shopkeeper says goodbye first
+  fallback_line:
+    en: Thank you! Take care.
+    roman_ur: Shukriya! Apna khyaal rakhiye.
+    ur: شکریہ! اپنا خیال رکھیے۔
+  success_keywords:
+  - thank
+  - shukriya
+  - bye
+  - khuda hafiz
+  - allah hafiz
+  - theek hai
+  - thanks
+  - bas
+  suggested_replies:
+  - en: Thank you, goodbye.
+    roman_ur: Shukriya, Allah hafiz.
+    ur: شکریہ، اللہ حافظ۔

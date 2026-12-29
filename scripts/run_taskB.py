@@ -87,6 +87,27 @@ def app_ranker(ix: C.ScenarioIndex, pos: dict[str, int], n: int):
     return score
 
 
+def classical(intents, view, setting, pos, n):
+    """[NEW] the FYP's classical IR models (backend scripts/eval_models.py, imported unchanged),
+    over intent documents (goal -> goals field, exemplar -> replies field). K is raised so every
+    model returns its full ranking, not the top 10. The two Field BM25 entries duplicate
+    BM25F (app) / BM25 above and are skipped."""
+    import scripts.eval_models as EM
+    EM.K = 10 ** 9
+    c = EM.Corpus([fake_scenario(it, view, setting, False) for it in intents],
+                  {"goals": EM.FIELD_WEIGHTS["goals"], "replies": EM.FIELD_WEIGHTS["replies"]})
+
+    def wrap(r):
+        def score(text):
+            s = np.zeros(n)
+            for i, d in enumerate(r(text) or []):
+                s[pos[d]] = n + 1 - i
+            return s
+        return score
+    return {f"{k} [classical]": wrap(r) for k, r in EM.models(c).items()
+            if not k.startswith("Field BM25")}
+
+
 def build_lexical(intents, view, setting):
     n = len(intents)
     pos = {it.intent_id: i for i, it in enumerate(intents)}
@@ -96,7 +117,8 @@ def build_lexical(intents, view, setting):
     docs = [" ".join(passages(it, view, setting)) for it in intents]
     tl = C.BM25([C.skeleton_terms(d) for d in docs])
     cng = C.CharNgram(docs)
-    return {
+    out = classical(intents, view, setting, pos, n)
+    return {**out,
         "BM25": app_ranker(plain, pos, n),
         "BM25F (app)": app_ranker(app, pos, n),
         "Translit+BM25": lambda t: tl.scores(C.skeleton_terms(t)),

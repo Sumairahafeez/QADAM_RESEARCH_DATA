@@ -1,0 +1,853 @@
+task,setting,cell,subset,method,n,Accuracy,Precision,Recall,F1,R@5,MRR
+A,whole scenario,79 human queries,all,Field BM25 (app),79,0.8734,0.2772,0.7693,0.3816,0.9620,0.9082
+A,whole scenario,79 human queries,all,"BM25, one field",79,0.8734,0.2747,0.7643,0.3782,0.9620,0.9082
+A,whole scenario,79 human queries,all,TF-IDF cosine,79,0.7342,0.2443,0.6787,0.3363,0.8481,0.7799
+A,whole scenario,79 human queries,all,Field BM25 (no prefix/typo) [classical],79,0.7722,0.2468,0.6878,0.3406,0.8608,0.8049
+A,whole scenario,79 human queries,all,Proximal nodes [classical],79,0.7975,0.2443,0.6841,0.3376,0.8608,0.8231
+A,whole scenario,79 human queries,all,Overlapped lists [classical],79,0.7089,0.2405,0.6695,0.3311,0.8608,0.7753
+A,whole scenario,79 human queries,all,BM25 [classical],79,0.7975,0.2468,0.6861,0.3401,0.8608,0.8188
+A,whole scenario,79 human queries,all,Extended Boolean (p=2) [classical],79,0.7215,0.2456,0.6848,0.3388,0.8608,0.7852
+A,whole scenario,79 human queries,all,Term overlap [classical],79,0.7468,0.2266,0.6452,0.3136,0.8481,0.7918
+A,whole scenario,79 human queries,all,Fuzzy (AND) [classical],79,0.6962,0.1418,0.4330,0.1972,0.7848,0.7366
+A,whole scenario,79 human queries,all,BIM [classical],79,0.7595,0.2418,0.6751,0.3332,0.8481,0.8015
+A,whole scenario,79 human queries,all,Non-overlapped lists [classical],79,0.7595,0.2380,0.6719,0.3294,0.8608,0.8031
+A,whole scenario,79 human queries,all,VSM cosine [classical],79,0.7342,0.2443,0.6787,0.3363,0.8481,0.7799
+A,whole scenario,79 human queries,all,GVSM [classical],79,0.7342,0.2810,0.7470,0.3837,0.8481,0.7869
+A,whole scenario,79 human queries,all,Fuzzy (OR) [classical],79,0.5823,0.2316,0.6574,0.3207,0.8481,0.6955
+A,whole scenario,79 human queries,all,LSI (k=50) [classical],79,0.7595,0.2823,0.7484,0.3853,0.8354,0.7940
+A,whole scenario,79 human queries,all,TF-IDF sum [classical],79,0.6076,0.2380,0.6662,0.3282,0.8481,0.7159
+A,whole scenario,79 human queries,all,Translit+BM25,79,0.7722,0.2367,0.6473,0.3244,0.8987,0.8215
+A,whole scenario,79 human queries,all,Char n-gram TF-IDF,79,0.8481,0.2823,0.7848,0.3898,0.9620,0.8969
+A,whole scenario,79 human queries,all,MiniLM-L12 (multilingual),79,0.7342,0.2608,0.7200,0.3588,0.8608,0.8000
+A,whole scenario,79 human queries,all,mE5-small,79,0.8228,0.2848,0.7719,0.3891,0.9620,0.8886
+A,whole scenario,79 human queries,all,Hybrid RRF: FieldBM25(app)+mE5-small,79,0.8861,0.3038,0.8205,0.4160,0.9873,0.9255
+A,whole scenario,79 human queries,all,Hybrid RRF: Translit+BM25+mE5-small,79,0.8861,0.2848,0.7708,0.3898,0.9494,0.9142
+A,whole scenario,79 human queries,all,Hybrid RRF: FieldBM25(app)+MiniLM,79,0.9114,0.3013,0.8153,0.4125,0.9873,0.9403
+B,goal+ex,mixed: roman,all,Proximal nodes [classical],390,0.3410,0.2527,0.3395,0.2757,0.5051,0.4132
+B,goal+ex,mixed: roman,clean,Proximal nodes [classical],357,0.3389,0.2535,0.3372,0.2754,0.5014,0.4111
+B,goal+ex,mixed: roman,all,Overlapped lists [classical],390,0.3282,0.2420,0.3263,0.2624,0.5256,0.4140
+B,goal+ex,mixed: roman,clean,Overlapped lists [classical],357,0.3305,0.2494,0.3285,0.2681,0.5210,0.4146
+B,goal+ex,mixed: roman,all,BM25 [classical],390,0.3513,0.2751,0.3473,0.2933,0.5256,0.4325
+B,goal+ex,mixed: roman,clean,BM25 [classical],357,0.3501,0.2765,0.3458,0.2936,0.5210,0.4310
+B,goal+ex,mixed: roman,all,Extended Boolean (p=2) [classical],390,0.3128,0.2538,0.3080,0.2666,0.4897,0.3958
+B,goal+ex,mixed: roman,clean,Extended Boolean (p=2) [classical],357,0.3137,0.2553,0.3084,0.2674,0.4902,0.3971
+B,goal+ex,mixed: roman,all,Term overlap [classical],390,0.2641,0.1944,0.2607,0.2120,0.4308,0.3444
+B,goal+ex,mixed: roman,clean,Term overlap [classical],357,0.2717,0.2009,0.2682,0.2186,0.4454,0.3518
+B,goal+ex,mixed: roman,all,Boolean (AND) [classical],390,0.1026,0.0895,0.0993,0.0915,0.1462,0.1186
+B,goal+ex,mixed: roman,clean,Boolean (AND) [classical],357,0.1064,0.0922,0.1030,0.0944,0.1541,0.1236
+B,goal+ex,mixed: roman,all,Fuzzy (AND) [classical],390,0.1026,0.0919,0.0993,0.0923,0.1487,0.1216
+B,goal+ex,mixed: roman,clean,Fuzzy (AND) [classical],357,0.1064,0.0949,0.1030,0.0954,0.1541,0.1258
+B,goal+ex,mixed: roman,all,BIM [classical],390,0.3282,0.2415,0.3250,0.2636,0.5000,0.4024
+B,goal+ex,mixed: roman,clean,BIM [classical],357,0.3277,0.2427,0.3242,0.2642,0.4986,0.4017
+B,goal+ex,mixed: roman,all,Non-overlapped lists [classical],390,0.3282,0.2421,0.3250,0.2649,0.5077,0.4060
+B,goal+ex,mixed: roman,clean,Non-overlapped lists [classical],357,0.3277,0.2433,0.3242,0.2655,0.5070,0.4057
+B,goal+ex,mixed: roman,all,VSM cosine [classical],390,0.3385,0.2768,0.3355,0.2907,0.5256,0.4230
+B,goal+ex,mixed: roman,clean,VSM cosine [classical],357,0.3361,0.2757,0.3329,0.2886,0.5238,0.4211
+B,goal+ex,mixed: roman,all,GVSM [classical],390,0.3179,0.2730,0.3145,0.2824,0.4872,0.3989
+B,goal+ex,mixed: roman,clean,GVSM [classical],357,0.3137,0.2680,0.3099,0.2774,0.4874,0.3961
+B,goal+ex,mixed: roman,all,Fuzzy (OR) [classical],390,0.2333,0.1734,0.2292,0.1854,0.4590,0.3377
+B,goal+ex,mixed: roman,clean,Fuzzy (OR) [classical],357,0.2297,0.1678,0.2251,0.1799,0.4510,0.3316
+B,goal+ex,mixed: roman,all,LSI (k=50) [classical],390,0.2487,0.1883,0.2437,0.2026,0.4538,0.3440
+B,goal+ex,mixed: roman,clean,LSI (k=50) [classical],357,0.2493,0.1865,0.2438,0.2013,0.4538,0.3439
+B,goal+ex,mixed: roman,all,TF-IDF sum [classical],390,0.3385,0.2550,0.3355,0.2729,0.5179,0.4189
+B,goal+ex,mixed: roman,clean,TF-IDF sum [classical],357,0.3333,0.2501,0.3300,0.2674,0.5098,0.4120
+B,goal+ex,mixed: roman,all,BM25,390,0.3487,0.2666,0.3447,0.2861,0.5205,0.4302
+B,goal+ex,mixed: roman,clean,BM25,357,0.3473,0.2677,0.3429,0.2863,0.5182,0.4292
+B,goal+ex,mixed: roman,all,BM25F (app),390,0.3564,0.2710,0.3526,0.2906,0.5359,0.4368
+B,goal+ex,mixed: roman,clean,BM25F (app),357,0.3557,0.2750,0.3515,0.2931,0.5350,0.4361
+B,goal+ex,mixed: roman,all,Translit+BM25,390,0.2923,0.2167,0.2883,0.2344,0.4590,0.3707
+B,goal+ex,mixed: roman,clean,Translit+BM25,357,0.2969,0.2257,0.2926,0.2419,0.4538,0.3719
+B,goal+ex,mixed: roman,all,Char n-gram TF-IDF,390,0.3615,0.2814,0.3591,0.3020,0.5436,0.4512
+B,goal+ex,mixed: roman,clean,Char n-gram TF-IDF,357,0.3585,0.2837,0.3558,0.3019,0.5378,0.4485
+B,goal+ex,mixed: roman,all,MiniLM-L12 (multilingual),390,0.2154,0.1775,0.2174,0.1875,0.3154,0.2717
+B,goal+ex,mixed: roman,clean,MiniLM-L12 (multilingual),357,0.1905,0.1574,0.1920,0.1655,0.2857,0.2443
+B,goal+ex,mixed: roman,all,mE5-small,390,0.2974,0.2566,0.2975,0.2653,0.4667,0.3822
+B,goal+ex,mixed: roman,clean,mE5-small,357,0.2857,0.2469,0.2854,0.2545,0.4510,0.3690
+B,goal+ex,mixed: roman,all,Hybrid RRF: BM25F(app)+mE5-small,390,0.3564,0.3008,0.3526,0.3142,0.5333,0.4509
+B,goal+ex,mixed: roman,clean,Hybrid RRF: BM25F(app)+mE5-small,357,0.3501,0.2999,0.3458,0.3112,0.5294,0.4446
+B,goal+ex,mixed: roman,all,Hybrid RRF: Translit+BM25+mE5-small,390,0.3538,0.2920,0.3513,0.3059,0.5282,0.4385
+B,goal+ex,mixed: roman,clean,Hybrid RRF: Translit+BM25+mE5-small,357,0.3445,0.2842,0.3415,0.2971,0.5210,0.4298
+B,goal+ex,mixed: roman,all,Hybrid RRF: BM25F(app)+MiniLM,390,0.2667,0.2198,0.2686,0.2318,0.4359,0.3548
+B,goal+ex,mixed: roman,clean,Hybrid RRF: BM25F(app)+MiniLM,357,0.2465,0.2045,0.2481,0.2148,0.4202,0.3350
+B,goal+ex,mixed: urdu,all,Proximal nodes [classical],390,0.3333,0.2549,0.3316,0.2751,0.5000,0.4080
+B,goal+ex,mixed: urdu,clean,Proximal nodes [classical],387,0.3359,0.2570,0.3342,0.2773,0.5013,0.4105
+B,goal+ex,mixed: urdu,all,Overlapped lists [classical],390,0.3513,0.2665,0.3517,0.2876,0.5205,0.4241
+B,goal+ex,mixed: urdu,clean,Overlapped lists [classical],387,0.3540,0.2691,0.3545,0.2904,0.5245,0.4271
+B,goal+ex,mixed: urdu,all,BM25 [classical],390,0.3564,0.2819,0.3526,0.2996,0.5282,0.4329
+B,goal+ex,mixed: urdu,clean,BM25 [classical],387,0.3592,0.2841,0.3554,0.3019,0.5323,0.4361
+B,goal+ex,mixed: urdu,all,Extended Boolean (p=2) [classical],390,0.3000,0.2432,0.2948,0.2538,0.4718,0.3828
+B,goal+ex,mixed: urdu,clean,Extended Boolean (p=2) [classical],387,0.3023,0.2455,0.2972,0.2564,0.4729,0.3849
+B,goal+ex,mixed: urdu,all,Term overlap [classical],390,0.2667,0.1960,0.2620,0.2132,0.4205,0.3452
+B,goal+ex,mixed: urdu,clean,Term overlap [classical],387,0.2687,0.1981,0.2641,0.2155,0.4212,0.3472
+B,goal+ex,mixed: urdu,all,Boolean (AND) [classical],390,0.0872,0.0774,0.0849,0.0789,0.1205,0.1009
+B,goal+ex,mixed: urdu,clean,Boolean (AND) [classical],387,0.0879,0.0794,0.0855,0.0800,0.1214,0.1017
+B,goal+ex,mixed: urdu,all,Fuzzy (AND) [classical],390,0.0923,0.0779,0.0901,0.0802,0.1205,0.1048
+B,goal+ex,mixed: urdu,clean,Fuzzy (AND) [classical],387,0.0930,0.0787,0.0908,0.0811,0.1214,0.1056
+B,goal+ex,mixed: urdu,all,BIM [classical],390,0.3205,0.2403,0.3171,0.2599,0.4872,0.4001
+B,goal+ex,mixed: urdu,clean,BIM [classical],387,0.3230,0.2436,0.3197,0.2624,0.4884,0.4026
+B,goal+ex,mixed: urdu,all,Non-overlapped lists [classical],390,0.3179,0.2451,0.3145,0.2627,0.5231,0.4064
+B,goal+ex,mixed: urdu,clean,Non-overlapped lists [classical],387,0.3204,0.2484,0.3170,0.2653,0.5245,0.4090
+B,goal+ex,mixed: urdu,all,VSM cosine [classical],390,0.3436,0.2736,0.3408,0.2900,0.5333,0.4258
+B,goal+ex,mixed: urdu,clean,VSM cosine [classical],387,0.3463,0.2760,0.3435,0.2926,0.5375,0.4288
+B,goal+ex,mixed: urdu,all,GVSM [classical],390,0.2872,0.2389,0.2857,0.2488,0.4513,0.3665
+B,goal+ex,mixed: urdu,clean,GVSM [classical],387,0.2894,0.2408,0.2879,0.2508,0.4548,0.3690
+B,goal+ex,mixed: urdu,all,Fuzzy (OR) [classical],390,0.1538,0.1041,0.1535,0.1140,0.4051,0.2687
+B,goal+ex,mixed: urdu,clean,Fuzzy (OR) [classical],387,0.1550,0.1062,0.1548,0.1158,0.4057,0.2703
+B,goal+ex,mixed: urdu,all,LSI (k=50) [classical],390,0.2333,0.1721,0.2292,0.1853,0.4231,0.3278
+B,goal+ex,mixed: urdu,clean,LSI (k=50) [classical],387,0.2351,0.1735,0.2310,0.1867,0.4264,0.3298
+B,goal+ex,mixed: urdu,all,TF-IDF sum [classical],390,0.3385,0.2565,0.3373,0.2760,0.5026,0.4151
+B,goal+ex,mixed: urdu,clean,TF-IDF sum [classical],387,0.3411,0.2603,0.3399,0.2791,0.5065,0.4181
+B,goal+ex,mixed: urdu,all,BM25,390,0.3615,0.2856,0.3578,0.3038,0.5205,0.4346
+B,goal+ex,mixed: urdu,clean,BM25,387,0.3643,0.2879,0.3607,0.3062,0.5245,0.4378
+B,goal+ex,mixed: urdu,all,BM25F (app),390,0.3615,0.2847,0.3578,0.3032,0.5256,0.4376
+B,goal+ex,mixed: urdu,clean,BM25F (app),387,0.3643,0.2869,0.3607,0.3056,0.5297,0.4408
+B,goal+ex,mixed: urdu,all,Translit+BM25,390,0.2692,0.1996,0.2673,0.2161,0.4410,0.3531
+B,goal+ex,mixed: urdu,clean,Translit+BM25,387,0.2713,0.2016,0.2694,0.2183,0.4419,0.3550
+B,goal+ex,mixed: urdu,all,Char n-gram TF-IDF,390,0.3487,0.2730,0.3447,0.2913,0.5308,0.4335
+B,goal+ex,mixed: urdu,clean,Char n-gram TF-IDF,387,0.3488,0.2752,0.3448,0.2927,0.5323,0.4339
+B,goal+ex,mixed: urdu,all,MiniLM-L12 (multilingual),390,0.3769,0.3031,0.3749,0.3234,0.5385,0.4610
+B,goal+ex,mixed: urdu,clean,MiniLM-L12 (multilingual),387,0.3747,0.3015,0.3726,0.3216,0.5349,0.4589
+B,goal+ex,mixed: urdu,all,mE5-small,390,0.4154,0.3438,0.4143,0.3633,0.6256,0.5093
+B,goal+ex,mixed: urdu,clean,mE5-small,387,0.4134,0.3413,0.4123,0.3609,0.6253,0.5080
+B,goal+ex,mixed: urdu,all,Hybrid RRF: BM25F(app)+mE5-small,390,0.4051,0.3360,0.4024,0.3531,0.5744,0.4867
+B,goal+ex,mixed: urdu,clean,Hybrid RRF: BM25F(app)+mE5-small,387,0.4083,0.3387,0.4056,0.3559,0.5762,0.4891
+B,goal+ex,mixed: urdu,all,Hybrid RRF: Translit+BM25+mE5-small,390,0.3795,0.3143,0.3775,0.3303,0.5359,0.4647
+B,goal+ex,mixed: urdu,clean,Hybrid RRF: Translit+BM25+mE5-small,387,0.3824,0.3170,0.3805,0.3332,0.5375,0.4667
+B,goal+ex,mixed: urdu,all,Hybrid RRF: BM25F(app)+MiniLM,390,0.3974,0.3235,0.3946,0.3437,0.5641,0.4808
+B,goal+ex,mixed: urdu,clean,Hybrid RRF: BM25F(app)+MiniLM,387,0.3979,0.3234,0.3951,0.3437,0.5659,0.4812
+B,goal+ex,mixed: roman-noisy,all,Proximal nodes [classical],390,0.2769,0.2105,0.2738,0.2272,0.4205,0.3420
+B,goal+ex,mixed: roman-noisy,clean,Proximal nodes [classical],357,0.2689,0.2061,0.2653,0.2216,0.4202,0.3369
+B,goal+ex,mixed: roman-noisy,all,Overlapped lists [classical],390,0.2615,0.1960,0.2607,0.2116,0.4462,0.3432
+B,goal+ex,mixed: roman-noisy,clean,Overlapped lists [classical],357,0.2577,0.1928,0.2567,0.2085,0.4426,0.3397
+B,goal+ex,mixed: roman-noisy,all,BM25 [classical],390,0.2974,0.2270,0.2948,0.2449,0.4256,0.3598
+B,goal+ex,mixed: roman-noisy,clean,BM25 [classical],357,0.2913,0.2256,0.2883,0.2413,0.4202,0.3550
+B,goal+ex,mixed: roman-noisy,all,Extended Boolean (p=2) [classical],390,0.2667,0.2209,0.2633,0.2303,0.4282,0.3378
+B,goal+ex,mixed: roman-noisy,clean,Extended Boolean (p=2) [classical],357,0.2605,0.2160,0.2567,0.2244,0.4258,0.3330
+B,goal+ex,mixed: roman-noisy,all,Term overlap [classical],390,0.2462,0.1866,0.2423,0.2021,0.3744,0.3099
+B,goal+ex,mixed: roman-noisy,clean,Term overlap [classical],357,0.2381,0.1799,0.2337,0.1952,0.3725,0.3038
+B,goal+ex,mixed: roman-noisy,all,Boolean (AND) [classical],390,0.1256,0.1099,0.1216,0.1132,0.1667,0.1438
+B,goal+ex,mixed: roman-noisy,clean,Boolean (AND) [classical],357,0.1120,0.0973,0.1073,0.1000,0.1541,0.1301
+B,goal+ex,mixed: roman-noisy,all,Fuzzy (AND) [classical],390,0.1256,0.1099,0.1216,0.1119,0.1641,0.1435
+B,goal+ex,mixed: roman-noisy,clean,Fuzzy (AND) [classical],357,0.1148,0.0988,0.1102,0.1005,0.1485,0.1309
+B,goal+ex,mixed: roman-noisy,all,BIM [classical],390,0.2718,0.2114,0.2686,0.2261,0.4205,0.3371
+B,goal+ex,mixed: roman-noisy,clean,BIM [classical],357,0.2633,0.2041,0.2596,0.2185,0.4202,0.3315
+B,goal+ex,mixed: roman-noisy,all,Non-overlapped lists [classical],390,0.2744,0.2101,0.2712,0.2265,0.4154,0.3386
+B,goal+ex,mixed: roman-noisy,clean,Non-overlapped lists [classical],357,0.2661,0.2046,0.2625,0.2203,0.4146,0.3331
+B,goal+ex,mixed: roman-noisy,all,VSM cosine [classical],390,0.2718,0.2193,0.2699,0.2321,0.4282,0.3437
+B,goal+ex,mixed: roman-noisy,clean,VSM cosine [classical],357,0.2661,0.2157,0.2639,0.2273,0.4230,0.3391
+B,goal+ex,mixed: roman-noisy,all,GVSM [classical],390,0.2590,0.2162,0.2581,0.2264,0.4077,0.3350
+B,goal+ex,mixed: roman-noisy,clean,GVSM [classical],357,0.2521,0.2123,0.2510,0.2210,0.4006,0.3275
+B,goal+ex,mixed: roman-noisy,all,Fuzzy (OR) [classical],390,0.1744,0.1364,0.1728,0.1429,0.3769,0.2689
+B,goal+ex,mixed: roman-noisy,clean,Fuzzy (OR) [classical],357,0.1681,0.1302,0.1662,0.1364,0.3697,0.2616
+B,goal+ex,mixed: roman-noisy,all,LSI (k=50) [classical],390,0.2103,0.1596,0.2082,0.1714,0.3949,0.2957
+B,goal+ex,mixed: roman-noisy,clean,LSI (k=50) [classical],357,0.1961,0.1479,0.1935,0.1584,0.3866,0.2846
+B,goal+ex,mixed: roman-noisy,all,TF-IDF sum [classical],390,0.2641,0.1985,0.2620,0.2131,0.4385,0.3435
+B,goal+ex,mixed: roman-noisy,clean,TF-IDF sum [classical],357,0.2549,0.1900,0.2524,0.2042,0.4314,0.3350
+B,goal+ex,mixed: roman-noisy,all,BM25,390,0.3000,0.2317,0.2975,0.2481,0.4256,0.3608
+B,goal+ex,mixed: roman-noisy,clean,BM25,357,0.2941,0.2307,0.2912,0.2448,0.4202,0.3560
+B,goal+ex,mixed: roman-noisy,all,BM25F (app),390,0.3103,0.2400,0.3080,0.2565,0.4923,0.3954
+B,goal+ex,mixed: roman-noisy,clean,BM25F (app),357,0.3081,0.2399,0.3056,0.2556,0.4902,0.3935
+B,goal+ex,mixed: roman-noisy,all,Translit+BM25,390,0.2949,0.2185,0.2909,0.2367,0.4590,0.3730
+B,goal+ex,mixed: roman-noisy,clean,Translit+BM25,357,0.2997,0.2277,0.2955,0.2444,0.4538,0.3744
+B,goal+ex,mixed: roman-noisy,all,Char n-gram TF-IDF,390,0.3385,0.2703,0.3355,0.2868,0.5179,0.4255
+B,goal+ex,mixed: roman-noisy,clean,Char n-gram TF-IDF,357,0.3333,0.2664,0.3300,0.2822,0.5098,0.4195
+B,goal+ex,mixed: roman-noisy,all,MiniLM-L12 (multilingual),390,0.1256,0.1002,0.1255,0.1075,0.2282,0.1815
+B,goal+ex,mixed: roman-noisy,clean,MiniLM-L12 (multilingual),357,0.1120,0.0948,0.1116,0.0995,0.2045,0.1643
+B,goal+ex,mixed: roman-noisy,all,mE5-small,390,0.2308,0.1897,0.2292,0.1989,0.3821,0.3138
+B,goal+ex,mixed: roman-noisy,clean,mE5-small,357,0.2129,0.1705,0.2107,0.1796,0.3641,0.2960
+B,goal+ex,mixed: roman-noisy,all,Hybrid RRF: BM25F(app)+mE5-small,390,0.3179,0.2579,0.3145,0.2718,0.5051,0.4108
+B,goal+ex,mixed: roman-noisy,clean,Hybrid RRF: BM25F(app)+mE5-small,357,0.3081,0.2517,0.3041,0.2641,0.4986,0.4017
+B,goal+ex,mixed: roman-noisy,all,Hybrid RRF: Translit+BM25+mE5-small,390,0.3256,0.2654,0.3250,0.2809,0.5103,0.4133
+B,goal+ex,mixed: roman-noisy,clean,Hybrid RRF: Translit+BM25+mE5-small,357,0.3137,0.2551,0.3127,0.2702,0.5014,0.4031
+B,goal+ex,mixed: roman-noisy,all,Hybrid RRF: BM25F(app)+MiniLM,390,0.1949,0.1491,0.1964,0.1607,0.3667,0.2919
+B,goal+ex,mixed: roman-noisy,clean,Hybrid RRF: BM25F(app)+MiniLM,357,0.1849,0.1430,0.1863,0.1540,0.3473,0.2785
+B,goal+ex,roman->roman,all,Proximal nodes [classical],390,0.3385,0.2477,0.3368,0.2706,0.5077,0.4163
+B,goal+ex,roman->roman,clean,Proximal nodes [classical],357,0.3361,0.2476,0.3343,0.2699,0.4930,0.4073
+B,goal+ex,roman->roman,all,Overlapped lists [classical],390,0.3410,0.2572,0.3395,0.2767,0.5282,0.4218
+B,goal+ex,roman->roman,clean,Overlapped lists [classical],357,0.3361,0.2534,0.3343,0.2726,0.5126,0.4127
+B,goal+ex,roman->roman,all,BM25 [classical],390,0.3538,0.2725,0.3500,0.2923,0.5308,0.4362
+B,goal+ex,roman->roman,clean,BM25 [classical],357,0.3557,0.2772,0.3515,0.2962,0.5154,0.4313
+B,goal+ex,roman->roman,all,Extended Boolean (p=2) [classical],390,0.3000,0.2274,0.2948,0.2440,0.4974,0.3891
+B,goal+ex,roman->roman,clean,Extended Boolean (p=2) [classical],357,0.2913,0.2170,0.2854,0.2339,0.4790,0.3775
+B,goal+ex,roman->roman,all,Term overlap [classical],390,0.2692,0.1970,0.2660,0.2152,0.4538,0.3544
+B,goal+ex,roman->roman,clean,Term overlap [classical],357,0.2661,0.1960,0.2625,0.2137,0.4370,0.3451
+B,goal+ex,roman->roman,all,Boolean (AND) [classical],390,0.1077,0.0969,0.1045,0.0983,0.1538,0.1247
+B,goal+ex,roman->roman,clean,Boolean (AND) [classical],357,0.1036,0.0917,0.1001,0.0933,0.1541,0.1222
+B,goal+ex,roman->roman,all,Fuzzy (AND) [classical],390,0.1051,0.0909,0.1006,0.0920,0.1538,0.1269
+B,goal+ex,roman->roman,clean,Fuzzy (AND) [classical],357,0.1008,0.0851,0.0958,0.0864,0.1541,0.1246
+B,goal+ex,roman->roman,all,BIM [classical],390,0.3256,0.2377,0.3224,0.2595,0.5026,0.4054
+B,goal+ex,roman->roman,clean,BIM [classical],357,0.3221,0.2370,0.3185,0.2582,0.4874,0.3953
+B,goal+ex,roman->roman,all,Non-overlapped lists [classical],390,0.3231,0.2382,0.3198,0.2602,0.5154,0.4094
+B,goal+ex,roman->roman,clean,Non-overlapped lists [classical],357,0.3193,0.2371,0.3156,0.2586,0.5014,0.3998
+B,goal+ex,roman->roman,all,VSM cosine [classical],390,0.3385,0.2656,0.3355,0.2825,0.5282,0.4270
+B,goal+ex,roman->roman,clean,VSM cosine [classical],357,0.3361,0.2645,0.3329,0.2807,0.5098,0.4202
+B,goal+ex,roman->roman,all,GVSM [classical],390,0.2872,0.2367,0.2857,0.2463,0.4564,0.3745
+B,goal+ex,roman->roman,clean,GVSM [classical],357,0.2857,0.2364,0.2840,0.2457,0.4398,0.3684
+B,goal+ex,roman->roman,all,Fuzzy (OR) [classical],390,0.2103,0.1478,0.2043,0.1600,0.4590,0.3245
+B,goal+ex,roman->roman,clean,Fuzzy (OR) [classical],357,0.2017,0.1364,0.1949,0.1488,0.4398,0.3125
+B,goal+ex,roman->roman,all,LSI (k=50) [classical],390,0.2538,0.1872,0.2520,0.2039,0.4436,0.3451
+B,goal+ex,roman->roman,clean,LSI (k=50) [classical],357,0.2465,0.1817,0.2443,0.1983,0.4230,0.3338
+B,goal+ex,roman->roman,all,TF-IDF sum [classical],390,0.3282,0.2471,0.3250,0.2652,0.5154,0.4107
+B,goal+ex,roman->roman,clean,TF-IDF sum [classical],357,0.3221,0.2424,0.3185,0.2600,0.4986,0.4006
+B,goal+ex,roman->roman,all,BM25,390,0.3564,0.2732,0.3526,0.2935,0.5256,0.4362
+B,goal+ex,roman->roman,clean,BM25,357,0.3557,0.2752,0.3515,0.2949,0.5098,0.4307
+B,goal+ex,roman->roman,all,BM25F (app),390,0.3513,0.2741,0.3486,0.2919,0.5410,0.4363
+B,goal+ex,roman->roman,clean,BM25F (app),357,0.3445,0.2738,0.3415,0.2897,0.5238,0.4274
+B,goal+ex,roman->roman,all,Translit+BM25,390,0.3051,0.2246,0.3027,0.2458,0.4718,0.3818
+B,goal+ex,roman->roman,clean,Translit+BM25,357,0.3025,0.2258,0.2998,0.2442,0.4622,0.3765
+B,goal+ex,roman->roman,all,Char n-gram TF-IDF,390,0.3667,0.2919,0.3631,0.3096,0.5436,0.4516
+B,goal+ex,roman->roman,clean,Char n-gram TF-IDF,357,0.3585,0.2845,0.3544,0.3016,0.5238,0.4405
+B,goal+ex,roman->roman,all,MiniLM-L12 (multilingual),390,0.2308,0.1919,0.2332,0.2018,0.3308,0.2849
+B,goal+ex,roman->roman,clean,MiniLM-L12 (multilingual),357,0.1905,0.1589,0.1920,0.1665,0.2773,0.2411
+B,goal+ex,roman->roman,all,mE5-small,390,0.3000,0.2567,0.3014,0.2666,0.4641,0.3821
+B,goal+ex,roman->roman,clean,mE5-small,357,0.2773,0.2392,0.2783,0.2472,0.4454,0.3614
+B,goal+ex,roman->roman,all,Hybrid RRF: BM25F(app)+mE5-small,390,0.3641,0.3034,0.3618,0.3174,0.5282,0.4510
+B,goal+ex,roman->roman,clean,Hybrid RRF: BM25F(app)+mE5-small,357,0.3529,0.2983,0.3501,0.3104,0.5154,0.4398
+B,goal+ex,roman->roman,all,Hybrid RRF: Translit+BM25+mE5-small,390,0.3462,0.2823,0.3434,0.2973,0.5282,0.4340
+B,goal+ex,roman->roman,clean,Hybrid RRF: Translit+BM25+mE5-small,357,0.3305,0.2696,0.3271,0.2831,0.5210,0.4215
+B,goal+ex,roman->roman,all,Hybrid RRF: BM25F(app)+MiniLM,390,0.2744,0.2266,0.2765,0.2397,0.4487,0.3617
+B,goal+ex,roman->roman,clean,Hybrid RRF: BM25F(app)+MiniLM,357,0.2521,0.2074,0.2538,0.2201,0.4146,0.3352
+B,goal+ex,urdu->roman,all,Proximal nodes [classical],390,0.0205,0.0171,0.0210,0.0184,0.0256,0.0224
+B,goal+ex,urdu->roman,clean,Proximal nodes [classical],387,0.0207,0.0172,0.0212,0.0185,0.0258,0.0226
+B,goal+ex,urdu->roman,all,Overlapped lists [classical],390,0.0205,0.0171,0.0210,0.0184,0.0256,0.0224
+B,goal+ex,urdu->roman,clean,Overlapped lists [classical],387,0.0207,0.0172,0.0212,0.0185,0.0258,0.0226
+B,goal+ex,urdu->roman,all,BM25 [classical],390,0.0205,0.0184,0.0210,0.0192,0.0256,0.0224
+B,goal+ex,urdu->roman,clean,BM25 [classical],387,0.0207,0.0185,0.0212,0.0194,0.0258,0.0226
+B,goal+ex,urdu->roman,all,Extended Boolean (p=2) [classical],390,0.0179,0.0144,0.0184,0.0157,0.0256,0.0212
+B,goal+ex,urdu->roman,clean,Extended Boolean (p=2) [classical],387,0.0181,0.0146,0.0185,0.0159,0.0258,0.0213
+B,goal+ex,urdu->roman,all,Term overlap [classical],390,0.0205,0.0171,0.0210,0.0184,0.0256,0.0224
+B,goal+ex,urdu->roman,clean,Term overlap [classical],387,0.0207,0.0172,0.0212,0.0185,0.0258,0.0226
+B,goal+ex,urdu->roman,all,Boolean (AND) [classical],390,0.0205,0.0171,0.0210,0.0184,0.0256,0.0224
+B,goal+ex,urdu->roman,clean,Boolean (AND) [classical],387,0.0207,0.0172,0.0212,0.0185,0.0258,0.0226
+B,goal+ex,urdu->roman,all,Fuzzy (AND) [classical],390,0.0179,0.0144,0.0184,0.0157,0.0256,0.0212
+B,goal+ex,urdu->roman,clean,Fuzzy (AND) [classical],387,0.0181,0.0146,0.0185,0.0159,0.0258,0.0213
+B,goal+ex,urdu->roman,all,BIM [classical],390,0.0205,0.0171,0.0210,0.0184,0.0256,0.0224
+B,goal+ex,urdu->roman,clean,BIM [classical],387,0.0207,0.0172,0.0212,0.0185,0.0258,0.0226
+B,goal+ex,urdu->roman,all,Non-overlapped lists [classical],390,0.0205,0.0171,0.0210,0.0184,0.0256,0.0224
+B,goal+ex,urdu->roman,clean,Non-overlapped lists [classical],387,0.0207,0.0172,0.0212,0.0185,0.0258,0.0226
+B,goal+ex,urdu->roman,all,VSM cosine [classical],390,0.0179,0.0144,0.0184,0.0157,0.0256,0.0212
+B,goal+ex,urdu->roman,clean,VSM cosine [classical],387,0.0181,0.0146,0.0185,0.0159,0.0258,0.0213
+B,goal+ex,urdu->roman,all,GVSM [classical],390,0.0179,0.0171,0.0184,0.0175,0.0256,0.0212
+B,goal+ex,urdu->roman,clean,GVSM [classical],387,0.0181,0.0172,0.0185,0.0176,0.0258,0.0214
+B,goal+ex,urdu->roman,all,Fuzzy (OR) [classical],390,0.0154,0.0131,0.0157,0.0140,0.0256,0.0199
+B,goal+ex,urdu->roman,clean,Fuzzy (OR) [classical],387,0.0155,0.0132,0.0159,0.0141,0.0258,0.0200
+B,goal+ex,urdu->roman,all,LSI (k=50) [classical],390,0.0179,0.0144,0.0184,0.0157,0.0231,0.0202
+B,goal+ex,urdu->roman,clean,LSI (k=50) [classical],387,0.0181,0.0146,0.0185,0.0159,0.0233,0.0204
+B,goal+ex,urdu->roman,all,TF-IDF sum [classical],390,0.0205,0.0184,0.0210,0.0192,0.0256,0.0224
+B,goal+ex,urdu->roman,clean,TF-IDF sum [classical],387,0.0207,0.0185,0.0212,0.0194,0.0258,0.0226
+B,goal+ex,urdu->roman,all,BM25,390,0.0205,0.0184,0.0210,0.0192,0.0256,0.0224
+B,goal+ex,urdu->roman,clean,BM25,387,0.0207,0.0185,0.0212,0.0194,0.0258,0.0226
+B,goal+ex,urdu->roman,all,BM25F (app),390,0.0205,0.0184,0.0210,0.0192,0.0256,0.0224
+B,goal+ex,urdu->roman,clean,BM25F (app),387,0.0207,0.0185,0.0212,0.0194,0.0258,0.0226
+B,goal+ex,urdu->roman,all,Translit+BM25,390,0.2128,0.1476,0.2095,0.1632,0.3769,0.2886
+B,goal+ex,urdu->roman,clean,Translit+BM25,387,0.2145,0.1492,0.2112,0.1650,0.3798,0.2906
+B,goal+ex,urdu->roman,all,Char n-gram TF-IDF,390,0.0205,0.0184,0.0210,0.0192,0.0308,0.0250
+B,goal+ex,urdu->roman,clean,Char n-gram TF-IDF,387,0.0181,0.0159,0.0185,0.0168,0.0284,0.0226
+B,goal+ex,urdu->roman,all,MiniLM-L12 (multilingual),390,0.0974,0.0631,0.0941,0.0693,0.1795,0.1479
+B,goal+ex,urdu->roman,clean,MiniLM-L12 (multilingual),387,0.0956,0.0609,0.0922,0.0672,0.1783,0.1462
+B,goal+ex,urdu->roman,all,mE5-small,390,0.1821,0.1137,0.1807,0.1264,0.2667,0.2341
+B,goal+ex,urdu->roman,clean,mE5-small,387,0.1809,0.1120,0.1795,0.1248,0.2661,0.2333
+B,goal+ex,urdu->roman,all,Hybrid RRF: BM25F(app)+mE5-small,390,0.1821,0.1124,0.1807,0.1256,0.2667,0.2344
+B,goal+ex,urdu->roman,clean,Hybrid RRF: BM25F(app)+mE5-small,387,0.1809,0.1106,0.1795,0.1239,0.2661,0.2336
+B,goal+ex,urdu->roman,all,Hybrid RRF: Translit+BM25+mE5-small,390,0.2077,0.1563,0.2056,0.1683,0.3590,0.2932
+B,goal+ex,urdu->roman,clean,Hybrid RRF: Translit+BM25+mE5-small,387,0.2093,0.1575,0.2072,0.1696,0.3618,0.2949
+B,goal+ex,urdu->roman,all,Hybrid RRF: BM25F(app)+MiniLM,390,0.1051,0.0694,0.1019,0.0760,0.1821,0.1530
+B,goal+ex,urdu->roman,clean,Hybrid RRF: BM25F(app)+MiniLM,387,0.1034,0.0673,0.1001,0.0740,0.1809,0.1513
+B,goal+ex,roman-noisy->roman,all,Proximal nodes [classical],390,0.2795,0.2130,0.2765,0.2296,0.4308,0.3481
+B,goal+ex,roman-noisy->roman,clean,Proximal nodes [classical],357,0.2689,0.2045,0.2653,0.2204,0.4146,0.3344
+B,goal+ex,roman-noisy->roman,all,Overlapped lists [classical],390,0.2667,0.1988,0.2660,0.2151,0.4462,0.3479
+B,goal+ex,roman-noisy->roman,clean,Overlapped lists [classical],357,0.2633,0.1944,0.2625,0.2108,0.4314,0.3386
+B,goal+ex,roman-noisy->roman,all,BM25 [classical],390,0.2949,0.2234,0.2922,0.2422,0.4333,0.3617
+B,goal+ex,roman-noisy->roman,clean,BM25 [classical],357,0.2913,0.2223,0.2883,0.2400,0.4202,0.3543
+B,goal+ex,roman-noisy->roman,all,Extended Boolean (p=2) [classical],390,0.2615,0.2027,0.2581,0.2163,0.4282,0.3399
+B,goal+ex,roman-noisy->roman,clean,Extended Boolean (p=2) [classical],357,0.2521,0.1918,0.2481,0.2054,0.4146,0.3285
+B,goal+ex,roman-noisy->roman,all,Term overlap [classical],390,0.2487,0.1913,0.2450,0.2059,0.3846,0.3156
+B,goal+ex,roman-noisy->roman,clean,Term overlap [classical],357,0.2353,0.1793,0.2308,0.1936,0.3669,0.3001
+B,goal+ex,roman-noisy->roman,all,Boolean (AND) [classical],390,0.1282,0.1108,0.1242,0.1145,0.1718,0.1470
+B,goal+ex,roman-noisy->roman,clean,Boolean (AND) [classical],357,0.1120,0.0959,0.1073,0.0990,0.1541,0.1298
+B,goal+ex,roman-noisy->roman,all,Fuzzy (AND) [classical],390,0.1205,0.1023,0.1164,0.1054,0.1692,0.1447
+B,goal+ex,roman-noisy->roman,clean,Fuzzy (AND) [classical],357,0.1064,0.0876,0.1015,0.0905,0.1541,0.1301
+B,goal+ex,roman-noisy->roman,all,BIM [classical],390,0.2718,0.2123,0.2686,0.2271,0.4282,0.3414
+B,goal+ex,roman-noisy->roman,clean,BIM [classical],357,0.2605,0.2021,0.2567,0.2165,0.4118,0.3272
+B,goal+ex,roman-noisy->roman,all,Non-overlapped lists [classical],390,0.2718,0.2096,0.2686,0.2256,0.4256,0.3421
+B,goal+ex,roman-noisy->roman,clean,Non-overlapped lists [classical],357,0.2605,0.2008,0.2567,0.2160,0.4090,0.3280
+B,goal+ex,roman-noisy->roman,all,VSM cosine [classical],390,0.2744,0.2177,0.2725,0.2314,0.4436,0.3512
+B,goal+ex,roman-noisy->roman,clean,VSM cosine [classical],357,0.2689,0.2110,0.2668,0.2246,0.4286,0.3429
+B,goal+ex,roman-noisy->roman,all,GVSM [classical],390,0.2615,0.2144,0.2620,0.2263,0.3897,0.3349
+B,goal+ex,roman-noisy->roman,clean,GVSM [classical],357,0.2465,0.2038,0.2466,0.2147,0.3697,0.3176
+B,goal+ex,roman-noisy->roman,all,Fuzzy (OR) [classical],390,0.1795,0.1351,0.1767,0.1445,0.3897,0.2762
+B,goal+ex,roman-noisy->roman,clean,Fuzzy (OR) [classical],357,0.1709,0.1268,0.1676,0.1357,0.3725,0.2635
+B,goal+ex,roman-noisy->roman,all,LSI (k=50) [classical],390,0.2000,0.1461,0.1982,0.1577,0.3744,0.2882
+B,goal+ex,roman-noisy->roman,clean,LSI (k=50) [classical],357,0.1849,0.1353,0.1825,0.1460,0.3501,0.2701
+B,goal+ex,roman-noisy->roman,all,TF-IDF sum [classical],390,0.2641,0.1956,0.2620,0.2109,0.4333,0.3452
+B,goal+ex,roman-noisy->roman,clean,TF-IDF sum [classical],357,0.2605,0.1909,0.2581,0.2063,0.4174,0.3357
+B,goal+ex,roman-noisy->roman,all,BM25,390,0.2974,0.2315,0.2948,0.2481,0.4333,0.3638
+B,goal+ex,roman-noisy->roman,clean,BM25,357,0.2941,0.2326,0.2912,0.2475,0.4202,0.3563
+B,goal+ex,roman-noisy->roman,all,BM25F (app),390,0.3128,0.2414,0.3106,0.2584,0.5051,0.3989
+B,goal+ex,roman-noisy->roman,clean,BM25F (app),357,0.3081,0.2391,0.3056,0.2549,0.4874,0.3895
+B,goal+ex,roman-noisy->roman,all,Translit+BM25,390,0.3077,0.2265,0.3053,0.2483,0.4718,0.3841
+B,goal+ex,roman-noisy->roman,clean,Translit+BM25,357,0.3053,0.2280,0.3027,0.2468,0.4622,0.3790
+B,goal+ex,roman-noisy->roman,all,Char n-gram TF-IDF,390,0.3462,0.2828,0.3447,0.2982,0.5231,0.4334
+B,goal+ex,roman-noisy->roman,clean,Char n-gram TF-IDF,357,0.3277,0.2677,0.3257,0.2817,0.5070,0.4155
+B,goal+ex,roman-noisy->roman,all,MiniLM-L12 (multilingual),390,0.1282,0.1041,0.1282,0.1110,0.2179,0.1810
+B,goal+ex,roman-noisy->roman,clean,MiniLM-L12 (multilingual),357,0.1120,0.0948,0.1116,0.0995,0.1961,0.1619
+B,goal+ex,roman-noisy->roman,all,mE5-small,390,0.2231,0.1799,0.2227,0.1900,0.3821,0.3031
+B,goal+ex,roman-noisy->roman,clean,mE5-small,357,0.2101,0.1715,0.2093,0.1798,0.3697,0.2888
+B,goal+ex,roman-noisy->roman,all,Hybrid RRF: BM25F(app)+mE5-small,390,0.3000,0.2459,0.2975,0.2594,0.5026,0.3999
+B,goal+ex,roman-noisy->roman,clean,Hybrid RRF: BM25F(app)+mE5-small,357,0.2885,0.2376,0.2854,0.2500,0.4846,0.3862
+B,goal+ex,roman-noisy->roman,all,Hybrid RRF: Translit+BM25+mE5-small,390,0.3154,0.2594,0.3132,0.2730,0.5103,0.4101
+B,goal+ex,roman-noisy->roman,clean,Hybrid RRF: Translit+BM25+mE5-small,357,0.2997,0.2459,0.2969,0.2586,0.5014,0.3973
+B,goal+ex,roman-noisy->roman,all,Hybrid RRF: BM25F(app)+MiniLM,390,0.2026,0.1552,0.2043,0.1678,0.3744,0.2958
+B,goal+ex,roman-noisy->roman,clean,Hybrid RRF: BM25F(app)+MiniLM,357,0.1849,0.1404,0.1863,0.1524,0.3445,0.2752
+B,goal+ex,urdu->urdu,all,Proximal nodes [classical],390,0.3333,0.2552,0.3316,0.2754,0.5000,0.4082
+B,goal+ex,urdu->urdu,clean,Proximal nodes [classical],387,0.3359,0.2572,0.3342,0.2776,0.5013,0.4107
+B,goal+ex,urdu->urdu,all,Overlapped lists [classical],390,0.3513,0.2665,0.3517,0.2876,0.5205,0.4245
+B,goal+ex,urdu->urdu,clean,Overlapped lists [classical],387,0.3540,0.2691,0.3545,0.2904,0.5245,0.4276
+B,goal+ex,urdu->urdu,all,BM25 [classical],390,0.3590,0.2879,0.3552,0.3050,0.5282,0.4380
+B,goal+ex,urdu->urdu,clean,BM25 [classical],387,0.3618,0.2902,0.3580,0.3074,0.5323,0.4411
+B,goal+ex,urdu->urdu,all,Extended Boolean (p=2) [classical],390,0.2846,0.2188,0.2791,0.2315,0.4667,0.3741
+B,goal+ex,urdu->urdu,clean,Extended Boolean (p=2) [classical],387,0.2868,0.2209,0.2813,0.2338,0.4703,0.3766
+B,goal+ex,urdu->urdu,all,Term overlap [classical],390,0.2667,0.1960,0.2620,0.2132,0.4205,0.3452
+B,goal+ex,urdu->urdu,clean,Term overlap [classical],387,0.2687,0.1981,0.2641,0.2155,0.4212,0.3472
+B,goal+ex,urdu->urdu,all,Boolean (AND) [classical],390,0.0872,0.0774,0.0849,0.0789,0.1205,0.1009
+B,goal+ex,urdu->urdu,clean,Boolean (AND) [classical],387,0.0879,0.0794,0.0855,0.0800,0.1214,0.1017
+B,goal+ex,urdu->urdu,all,Fuzzy (AND) [classical],390,0.0897,0.0770,0.0862,0.0782,0.1205,0.1041
+B,goal+ex,urdu->urdu,clean,Fuzzy (AND) [classical],387,0.0904,0.0778,0.0869,0.0791,0.1214,0.1049
+B,goal+ex,urdu->urdu,all,BIM [classical],390,0.3205,0.2408,0.3171,0.2603,0.4872,0.4003
+B,goal+ex,urdu->urdu,clean,BIM [classical],387,0.3230,0.2440,0.3197,0.2628,0.4884,0.4028
+B,goal+ex,urdu->urdu,all,Non-overlapped lists [classical],390,0.3179,0.2451,0.3145,0.2627,0.5231,0.4067
+B,goal+ex,urdu->urdu,clean,Non-overlapped lists [classical],387,0.3204,0.2484,0.3170,0.2653,0.5245,0.4093
+B,goal+ex,urdu->urdu,all,VSM cosine [classical],390,0.3410,0.2711,0.3381,0.2870,0.5333,0.4282
+B,goal+ex,urdu->urdu,clean,VSM cosine [classical],387,0.3437,0.2735,0.3408,0.2895,0.5375,0.4313
+B,goal+ex,urdu->urdu,all,GVSM [classical],390,0.2795,0.2271,0.2778,0.2367,0.4436,0.3623
+B,goal+ex,urdu->urdu,clean,GVSM [classical],387,0.2817,0.2289,0.2800,0.2386,0.4470,0.3647
+B,goal+ex,urdu->urdu,all,Fuzzy (OR) [classical],390,0.2077,0.1567,0.2017,0.1660,0.4359,0.3192
+B,goal+ex,urdu->urdu,clean,Fuzzy (OR) [classical],387,0.2093,0.1593,0.2033,0.1682,0.4393,0.3213
+B,goal+ex,urdu->urdu,all,LSI (k=50) [classical],390,0.2205,0.1642,0.2192,0.1777,0.4205,0.3159
+B,goal+ex,urdu->urdu,clean,LSI (k=50) [classical],387,0.2222,0.1655,0.2209,0.1791,0.4238,0.3179
+B,goal+ex,urdu->urdu,all,TF-IDF sum [classical],390,0.3385,0.2567,0.3373,0.2763,0.5026,0.4155
+B,goal+ex,urdu->urdu,clean,TF-IDF sum [classical],387,0.3411,0.2605,0.3399,0.2794,0.5065,0.4185
+B,goal+ex,urdu->urdu,all,BM25,390,0.3615,0.2880,0.3578,0.3053,0.5205,0.4361
+B,goal+ex,urdu->urdu,clean,BM25,387,0.3643,0.2903,0.3607,0.3078,0.5245,0.4392
+B,goal+ex,urdu->urdu,all,BM25F (app),390,0.3590,0.2829,0.3565,0.3018,0.5256,0.4371
+B,goal+ex,urdu->urdu,clean,BM25F (app),387,0.3618,0.2851,0.3593,0.3042,0.5297,0.4403
+B,goal+ex,urdu->urdu,all,Translit+BM25,390,0.2923,0.2156,0.2896,0.2352,0.4590,0.3706
+B,goal+ex,urdu->urdu,clean,Translit+BM25,387,0.2946,0.2175,0.2919,0.2373,0.4625,0.3733
+B,goal+ex,urdu->urdu,all,Char n-gram TF-IDF,390,0.3513,0.2814,0.3473,0.2979,0.5256,0.4326
+B,goal+ex,urdu->urdu,clean,Char n-gram TF-IDF,387,0.3540,0.2841,0.3501,0.3007,0.5297,0.4352
+B,goal+ex,urdu->urdu,all,MiniLM-L12 (multilingual),390,0.3615,0.2862,0.3591,0.3059,0.5385,0.4494
+B,goal+ex,urdu->urdu,clean,MiniLM-L12 (multilingual),387,0.3592,0.2832,0.3567,0.3030,0.5349,0.4472
+B,goal+ex,urdu->urdu,all,mE5-small,390,0.4231,0.3500,0.4221,0.3707,0.5974,0.5090
+B,goal+ex,urdu->urdu,clean,mE5-small,387,0.4212,0.3474,0.4202,0.3683,0.5969,0.5078
+B,goal+ex,urdu->urdu,all,Hybrid RRF: BM25F(app)+mE5-small,390,0.3923,0.3185,0.3893,0.3375,0.5692,0.4789
+B,goal+ex,urdu->urdu,clean,Hybrid RRF: BM25F(app)+mE5-small,387,0.3953,0.3211,0.3924,0.3402,0.5711,0.4814
+B,goal+ex,urdu->urdu,all,Hybrid RRF: Translit+BM25+mE5-small,390,0.3949,0.3261,0.3933,0.3423,0.5538,0.4698
+B,goal+ex,urdu->urdu,clean,Hybrid RRF: Translit+BM25+mE5-small,387,0.3979,0.3294,0.3964,0.3457,0.5556,0.4723
+B,goal+ex,urdu->urdu,all,Hybrid RRF: BM25F(app)+MiniLM,390,0.3821,0.3093,0.3788,0.3286,0.5641,0.4706
+B,goal+ex,urdu->urdu,clean,Hybrid RRF: BM25F(app)+MiniLM,387,0.3824,0.3091,0.3792,0.3286,0.5659,0.4709
+B,goal+ex,roman->urdu,all,Proximal nodes [classical],390,0.0205,0.0162,0.0210,0.0175,0.0256,0.0231
+B,goal+ex,roman->urdu,clean,Proximal nodes [classical],357,0.0196,0.0168,0.0201,0.0177,0.0252,0.0224
+B,goal+ex,roman->urdu,all,Overlapped lists [classical],390,0.0205,0.0162,0.0210,0.0175,0.0256,0.0231
+B,goal+ex,roman->urdu,clean,Overlapped lists [classical],357,0.0196,0.0168,0.0201,0.0177,0.0252,0.0224
+B,goal+ex,roman->urdu,all,BM25 [classical],390,0.0205,0.0164,0.0210,0.0177,0.0256,0.0231
+B,goal+ex,roman->urdu,clean,BM25 [classical],357,0.0196,0.0165,0.0201,0.0174,0.0252,0.0224
+B,goal+ex,roman->urdu,all,Extended Boolean (p=2) [classical],390,0.0179,0.0136,0.0184,0.0149,0.0256,0.0218
+B,goal+ex,roman->urdu,clean,Extended Boolean (p=2) [classical],357,0.0168,0.0135,0.0172,0.0144,0.0252,0.0210
+B,goal+ex,roman->urdu,all,Term overlap [classical],390,0.0205,0.0164,0.0210,0.0177,0.0256,0.0231
+B,goal+ex,roman->urdu,clean,Term overlap [classical],357,0.0196,0.0165,0.0201,0.0174,0.0252,0.0224
+B,goal+ex,roman->urdu,all,Boolean (AND) [classical],390,0.0205,0.0166,0.0210,0.0179,0.0256,0.0231
+B,goal+ex,roman->urdu,clean,Boolean (AND) [classical],357,0.0196,0.0168,0.0201,0.0177,0.0252,0.0224
+B,goal+ex,roman->urdu,all,Fuzzy (AND) [classical],390,0.0179,0.0138,0.0184,0.0150,0.0256,0.0218
+B,goal+ex,roman->urdu,clean,Fuzzy (AND) [classical],357,0.0168,0.0136,0.0172,0.0146,0.0252,0.0210
+B,goal+ex,roman->urdu,all,BIM [classical],390,0.0205,0.0162,0.0210,0.0175,0.0256,0.0231
+B,goal+ex,roman->urdu,clean,BIM [classical],357,0.0196,0.0168,0.0201,0.0177,0.0252,0.0224
+B,goal+ex,roman->urdu,all,Non-overlapped lists [classical],390,0.0205,0.0162,0.0210,0.0175,0.0256,0.0231
+B,goal+ex,roman->urdu,clean,Non-overlapped lists [classical],357,0.0196,0.0168,0.0201,0.0177,0.0252,0.0224
+B,goal+ex,roman->urdu,all,VSM cosine [classical],390,0.0179,0.0133,0.0184,0.0146,0.0256,0.0218
+B,goal+ex,roman->urdu,clean,VSM cosine [classical],357,0.0168,0.0136,0.0172,0.0146,0.0252,0.0210
+B,goal+ex,roman->urdu,all,GVSM [classical],390,0.0231,0.0192,0.0236,0.0206,0.0282,0.0249
+B,goal+ex,roman->urdu,clean,GVSM [classical],357,0.0224,0.0201,0.0230,0.0211,0.0280,0.0244
+B,goal+ex,roman->urdu,all,Fuzzy (OR) [classical],390,0.0179,0.0136,0.0184,0.0149,0.0256,0.0218
+B,goal+ex,roman->urdu,clean,Fuzzy (OR) [classical],357,0.0168,0.0135,0.0172,0.0144,0.0252,0.0210
+B,goal+ex,roman->urdu,all,LSI (k=50) [classical],390,0.0179,0.0133,0.0184,0.0146,0.0256,0.0219
+B,goal+ex,roman->urdu,clean,LSI (k=50) [classical],357,0.0168,0.0136,0.0172,0.0146,0.0252,0.0211
+B,goal+ex,roman->urdu,all,TF-IDF sum [classical],390,0.0205,0.0162,0.0210,0.0175,0.0256,0.0231
+B,goal+ex,roman->urdu,clean,TF-IDF sum [classical],357,0.0196,0.0168,0.0201,0.0177,0.0252,0.0224
+B,goal+ex,roman->urdu,all,BM25,390,0.0205,0.0162,0.0210,0.0175,0.0256,0.0231
+B,goal+ex,roman->urdu,clean,BM25,357,0.0196,0.0168,0.0201,0.0177,0.0252,0.0224
+B,goal+ex,roman->urdu,all,BM25F (app),390,0.0205,0.0142,0.0210,0.0157,0.0256,0.0231
+B,goal+ex,roman->urdu,clean,BM25F (app),357,0.0196,0.0141,0.0201,0.0153,0.0252,0.0224
+B,goal+ex,roman->urdu,all,Translit+BM25,390,0.1949,0.1312,0.1912,0.1462,0.3821,0.2765
+B,goal+ex,roman->urdu,clean,Translit+BM25,357,0.2073,0.1453,0.2035,0.1582,0.3978,0.2924
+B,goal+ex,roman->urdu,all,Char n-gram TF-IDF,390,0.0231,0.0166,0.0236,0.0181,0.0308,0.0269
+B,goal+ex,roman->urdu,clean,Char n-gram TF-IDF,357,0.0224,0.0170,0.0230,0.0182,0.0308,0.0266
+B,goal+ex,roman->urdu,all,MiniLM-L12 (multilingual),390,0.0769,0.0583,0.0787,0.0628,0.1538,0.1251
+B,goal+ex,roman->urdu,clean,MiniLM-L12 (multilingual),357,0.0560,0.0424,0.0575,0.0456,0.1204,0.0983
+B,goal+ex,roman->urdu,all,mE5-small,390,0.1436,0.0970,0.1426,0.1063,0.2718,0.2148
+B,goal+ex,roman->urdu,clean,mE5-small,357,0.1232,0.0780,0.1216,0.0871,0.2381,0.1895
+B,goal+ex,roman->urdu,all,Hybrid RRF: BM25F(app)+mE5-small,390,0.1436,0.0974,0.1426,0.1055,0.2744,0.2143
+B,goal+ex,roman->urdu,clean,Hybrid RRF: BM25F(app)+mE5-small,357,0.1232,0.0796,0.1216,0.0877,0.2409,0.1890
+B,goal+ex,roman->urdu,all,Hybrid RRF: Translit+BM25+mE5-small,390,0.1974,0.1354,0.1977,0.1502,0.3821,0.2935
+B,goal+ex,roman->urdu,clean,Hybrid RRF: Translit+BM25+mE5-small,357,0.1905,0.1309,0.1906,0.1443,0.3866,0.2895
+B,goal+ex,roman->urdu,all,Hybrid RRF: BM25F(app)+MiniLM,390,0.0795,0.0556,0.0814,0.0613,0.1641,0.1296
+B,goal+ex,roman->urdu,clean,Hybrid RRF: BM25F(app)+MiniLM,357,0.0588,0.0400,0.0603,0.0444,0.1317,0.1037
+B,goal+ex,roman-noisy->urdu,all,Proximal nodes [classical],390,0.0179,0.0136,0.0184,0.0149,0.0231,0.0205
+B,goal+ex,roman-noisy->urdu,clean,Proximal nodes [classical],357,0.0168,0.0139,0.0172,0.0148,0.0224,0.0196
+B,goal+ex,roman-noisy->urdu,all,Overlapped lists [classical],390,0.0179,0.0136,0.0184,0.0149,0.0231,0.0205
+B,goal+ex,roman-noisy->urdu,clean,Overlapped lists [classical],357,0.0168,0.0139,0.0172,0.0148,0.0224,0.0196
+B,goal+ex,roman-noisy->urdu,all,BM25 [classical],390,0.0179,0.0138,0.0184,0.0150,0.0231,0.0205
+B,goal+ex,roman-noisy->urdu,clean,BM25 [classical],357,0.0168,0.0136,0.0172,0.0146,0.0224,0.0196
+B,goal+ex,roman-noisy->urdu,all,Extended Boolean (p=2) [classical],390,0.0154,0.0110,0.0157,0.0122,0.0231,0.0192
+B,goal+ex,roman-noisy->urdu,clean,Extended Boolean (p=2) [classical],357,0.0140,0.0106,0.0144,0.0115,0.0224,0.0182
+B,goal+ex,roman-noisy->urdu,all,Term overlap [classical],390,0.0179,0.0138,0.0184,0.0150,0.0231,0.0205
+B,goal+ex,roman-noisy->urdu,clean,Term overlap [classical],357,0.0168,0.0136,0.0172,0.0146,0.0224,0.0196
+B,goal+ex,roman-noisy->urdu,all,Boolean (AND) [classical],390,0.0179,0.0140,0.0184,0.0153,0.0231,0.0205
+B,goal+ex,roman-noisy->urdu,clean,Boolean (AND) [classical],357,0.0168,0.0139,0.0172,0.0148,0.0224,0.0196
+B,goal+ex,roman-noisy->urdu,all,Fuzzy (AND) [classical],390,0.0154,0.0112,0.0157,0.0124,0.0231,0.0192
+B,goal+ex,roman-noisy->urdu,clean,Fuzzy (AND) [classical],357,0.0140,0.0108,0.0144,0.0117,0.0224,0.0182
+B,goal+ex,roman-noisy->urdu,all,BIM [classical],390,0.0179,0.0136,0.0184,0.0149,0.0231,0.0205
+B,goal+ex,roman-noisy->urdu,clean,BIM [classical],357,0.0168,0.0139,0.0172,0.0148,0.0224,0.0196
+B,goal+ex,roman-noisy->urdu,all,Non-overlapped lists [classical],390,0.0179,0.0136,0.0184,0.0149,0.0231,0.0205
+B,goal+ex,roman-noisy->urdu,clean,Non-overlapped lists [classical],357,0.0168,0.0139,0.0172,0.0148,0.0224,0.0196
+B,goal+ex,roman-noisy->urdu,all,VSM cosine [classical],390,0.0154,0.0107,0.0157,0.0120,0.0231,0.0192
+B,goal+ex,roman-noisy->urdu,clean,VSM cosine [classical],357,0.0140,0.0108,0.0144,0.0117,0.0224,0.0182
+B,goal+ex,roman-noisy->urdu,all,GVSM [classical],390,0.0205,0.0166,0.0210,0.0179,0.0256,0.0224
+B,goal+ex,roman-noisy->urdu,clean,GVSM [classical],357,0.0196,0.0172,0.0201,0.0182,0.0252,0.0216
+B,goal+ex,roman-noisy->urdu,all,Fuzzy (OR) [classical],390,0.0154,0.0110,0.0157,0.0122,0.0231,0.0192
+B,goal+ex,roman-noisy->urdu,clean,Fuzzy (OR) [classical],357,0.0140,0.0106,0.0144,0.0115,0.0224,0.0182
+B,goal+ex,roman-noisy->urdu,all,LSI (k=50) [classical],390,0.0154,0.0107,0.0157,0.0120,0.0231,0.0193
+B,goal+ex,roman-noisy->urdu,clean,LSI (k=50) [classical],357,0.0140,0.0108,0.0144,0.0117,0.0224,0.0182
+B,goal+ex,roman-noisy->urdu,all,TF-IDF sum [classical],390,0.0179,0.0136,0.0184,0.0149,0.0231,0.0205
+B,goal+ex,roman-noisy->urdu,clean,TF-IDF sum [classical],357,0.0168,0.0139,0.0172,0.0148,0.0224,0.0196
+B,goal+ex,roman-noisy->urdu,all,BM25,390,0.0179,0.0136,0.0184,0.0149,0.0231,0.0205
+B,goal+ex,roman-noisy->urdu,clean,BM25,357,0.0168,0.0139,0.0172,0.0148,0.0224,0.0196
+B,goal+ex,roman-noisy->urdu,all,BM25F (app),390,0.0205,0.0143,0.0210,0.0159,0.0256,0.0231
+B,goal+ex,roman-noisy->urdu,clean,BM25F (app),357,0.0196,0.0142,0.0201,0.0155,0.0252,0.0224
+B,goal+ex,roman-noisy->urdu,all,Translit+BM25,390,0.1974,0.1337,0.1938,0.1492,0.3846,0.2797
+B,goal+ex,roman-noisy->urdu,clean,Translit+BM25,357,0.2101,0.1480,0.2064,0.1615,0.4006,0.2959
+B,goal+ex,roman-noisy->urdu,all,Char n-gram TF-IDF,390,0.0231,0.0167,0.0236,0.0182,0.0308,0.0269
+B,goal+ex,roman-noisy->urdu,clean,Char n-gram TF-IDF,357,0.0224,0.0171,0.0230,0.0184,0.0308,0.0266
+B,goal+ex,roman-noisy->urdu,all,MiniLM-L12 (multilingual),390,0.0462,0.0383,0.0455,0.0395,0.1000,0.0823
+B,goal+ex,roman-noisy->urdu,clean,MiniLM-L12 (multilingual),357,0.0280,0.0254,0.0268,0.0249,0.0700,0.0570
+B,goal+ex,roman-noisy->urdu,all,mE5-small,390,0.1462,0.0965,0.1452,0.1076,0.2359,0.2015
+B,goal+ex,roman-noisy->urdu,clean,mE5-small,357,0.1176,0.0736,0.1159,0.0829,0.2073,0.1731
+B,goal+ex,roman-noisy->urdu,all,Hybrid RRF: BM25F(app)+mE5-small,390,0.1436,0.0935,0.1426,0.1046,0.2385,0.1996
+B,goal+ex,roman-noisy->urdu,clean,Hybrid RRF: BM25F(app)+mE5-small,357,0.1148,0.0709,0.1130,0.0804,0.2101,0.1710
+B,goal+ex,roman-noisy->urdu,all,Hybrid RRF: Translit+BM25+mE5-small,390,0.1949,0.1338,0.1938,0.1470,0.3487,0.2793
+B,goal+ex,roman-noisy->urdu,clean,Hybrid RRF: Translit+BM25+mE5-small,357,0.1905,0.1366,0.1892,0.1474,0.3501,0.2770
+B,goal+ex,roman-noisy->urdu,all,Hybrid RRF: BM25F(app)+MiniLM,390,0.0513,0.0386,0.0507,0.0411,0.1154,0.0909
+B,goal+ex,roman-noisy->urdu,clean,Hybrid RRF: BM25F(app)+MiniLM,357,0.0336,0.0264,0.0326,0.0273,0.0868,0.0664
+B,goal,mixed: roman,all,Proximal nodes [classical],776,0.2229,0.2074,0.2280,0.1920,0.3827,0.2925
+B,goal,mixed: roman,clean,Proximal nodes [classical],706,0.2167,0.2108,0.2225,0.1925,0.3739,0.2857
+B,goal,mixed: roman,all,Overlapped lists [classical],776,0.2216,0.2046,0.2267,0.1901,0.3814,0.2909
+B,goal,mixed: roman,clean,Overlapped lists [classical],706,0.2153,0.2078,0.2211,0.1905,0.3725,0.2839
+B,goal,mixed: roman,all,BM25 [classical],776,0.2436,0.2427,0.2474,0.2223,0.3982,0.3107
+B,goal,mixed: roman,clean,BM25 [classical],706,0.2365,0.2439,0.2408,0.2199,0.3853,0.3017
+B,goal,mixed: roman,all,Extended Boolean (p=2) [classical],776,0.2268,0.2367,0.2293,0.2093,0.3827,0.2971
+B,goal,mixed: roman,clean,Extended Boolean (p=2) [classical],706,0.2153,0.2307,0.2183,0.2011,0.3711,0.2854
+B,goal,mixed: roman,all,Term overlap [classical],776,0.1972,0.1975,0.2021,0.1756,0.3428,0.2638
+B,goal,mixed: roman,clean,Term overlap [classical],706,0.1898,0.2004,0.1958,0.1755,0.3314,0.2569
+B,goal,mixed: roman,all,Boolean (AND) [classical],776,0.0580,0.0793,0.0596,0.0623,0.0966,0.0734
+B,goal,mixed: roman,clean,Boolean (AND) [classical],706,0.0467,0.0679,0.0479,0.0515,0.0836,0.0617
+B,goal,mixed: roman,all,Fuzzy (AND) [classical],776,0.0696,0.0987,0.0699,0.0756,0.0941,0.0812
+B,goal,mixed: roman,clean,Fuzzy (AND) [classical],706,0.0552,0.0838,0.0549,0.0614,0.0793,0.0668
+B,goal,mixed: roman,all,BIM [classical],776,0.2229,0.2074,0.2280,0.1920,0.3827,0.2925
+B,goal,mixed: roman,clean,BIM [classical],706,0.2167,0.2108,0.2225,0.1926,0.3739,0.2857
+B,goal,mixed: roman,all,Non-overlapped lists [classical],776,0.2216,0.2046,0.2267,0.1901,0.3814,0.2909
+B,goal,mixed: roman,clean,Non-overlapped lists [classical],706,0.2153,0.2078,0.2211,0.1905,0.3725,0.2839
+B,goal,mixed: roman,all,VSM cosine [classical],776,0.2487,0.2482,0.2526,0.2277,0.3943,0.3162
+B,goal,mixed: roman,clean,VSM cosine [classical],706,0.2365,0.2449,0.2408,0.2202,0.3810,0.3043
+B,goal,mixed: roman,all,GVSM [classical],776,0.1920,0.1977,0.1930,0.1769,0.3338,0.2640
+B,goal,mixed: roman,clean,GVSM [classical],706,0.1756,0.1899,0.1761,0.1667,0.3130,0.2477
+B,goal,mixed: roman,all,Fuzzy (OR) [classical],776,0.1662,0.1630,0.1671,0.1494,0.3570,0.2506
+B,goal,mixed: roman,clean,Fuzzy (OR) [classical],706,0.1544,0.1563,0.1563,0.1412,0.3442,0.2389
+B,goal,mixed: roman,all,LSI (k=50) [classical],776,0.1572,0.1539,0.1593,0.1372,0.3170,0.2365
+B,goal,mixed: roman,clean,LSI (k=50) [classical],706,0.1431,0.1492,0.1465,0.1293,0.2975,0.2204
+B,goal,mixed: roman,all,TF-IDF sum [classical],776,0.2345,0.2237,0.2396,0.2077,0.3956,0.3050
+B,goal,mixed: roman,clean,TF-IDF sum [classical],706,0.2252,0.2261,0.2324,0.2063,0.3839,0.2955
+B,goal,mixed: roman,all,BM25,776,0.2397,0.2394,0.2435,0.2180,0.3982,0.3084
+B,goal,mixed: roman,clean,BM25,706,0.2309,0.2377,0.2352,0.2138,0.3853,0.2984
+B,goal,mixed: roman,all,BM25F (app),776,0.2345,0.2253,0.2370,0.2064,0.3982,0.3091
+B,goal,mixed: roman,clean,BM25F (app),706,0.2252,0.2248,0.2268,0.2030,0.3853,0.2987
+B,goal,mixed: roman,all,Translit+BM25,776,0.2126,0.1944,0.2150,0.1854,0.3454,0.2746
+B,goal,mixed: roman,clean,Translit+BM25,706,0.2110,0.1963,0.2127,0.1856,0.3399,0.2726
+B,goal,mixed: roman,all,Char n-gram TF-IDF,776,0.2577,0.2605,0.2604,0.2384,0.4111,0.3325
+B,goal,mixed: roman,clean,Char n-gram TF-IDF,706,0.2550,0.2670,0.2577,0.2408,0.4023,0.3272
+B,goal,mixed: roman,all,MiniLM-L12 (multilingual),776,0.1198,0.1155,0.1218,0.1069,0.1894,0.1651
+B,goal,mixed: roman,clean,MiniLM-L12 (multilingual),706,0.1034,0.1033,0.1042,0.0937,0.1530,0.1410
+B,goal,mixed: roman,all,mE5-small,776,0.1843,0.1565,0.1852,0.1528,0.2848,0.2433
+B,goal,mixed: roman,clean,mE5-small,706,0.1742,0.1480,0.1746,0.1448,0.2606,0.2276
+B,goal,mixed: roman,all,Hybrid RRF: BM25F(app)+mE5-small,776,0.2487,0.2278,0.2513,0.2197,0.3866,0.3204
+B,goal,mixed: roman,clean,Hybrid RRF: BM25F(app)+mE5-small,706,0.2337,0.2225,0.2366,0.2122,0.3697,0.3047
+B,goal,mixed: roman,all,Hybrid RRF: Translit+BM25+mE5-small,776,0.2307,0.2038,0.2345,0.1983,0.3711,0.3023
+B,goal,mixed: roman,clean,Hybrid RRF: Translit+BM25+mE5-small,706,0.2210,0.2011,0.2254,0.1947,0.3584,0.2910
+B,goal,mixed: roman,all,Hybrid RRF: BM25F(app)+MiniLM,776,0.1830,0.1712,0.1852,0.1601,0.3363,0.2593
+B,goal,mixed: roman,clean,Hybrid RRF: BM25F(app)+MiniLM,706,0.1643,0.1645,0.1662,0.1494,0.3144,0.2393
+B,goal,mixed: urdu,all,Proximal nodes [classical],776,0.2178,0.1960,0.2228,0.1847,0.3492,0.2797
+B,goal,mixed: urdu,clean,Proximal nodes [classical],769,0.2198,0.1963,0.2228,0.1850,0.3498,0.2815
+B,goal,mixed: urdu,all,Overlapped lists [classical],776,0.2204,0.1989,0.2254,0.1869,0.3531,0.2826
+B,goal,mixed: urdu,clean,Overlapped lists [classical],769,0.2224,0.1992,0.2254,0.1873,0.3537,0.2845
+B,goal,mixed: urdu,all,BM25 [classical],776,0.2242,0.2073,0.2280,0.1954,0.3621,0.2913
+B,goal,mixed: urdu,clean,BM25 [classical],769,0.2250,0.2071,0.2280,0.1952,0.3628,0.2919
+B,goal,mixed: urdu,all,Extended Boolean (p=2) [classical],776,0.1753,0.1738,0.1775,0.1540,0.3222,0.2480
+B,goal,mixed: urdu,clean,Extended Boolean (p=2) [classical],769,0.1769,0.1740,0.1775,0.1542,0.3238,0.2494
+B,goal,mixed: urdu,all,Term overlap [classical],776,0.1843,0.1745,0.1891,0.1589,0.3054,0.2451
+B,goal,mixed: urdu,clean,Term overlap [classical],769,0.1860,0.1760,0.1891,0.1595,0.3056,0.2461
+B,goal,mixed: urdu,all,Boolean (AND) [classical],776,0.0361,0.0481,0.0376,0.0385,0.0541,0.0436
+B,goal,mixed: urdu,clean,Boolean (AND) [classical],769,0.0364,0.0481,0.0376,0.0385,0.0546,0.0440
+B,goal,mixed: urdu,all,Fuzzy (AND) [classical],776,0.0374,0.0550,0.0376,0.0421,0.0515,0.0441
+B,goal,mixed: urdu,clean,Fuzzy (AND) [classical],769,0.0377,0.0550,0.0376,0.0421,0.0520,0.0445
+B,goal,mixed: urdu,all,BIM [classical],776,0.2165,0.1937,0.2215,0.1831,0.3479,0.2788
+B,goal,mixed: urdu,clean,BIM [classical],769,0.2185,0.1940,0.2215,0.1835,0.3485,0.2806
+B,goal,mixed: urdu,all,Non-overlapped lists [classical],776,0.2204,0.1989,0.2254,0.1869,0.3531,0.2826
+B,goal,mixed: urdu,clean,Non-overlapped lists [classical],769,0.2224,0.1992,0.2254,0.1873,0.3537,0.2845
+B,goal,mixed: urdu,all,VSM cosine [classical],776,0.2229,0.2330,0.2267,0.2064,0.3647,0.2912
+B,goal,mixed: urdu,clean,VSM cosine [classical],769,0.2250,0.2332,0.2280,0.2074,0.3654,0.2926
+B,goal,mixed: urdu,all,GVSM [classical],776,0.1572,0.1561,0.1580,0.1393,0.2835,0.2239
+B,goal,mixed: urdu,clean,GVSM [classical],769,0.1573,0.1548,0.1580,0.1388,0.2848,0.2242
+B,goal,mixed: urdu,all,Fuzzy (OR) [classical],776,0.0786,0.0840,0.0790,0.0703,0.2332,0.1612
+B,goal,mixed: urdu,clean,Fuzzy (OR) [classical],769,0.0793,0.0841,0.0790,0.0704,0.2341,0.1617
+B,goal,mixed: urdu,all,LSI (k=50) [classical],776,0.1211,0.0993,0.1231,0.0956,0.2706,0.1953
+B,goal,mixed: urdu,clean,LSI (k=50) [classical],769,0.1222,0.0993,0.1231,0.0956,0.2718,0.1965
+B,goal,mixed: urdu,all,TF-IDF sum [classical],776,0.1959,0.1835,0.1995,0.1694,0.3518,0.2694
+B,goal,mixed: urdu,clean,TF-IDF sum [classical],769,0.1977,0.1837,0.1995,0.1697,0.3524,0.2711
+B,goal,mixed: urdu,all,BM25,776,0.2307,0.2163,0.2345,0.2024,0.3570,0.2933
+B,goal,mixed: urdu,clean,BM25,769,0.2315,0.2160,0.2345,0.2023,0.3576,0.2941
+B,goal,mixed: urdu,all,BM25F (app),776,0.2268,0.2076,0.2293,0.1939,0.3634,0.2942
+B,goal,mixed: urdu,clean,BM25F (app),769,0.2276,0.2074,0.2293,0.1938,0.3641,0.2951
+B,goal,mixed: urdu,all,Translit+BM25,776,0.1946,0.1852,0.1969,0.1724,0.3376,0.2619
+B,goal,mixed: urdu,clean,Translit+BM25,769,0.1964,0.1867,0.1995,0.1737,0.3381,0.2636
+B,goal,mixed: urdu,all,Char n-gram TF-IDF,776,0.2268,0.2226,0.2293,0.2059,0.3840,0.3011
+B,goal,mixed: urdu,clean,Char n-gram TF-IDF,769,0.2276,0.2229,0.2293,0.2062,0.3836,0.3015
+B,goal,mixed: urdu,all,MiniLM-L12 (multilingual),776,0.2423,0.2290,0.2440,0.2161,0.4072,0.3226
+B,goal,mixed: urdu,clean,MiniLM-L12 (multilingual),769,0.2419,0.2264,0.2427,0.2144,0.4070,0.3221
+B,goal,mixed: urdu,all,mE5-small,776,0.2642,0.2260,0.2655,0.2229,0.4265,0.3432
+B,goal,mixed: urdu,clean,mE5-small,769,0.2653,0.2265,0.2668,0.2237,0.4265,0.3441
+B,goal,mixed: urdu,all,Hybrid RRF: BM25F(app)+mE5-small,776,0.2680,0.2385,0.2694,0.2288,0.4446,0.3512
+B,goal,mixed: urdu,clean,Hybrid RRF: BM25F(app)+mE5-small,769,0.2679,0.2377,0.2694,0.2281,0.4460,0.3515
+B,goal,mixed: urdu,all,Hybrid RRF: Translit+BM25+mE5-small,776,0.2784,0.2448,0.2811,0.2405,0.4175,0.3493
+B,goal,mixed: urdu,clean,Hybrid RRF: Translit+BM25+mE5-small,769,0.2783,0.2448,0.2811,0.2403,0.4187,0.3498
+B,goal,mixed: urdu,all,Hybrid RRF: BM25F(app)+MiniLM,776,0.2719,0.2518,0.2729,0.2366,0.4330,0.3499
+B,goal,mixed: urdu,clean,Hybrid RRF: BM25F(app)+MiniLM,769,0.2705,0.2492,0.2716,0.2346,0.4330,0.3490
+B,goal,mixed: roman-noisy,all,Proximal nodes [classical],776,0.1765,0.1811,0.1801,0.1596,0.2874,0.2283
+B,goal,mixed: roman-noisy,clean,Proximal nodes [classical],706,0.1714,0.1803,0.1746,0.1572,0.2805,0.2233
+B,goal,mixed: roman-noisy,all,Overlapped lists [classical],776,0.1765,0.1797,0.1801,0.1590,0.2861,0.2277
+B,goal,mixed: roman-noisy,clean,Overlapped lists [classical],706,0.1714,0.1789,0.1746,0.1567,0.2790,0.2227
+B,goal,mixed: roman-noisy,all,BM25 [classical],776,0.1753,0.1769,0.1775,0.1603,0.3067,0.2342
+B,goal,mixed: roman-noisy,clean,BM25 [classical],706,0.1671,0.1722,0.1690,0.1543,0.2975,0.2261
+B,goal,mixed: roman-noisy,all,Extended Boolean (p=2) [classical],776,0.1727,0.1862,0.1749,0.1617,0.3015,0.2299
+B,goal,mixed: roman-noisy,clean,Extended Boolean (p=2) [classical],706,0.1629,0.1810,0.1648,0.1543,0.2904,0.2200
+B,goal,mixed: roman-noisy,all,Term overlap [classical],776,0.1585,0.1646,0.1619,0.1431,0.2642,0.2077
+B,goal,mixed: roman-noisy,clean,Term overlap [classical],706,0.1516,0.1642,0.1549,0.1404,0.2550,0.2011
+B,goal,mixed: roman-noisy,all,Boolean (AND) [classical],776,0.0722,0.0976,0.0751,0.0767,0.1018,0.0869
+B,goal,mixed: roman-noisy,clean,Boolean (AND) [classical],706,0.0609,0.0842,0.0634,0.0654,0.0878,0.0751
+B,goal,mixed: roman-noisy,all,Fuzzy (AND) [classical],776,0.0799,0.1055,0.0816,0.0835,0.1057,0.0932
+B,goal,mixed: roman-noisy,clean,Fuzzy (AND) [classical],706,0.0666,0.0929,0.0676,0.0708,0.0892,0.0789
+B,goal,mixed: roman-noisy,all,BIM [classical],776,0.1765,0.1811,0.1801,0.1596,0.2874,0.2283
+B,goal,mixed: roman-noisy,clean,BIM [classical],706,0.1714,0.1803,0.1746,0.1572,0.2805,0.2233
+B,goal,mixed: roman-noisy,all,Non-overlapped lists [classical],776,0.1765,0.1797,0.1801,0.1590,0.2861,0.2277
+B,goal,mixed: roman-noisy,clean,Non-overlapped lists [classical],706,0.1714,0.1789,0.1746,0.1567,0.2790,0.2227
+B,goal,mixed: roman-noisy,all,VSM cosine [classical],776,0.1817,0.1953,0.1839,0.1719,0.3119,0.2388
+B,goal,mixed: roman-noisy,clean,VSM cosine [classical],706,0.1728,0.1905,0.1746,0.1650,0.3017,0.2295
+B,goal,mixed: roman-noisy,all,GVSM [classical],776,0.1585,0.1668,0.1606,0.1462,0.2835,0.2202
+B,goal,mixed: roman-noisy,clean,GVSM [classical],706,0.1487,0.1629,0.1507,0.1401,0.2663,0.2084
+B,goal,mixed: roman-noisy,all,Fuzzy (OR) [classical],776,0.1379,0.1502,0.1386,0.1307,0.2861,0.2031
+B,goal,mixed: roman-noisy,clean,Fuzzy (OR) [classical],706,0.1289,0.1461,0.1310,0.1250,0.2734,0.1934
+B,goal,mixed: roman-noisy,all,LSI (k=50) [classical],776,0.1289,0.1268,0.1295,0.1133,0.2590,0.1933
+B,goal,mixed: roman-noisy,clean,LSI (k=50) [classical],706,0.1161,0.1184,0.1183,0.1032,0.2436,0.1796
+B,goal,mixed: roman-noisy,all,TF-IDF sum [classical],776,0.1778,0.1766,0.1813,0.1593,0.2925,0.2328
+B,goal,mixed: roman-noisy,clean,TF-IDF sum [classical],706,0.1700,0.1747,0.1746,0.1559,0.2833,0.2248
+B,goal,mixed: roman-noisy,all,BM25,776,0.1753,0.1792,0.1775,0.1605,0.3093,0.2343
+B,goal,mixed: roman-noisy,clean,BM25,706,0.1671,0.1744,0.1690,0.1543,0.2989,0.2260
+B,goal,mixed: roman-noisy,all,BM25F (app),776,0.2049,0.1888,0.2073,0.1780,0.3505,0.2742
+B,goal,mixed: roman-noisy,clean,BM25F (app),706,0.1997,0.1921,0.2014,0.1762,0.3385,0.2676
+B,goal,mixed: roman-noisy,all,Translit+BM25,776,0.2126,0.1928,0.2150,0.1849,0.3454,0.2752
+B,goal,mixed: roman-noisy,clean,Translit+BM25,706,0.2110,0.1961,0.2127,0.1855,0.3399,0.2733
+B,goal,mixed: roman-noisy,all,Char n-gram TF-IDF,776,0.2216,0.2156,0.2241,0.2004,0.3853,0.2990
+B,goal,mixed: roman-noisy,clean,Char n-gram TF-IDF,706,0.2181,0.2202,0.2197,0.2014,0.3768,0.2922
+B,goal,mixed: roman-noisy,all,MiniLM-L12 (multilingual),776,0.0619,0.0642,0.0635,0.0569,0.1250,0.1021
+B,goal,mixed: roman-noisy,clean,MiniLM-L12 (multilingual),706,0.0510,0.0558,0.0521,0.0477,0.1091,0.0886
+B,goal,mixed: roman-noisy,all,mE5-small,776,0.1186,0.0911,0.1192,0.0902,0.2178,0.1750
+B,goal,mixed: roman-noisy,clean,mE5-small,706,0.1119,0.0858,0.1113,0.0839,0.2025,0.1641
+B,goal,mixed: roman-noisy,all,Hybrid RRF: BM25F(app)+mE5-small,776,0.1894,0.1709,0.1904,0.1613,0.3492,0.2682
+B,goal,mixed: roman-noisy,clean,Hybrid RRF: BM25F(app)+mE5-small,706,0.1799,0.1718,0.1789,0.1583,0.3399,0.2565
+B,goal,mixed: roman-noisy,all,Hybrid RRF: Translit+BM25+mE5-small,776,0.2062,0.1763,0.2073,0.1732,0.3441,0.2768
+B,goal,mixed: roman-noisy,clean,Hybrid RRF: Translit+BM25+mE5-small,706,0.2011,0.1792,0.2000,0.1720,0.3371,0.2697
+B,goal,mixed: roman-noisy,all,Hybrid RRF: BM25F(app)+MiniLM,776,0.1314,0.1251,0.1334,0.1126,0.2796,0.2086
+B,goal,mixed: roman-noisy,clean,Hybrid RRF: BM25F(app)+MiniLM,706,0.1190,0.1251,0.1211,0.1084,0.2620,0.1941
+B,goal,roman->roman,all,Proximal nodes [classical],776,0.2178,0.2065,0.2228,0.1905,0.3647,0.2810
+B,goal,roman->roman,clean,Proximal nodes [classical],706,0.2167,0.2151,0.2225,0.1944,0.3725,0.2834
+B,goal,roman->roman,all,Overlapped lists [classical],776,0.2165,0.2037,0.2215,0.1886,0.3634,0.2794
+B,goal,roman->roman,clean,Overlapped lists [classical],706,0.2153,0.2121,0.2211,0.1923,0.3711,0.2816
+B,goal,roman->roman,all,BM25 [classical],776,0.2204,0.2163,0.2241,0.1968,0.3608,0.2838
+B,goal,roman->roman,clean,BM25 [classical],706,0.2195,0.2255,0.2239,0.2007,0.3683,0.2866
+B,goal,roman->roman,all,Extended Boolean (p=2) [classical],776,0.2062,0.2083,0.2098,0.1861,0.3454,0.2712
+B,goal,roman->roman,clean,Extended Boolean (p=2) [classical],706,0.2082,0.2185,0.2127,0.1915,0.3499,0.2743
+B,goal,roman->roman,all,Term overlap [classical],776,0.1894,0.1936,0.1943,0.1714,0.3260,0.2518
+B,goal,roman->roman,clean,Term overlap [classical],706,0.1870,0.1995,0.1930,0.1735,0.3286,0.2524
+B,goal,roman->roman,all,Boolean (AND) [classical],776,0.0606,0.0810,0.0622,0.0644,0.0941,0.0738
+B,goal,roman->roman,clean,Boolean (AND) [classical],706,0.0467,0.0701,0.0479,0.0531,0.0836,0.0613
+B,goal,roman->roman,all,Fuzzy (AND) [classical],776,0.0606,0.0819,0.0609,0.0639,0.0915,0.0743
+B,goal,roman->roman,clean,Fuzzy (AND) [classical],706,0.0496,0.0768,0.0493,0.0562,0.0807,0.0633
+B,goal,roman->roman,all,BIM [classical],776,0.2178,0.2065,0.2228,0.1905,0.3647,0.2810
+B,goal,roman->roman,clean,BIM [classical],706,0.2167,0.2151,0.2225,0.1944,0.3725,0.2834
+B,goal,roman->roman,all,Non-overlapped lists [classical],776,0.2165,0.2037,0.2215,0.1886,0.3634,0.2794
+B,goal,roman->roman,clean,Non-overlapped lists [classical],706,0.2153,0.2121,0.2211,0.1923,0.3711,0.2816
+B,goal,roman->roman,all,VSM cosine [classical],776,0.2242,0.2247,0.2280,0.2035,0.3557,0.2863
+B,goal,roman->roman,clean,VSM cosine [classical],706,0.2252,0.2341,0.2296,0.2079,0.3626,0.2901
+B,goal,roman->roman,all,GVSM [classical],776,0.1495,0.1609,0.1516,0.1402,0.2616,0.2108
+B,goal,roman->roman,clean,GVSM [classical],706,0.1431,0.1634,0.1451,0.1385,0.2606,0.2067
+B,goal,roman->roman,all,Fuzzy (OR) [classical],776,0.1405,0.1338,0.1438,0.1240,0.3131,0.2219
+B,goal,roman->roman,clean,Fuzzy (OR) [classical],706,0.1360,0.1376,0.1408,0.1233,0.3144,0.2201
+B,goal,roman->roman,all,LSI (k=50) [classical],776,0.1250,0.1205,0.1269,0.1086,0.2358,0.1884
+B,goal,roman->roman,clean,LSI (k=50) [classical],706,0.1133,0.1176,0.1155,0.1024,0.2309,0.1809
+B,goal,roman->roman,all,TF-IDF sum [classical],776,0.1972,0.1910,0.2021,0.1745,0.3621,0.2689
+B,goal,roman->roman,clean,TF-IDF sum [classical],706,0.1941,0.1968,0.2000,0.1766,0.3697,0.2700
+B,goal,roman->roman,all,BM25,776,0.2229,0.2144,0.2267,0.1972,0.3570,0.2858
+B,goal,roman->roman,clean,BM25,706,0.2224,0.2222,0.2268,0.2008,0.3640,0.2885
+B,goal,roman->roman,all,BM25F (app),776,0.2255,0.2170,0.2280,0.1979,0.3608,0.2907
+B,goal,roman->roman,clean,BM25F (app),706,0.2252,0.2253,0.2282,0.2024,0.3683,0.2940
+B,goal,roman->roman,all,Translit+BM25,776,0.2139,0.2063,0.2176,0.1911,0.3247,0.2691
+B,goal,roman->roman,clean,Translit+BM25,706,0.2181,0.2125,0.2225,0.1974,0.3314,0.2754
+B,goal,roman->roman,all,Char n-gram TF-IDF,776,0.2371,0.2477,0.2396,0.2216,0.3763,0.3032
+B,goal,roman->roman,clean,Char n-gram TF-IDF,706,0.2365,0.2621,0.2394,0.2272,0.3810,0.3054
+B,goal,roman->roman,all,MiniLM-L12 (multilingual),776,0.1005,0.1003,0.1010,0.0913,0.1469,0.1326
+B,goal,roman->roman,clean,MiniLM-L12 (multilingual),706,0.0963,0.1043,0.0958,0.0904,0.1388,0.1277
+B,goal,roman->roman,all,mE5-small,776,0.1662,0.1514,0.1671,0.1409,0.2590,0.2222
+B,goal,roman->roman,clean,mE5-small,706,0.1686,0.1587,0.1690,0.1457,0.2550,0.2228
+B,goal,roman->roman,all,Hybrid RRF: BM25F(app)+mE5-small,776,0.2268,0.2095,0.2293,0.2015,0.3634,0.2946
+B,goal,roman->roman,clean,Hybrid RRF: BM25F(app)+mE5-small,706,0.2252,0.2184,0.2282,0.2074,0.3697,0.2957
+B,goal,roman->roman,all,Hybrid RRF: Translit+BM25+mE5-small,776,0.2229,0.2039,0.2254,0.1974,0.3505,0.2883
+B,goal,roman->roman,clean,Hybrid RRF: Translit+BM25+mE5-small,706,0.2238,0.2138,0.2268,0.2041,0.3555,0.2904
+B,goal,roman->roman,all,Hybrid RRF: BM25F(app)+MiniLM,776,0.1637,0.1573,0.1645,0.1450,0.3041,0.2337
+B,goal,roman->roman,clean,Hybrid RRF: BM25F(app)+MiniLM,706,0.1601,0.1649,0.1620,0.1482,0.3045,0.2315
+B,goal,urdu->roman,all,Proximal nodes [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,Proximal nodes [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,Overlapped lists [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,Overlapped lists [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,BM25 [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,BM25 [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,Extended Boolean (p=2) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,Extended Boolean (p=2) [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,Term overlap [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,Term overlap [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,Boolean (AND) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,Boolean (AND) [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,Fuzzy (AND) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,Fuzzy (AND) [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,BIM [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,BIM [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,Non-overlapped lists [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,Non-overlapped lists [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,VSM cosine [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,VSM cosine [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,GVSM [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,GVSM [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,Fuzzy (OR) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,Fuzzy (OR) [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,LSI (k=50) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,LSI (k=50) [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,TF-IDF sum [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,TF-IDF sum [classical],769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,BM25,776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,BM25,769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,BM25F (app),776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,BM25F (app),769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,Translit+BM25,776,0.1430,0.1366,0.1464,0.1253,0.2693,0.2044
+B,goal,urdu->roman,clean,Translit+BM25,769,0.1443,0.1366,0.1490,0.1263,0.2692,0.2052
+B,goal,urdu->roman,all,Char n-gram TF-IDF,776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,clean,Char n-gram TF-IDF,769,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,urdu->roman,all,MiniLM-L12 (multilingual),776,0.0387,0.0278,0.0384,0.0276,0.1160,0.0816
+B,goal,urdu->roman,clean,MiniLM-L12 (multilingual),769,0.0390,0.0285,0.0384,0.0281,0.1170,0.0823
+B,goal,urdu->roman,all,mE5-small,776,0.0696,0.0450,0.0699,0.0464,0.1430,0.1191
+B,goal,urdu->roman,clean,mE5-small,769,0.0702,0.0452,0.0699,0.0466,0.1443,0.1202
+B,goal,urdu->roman,all,Hybrid RRF: BM25F(app)+mE5-small,776,0.0696,0.0453,0.0699,0.0467,0.1430,0.1189
+B,goal,urdu->roman,clean,Hybrid RRF: BM25F(app)+mE5-small,769,0.0702,0.0455,0.0699,0.0469,0.1443,0.1200
+B,goal,urdu->roman,all,Hybrid RRF: Translit+BM25+mE5-small,776,0.1379,0.1161,0.1386,0.1135,0.2758,0.2109
+B,goal,urdu->roman,clean,Hybrid RRF: Translit+BM25+mE5-small,769,0.1391,0.1161,0.1386,0.1135,0.2770,0.2123
+B,goal,urdu->roman,all,Hybrid RRF: BM25F(app)+MiniLM,776,0.0387,0.0278,0.0384,0.0276,0.1160,0.0816
+B,goal,urdu->roman,clean,Hybrid RRF: BM25F(app)+MiniLM,769,0.0390,0.0285,0.0384,0.0281,0.1170,0.0823
+B,goal,roman-noisy->roman,all,Proximal nodes [classical],776,0.1714,0.1790,0.1749,0.1562,0.2745,0.2199
+B,goal,roman-noisy->roman,clean,Proximal nodes [classical],706,0.1714,0.1825,0.1746,0.1582,0.2790,0.2221
+B,goal,roman-noisy->roman,all,Overlapped lists [classical],776,0.1714,0.1776,0.1749,0.1556,0.2732,0.2194
+B,goal,roman-noisy->roman,clean,Overlapped lists [classical],706,0.1714,0.1810,0.1746,0.1577,0.2776,0.2215
+B,goal,roman-noisy->roman,all,BM25 [classical],776,0.1688,0.1803,0.1710,0.1568,0.2848,0.2215
+B,goal,roman-noisy->roman,clean,BM25 [classical],706,0.1671,0.1820,0.1690,0.1572,0.2918,0.2238
+B,goal,roman-noisy->roman,all,Extended Boolean (p=2) [classical],776,0.1637,0.1856,0.1658,0.1565,0.2796,0.2142
+B,goal,roman-noisy->roman,clean,Extended Boolean (p=2) [classical],706,0.1629,0.1921,0.1648,0.1591,0.2847,0.2160
+B,goal,roman-noisy->roman,all,Term overlap [classical],776,0.1534,0.1615,0.1567,0.1390,0.2487,0.1992
+B,goal,roman-noisy->roman,clean,Term overlap [classical],706,0.1501,0.1654,0.1535,0.1404,0.2507,0.1986
+B,goal,roman-noisy->roman,all,Boolean (AND) [classical],776,0.0709,0.0962,0.0738,0.0757,0.0966,0.0841
+B,goal,roman-noisy->roman,clean,Boolean (AND) [classical],706,0.0609,0.0873,0.0634,0.0671,0.0878,0.0750
+B,goal,roman-noisy->roman,all,Fuzzy (AND) [classical],776,0.0683,0.0920,0.0699,0.0731,0.1018,0.0834
+B,goal,roman-noisy->roman,clean,Fuzzy (AND) [classical],706,0.0595,0.0870,0.0606,0.0666,0.0935,0.0751
+B,goal,roman-noisy->roman,all,BIM [classical],776,0.1714,0.1791,0.1749,0.1562,0.2745,0.2199
+B,goal,roman-noisy->roman,clean,BIM [classical],706,0.1714,0.1825,0.1746,0.1583,0.2790,0.2221
+B,goal,roman-noisy->roman,all,Non-overlapped lists [classical],776,0.1714,0.1776,0.1749,0.1556,0.2732,0.2194
+B,goal,roman-noisy->roman,clean,Non-overlapped lists [classical],706,0.1714,0.1810,0.1746,0.1577,0.2776,0.2215
+B,goal,roman-noisy->roman,all,VSM cosine [classical],776,0.1778,0.2002,0.1801,0.1703,0.2887,0.2265
+B,goal,roman-noisy->roman,clean,VSM cosine [classical],706,0.1785,0.2054,0.1803,0.1728,0.2946,0.2302
+B,goal,roman-noisy->roman,all,GVSM [classical],776,0.1211,0.1397,0.1231,0.1169,0.2281,0.1778
+B,goal,roman-noisy->roman,clean,GVSM [classical],706,0.1147,0.1378,0.1169,0.1139,0.2295,0.1750
+B,goal,roman-noisy->roman,all,Fuzzy (OR) [classical],776,0.1250,0.1440,0.1269,0.1223,0.2577,0.1845
+B,goal,roman-noisy->roman,clean,Fuzzy (OR) [classical],706,0.1204,0.1469,0.1225,0.1220,0.2606,0.1834
+B,goal,roman-noisy->roman,all,LSI (k=50) [classical],776,0.0876,0.0946,0.0881,0.0808,0.2036,0.1496
+B,goal,roman-noisy->roman,clean,LSI (k=50) [classical],706,0.0765,0.0891,0.0775,0.0735,0.2025,0.1437
+B,goal,roman-noisy->roman,all,TF-IDF sum [classical],776,0.1585,0.1637,0.1619,0.1436,0.2719,0.2120
+B,goal,roman-noisy->roman,clean,TF-IDF sum [classical],706,0.1572,0.1658,0.1606,0.1447,0.2762,0.2134
+B,goal,roman-noisy->roman,all,BM25,776,0.1701,0.1835,0.1723,0.1585,0.2861,0.2218
+B,goal,roman-noisy->roman,clean,BM25,706,0.1686,0.1865,0.1704,0.1593,0.2932,0.2242
+B,goal,roman-noisy->roman,all,BM25F (app),776,0.1972,0.1826,0.1995,0.1695,0.3247,0.2590
+B,goal,roman-noisy->roman,clean,BM25F (app),706,0.1983,0.1924,0.2000,0.1744,0.3300,0.2625
+B,goal,roman-noisy->roman,all,Translit+BM25,776,0.2113,0.2038,0.2150,0.1886,0.3247,0.2682
+B,goal,roman-noisy->roman,clean,Translit+BM25,706,0.2153,0.2097,0.2197,0.1946,0.3314,0.2745
+B,goal,roman-noisy->roman,all,Char n-gram TF-IDF,776,0.2062,0.2123,0.2085,0.1914,0.3454,0.2753
+B,goal,roman-noisy->roman,clean,Char n-gram TF-IDF,706,0.2054,0.2187,0.2070,0.1948,0.3499,0.2769
+B,goal,roman-noisy->roman,all,MiniLM-L12 (multilingual),776,0.0515,0.0561,0.0518,0.0480,0.1005,0.0842
+B,goal,roman-noisy->roman,clean,MiniLM-L12 (multilingual),706,0.0482,0.0534,0.0479,0.0444,0.0992,0.0818
+B,goal,roman-noisy->roman,all,mE5-small,776,0.1082,0.1027,0.1088,0.0913,0.1972,0.1610
+B,goal,roman-noisy->roman,clean,mE5-small,706,0.1062,0.1025,0.1056,0.0887,0.1955,0.1588
+B,goal,roman-noisy->roman,all,Hybrid RRF: BM25F(app)+mE5-small,776,0.1894,0.1764,0.1904,0.1664,0.3299,0.2583
+B,goal,roman-noisy->roman,clean,Hybrid RRF: BM25F(app)+mE5-small,706,0.1884,0.1843,0.1887,0.1704,0.3357,0.2597
+B,goal,roman-noisy->roman,all,Hybrid RRF: Translit+BM25+mE5-small,776,0.1985,0.1794,0.1995,0.1717,0.3286,0.2634
+B,goal,roman-noisy->roman,clean,Hybrid RRF: Translit+BM25+mE5-small,706,0.2011,0.1867,0.2014,0.1776,0.3343,0.2678
+B,goal,roman-noisy->roman,all,Hybrid RRF: BM25F(app)+MiniLM,776,0.1160,0.1093,0.1166,0.1004,0.2616,0.1899
+B,goal,roman-noisy->roman,clean,Hybrid RRF: BM25F(app)+MiniLM,706,0.1091,0.1066,0.1099,0.0965,0.2606,0.1866
+B,goal,urdu->urdu,all,Proximal nodes [classical],776,0.2178,0.1968,0.2228,0.1852,0.3492,0.2797
+B,goal,urdu->urdu,clean,Proximal nodes [classical],769,0.2198,0.1972,0.2228,0.1855,0.3498,0.2815
+B,goal,urdu->urdu,all,Overlapped lists [classical],776,0.2204,0.1997,0.2254,0.1875,0.3531,0.2826
+B,goal,urdu->urdu,clean,Overlapped lists [classical],769,0.2224,0.2001,0.2254,0.1878,0.3537,0.2845
+B,goal,urdu->urdu,all,BM25 [classical],776,0.2216,0.2109,0.2254,0.1960,0.3660,0.2886
+B,goal,urdu->urdu,clean,BM25 [classical],769,0.2224,0.2106,0.2254,0.1958,0.3667,0.2895
+B,goal,urdu->urdu,all,Extended Boolean (p=2) [classical],776,0.1997,0.1886,0.2021,0.1737,0.3338,0.2671
+B,goal,urdu->urdu,clean,Extended Boolean (p=2) [classical],769,0.2003,0.1861,0.2008,0.1721,0.3355,0.2679
+B,goal,urdu->urdu,all,Term overlap [classical],776,0.1843,0.1745,0.1891,0.1589,0.3054,0.2451
+B,goal,urdu->urdu,clean,Term overlap [classical],769,0.1860,0.1760,0.1891,0.1595,0.3056,0.2461
+B,goal,urdu->urdu,all,Boolean (AND) [classical],776,0.0361,0.0481,0.0376,0.0385,0.0541,0.0437
+B,goal,urdu->urdu,clean,Boolean (AND) [classical],769,0.0364,0.0481,0.0376,0.0385,0.0546,0.0441
+B,goal,urdu->urdu,all,Fuzzy (AND) [classical],776,0.0387,0.0531,0.0389,0.0414,0.0541,0.0462
+B,goal,urdu->urdu,clean,Fuzzy (AND) [classical],769,0.0390,0.0531,0.0389,0.0414,0.0546,0.0466
+B,goal,urdu->urdu,all,BIM [classical],776,0.2165,0.1946,0.2215,0.1836,0.3479,0.2788
+B,goal,urdu->urdu,clean,BIM [classical],769,0.2185,0.1949,0.2215,0.1840,0.3485,0.2806
+B,goal,urdu->urdu,all,Non-overlapped lists [classical],776,0.2204,0.1997,0.2254,0.1875,0.3531,0.2826
+B,goal,urdu->urdu,clean,Non-overlapped lists [classical],769,0.2224,0.2001,0.2254,0.1878,0.3537,0.2845
+B,goal,urdu->urdu,all,VSM cosine [classical],776,0.2332,0.2320,0.2370,0.2106,0.3647,0.2961
+B,goal,urdu->urdu,clean,VSM cosine [classical],769,0.2354,0.2321,0.2383,0.2117,0.3654,0.2974
+B,goal,urdu->urdu,all,GVSM [classical],776,0.1289,0.1335,0.1295,0.1163,0.2448,0.1906
+B,goal,urdu->urdu,clean,GVSM [classical],769,0.1300,0.1343,0.1308,0.1177,0.2458,0.1914
+B,goal,urdu->urdu,all,Fuzzy (OR) [classical],776,0.1224,0.1238,0.1256,0.1108,0.3119,0.2081
+B,goal,urdu->urdu,clean,Fuzzy (OR) [classical],769,0.1222,0.1229,0.1244,0.1098,0.3134,0.2084
+B,goal,urdu->urdu,all,LSI (k=50) [classical],776,0.1070,0.0897,0.1075,0.0842,0.2281,0.1724
+B,goal,urdu->urdu,clean,LSI (k=50) [classical],769,0.1079,0.0901,0.1075,0.0845,0.2289,0.1734
+B,goal,urdu->urdu,all,TF-IDF sum [classical],776,0.1959,0.1843,0.1995,0.1699,0.3518,0.2694
+B,goal,urdu->urdu,clean,TF-IDF sum [classical],769,0.1977,0.1846,0.1995,0.1702,0.3524,0.2711
+B,goal,urdu->urdu,all,BM25,776,0.2294,0.2134,0.2332,0.1996,0.3595,0.2930
+B,goal,urdu->urdu,clean,BM25,769,0.2302,0.2131,0.2332,0.1995,0.3602,0.2939
+B,goal,urdu->urdu,all,BM25F (app),776,0.2307,0.2100,0.2332,0.1969,0.3621,0.2958
+B,goal,urdu->urdu,clean,BM25F (app),769,0.2315,0.2097,0.2332,0.1968,0.3628,0.2967
+B,goal,urdu->urdu,all,Translit+BM25,776,0.2036,0.1839,0.2073,0.1734,0.3376,0.2648
+B,goal,urdu->urdu,clean,Translit+BM25,769,0.2055,0.1843,0.2098,0.1746,0.3381,0.2666
+B,goal,urdu->urdu,all,Char n-gram TF-IDF,776,0.2332,0.2392,0.2370,0.2157,0.3737,0.3019
+B,goal,urdu->urdu,clean,Char n-gram TF-IDF,769,0.2328,0.2382,0.2358,0.2146,0.3745,0.3017
+B,goal,urdu->urdu,all,MiniLM-L12 (multilingual),776,0.2371,0.2084,0.2383,0.2037,0.3982,0.3190
+B,goal,urdu->urdu,clean,MiniLM-L12 (multilingual),769,0.2354,0.2068,0.2370,0.2022,0.3979,0.3178
+B,goal,urdu->urdu,all,mE5-small,776,0.2590,0.2311,0.2604,0.2226,0.4124,0.3324
+B,goal,urdu->urdu,clean,mE5-small,769,0.2601,0.2308,0.2604,0.2224,0.4122,0.3332
+B,goal,urdu->urdu,all,Hybrid RRF: BM25F(app)+mE5-small,776,0.2603,0.2267,0.2617,0.2200,0.4278,0.3411
+B,goal,urdu->urdu,clean,Hybrid RRF: BM25F(app)+mE5-small,769,0.2601,0.2250,0.2604,0.2184,0.4291,0.3413
+B,goal,urdu->urdu,all,Hybrid RRF: Translit+BM25+mE5-small,776,0.2577,0.2302,0.2604,0.2241,0.4059,0.3333
+B,goal,urdu->urdu,clean,Hybrid RRF: Translit+BM25+mE5-small,769,0.2588,0.2298,0.2617,0.2243,0.4070,0.3342
+B,goal,urdu->urdu,all,Hybrid RRF: BM25F(app)+MiniLM,776,0.2745,0.2506,0.2755,0.2383,0.4227,0.3505
+B,goal,urdu->urdu,clean,Hybrid RRF: BM25F(app)+MiniLM,769,0.2731,0.2493,0.2742,0.2369,0.4226,0.3496
+B,goal,roman->urdu,all,Proximal nodes [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,Proximal nodes [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,Overlapped lists [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,Overlapped lists [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,BM25 [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,BM25 [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,Extended Boolean (p=2) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,Extended Boolean (p=2) [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,Term overlap [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,Term overlap [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,Boolean (AND) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,Boolean (AND) [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,Fuzzy (AND) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,Fuzzy (AND) [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,BIM [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,BIM [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,Non-overlapped lists [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,Non-overlapped lists [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,VSM cosine [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,VSM cosine [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,GVSM [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,GVSM [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,Fuzzy (OR) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,Fuzzy (OR) [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,LSI (k=50) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,LSI (k=50) [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,TF-IDF sum [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,TF-IDF sum [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,BM25,776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,BM25,706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,BM25F (app),776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,BM25F (app),706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,Translit+BM25,776,0.1353,0.1177,0.1386,0.1113,0.2603,0.1919
+B,goal,roman->urdu,clean,Translit+BM25,706,0.1431,0.1241,0.1451,0.1171,0.2748,0.2029
+B,goal,roman->urdu,all,Char n-gram TF-IDF,776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,clean,Char n-gram TF-IDF,706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman->urdu,all,MiniLM-L12 (multilingual),776,0.0593,0.0517,0.0604,0.0497,0.1276,0.1020
+B,goal,roman->urdu,clean,MiniLM-L12 (multilingual),706,0.0397,0.0337,0.0404,0.0323,0.0892,0.0746
+B,goal,roman->urdu,all,mE5-small,776,0.0928,0.0749,0.0933,0.0719,0.1997,0.1525
+B,goal,roman->urdu,clean,mE5-small,706,0.0722,0.0476,0.0718,0.0483,0.1714,0.1292
+B,goal,roman->urdu,all,Hybrid RRF: BM25F(app)+mE5-small,776,0.0928,0.0749,0.0933,0.0719,0.1997,0.1525
+B,goal,roman->urdu,clean,Hybrid RRF: BM25F(app)+mE5-small,706,0.0722,0.0476,0.0718,0.0483,0.1714,0.1292
+B,goal,roman->urdu,all,Hybrid RRF: Translit+BM25+mE5-small,776,0.1418,0.1149,0.1438,0.1119,0.2990,0.2226
+B,goal,roman->urdu,clean,Hybrid RRF: Translit+BM25+mE5-small,706,0.1459,0.1161,0.1479,0.1149,0.2890,0.2224
+B,goal,roman->urdu,all,Hybrid RRF: BM25F(app)+MiniLM,776,0.0593,0.0517,0.0604,0.0497,0.1276,0.1020
+B,goal,roman->urdu,clean,Hybrid RRF: BM25F(app)+MiniLM,706,0.0397,0.0337,0.0404,0.0323,0.0892,0.0746
+B,goal,roman-noisy->urdu,all,Proximal nodes [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,Proximal nodes [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,Overlapped lists [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,Overlapped lists [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,BM25 [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,BM25 [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,Extended Boolean (p=2) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,Extended Boolean (p=2) [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,Term overlap [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,Term overlap [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,Boolean (AND) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,Boolean (AND) [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,Fuzzy (AND) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,Fuzzy (AND) [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,BIM [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,BIM [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,Non-overlapped lists [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,Non-overlapped lists [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,VSM cosine [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,VSM cosine [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,GVSM [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,GVSM [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,Fuzzy (OR) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,Fuzzy (OR) [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,LSI (k=50) [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,LSI (k=50) [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,TF-IDF sum [classical],776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,TF-IDF sum [classical],706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,BM25,776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,BM25,706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,BM25F (app),776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,BM25F (app),706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,Translit+BM25,776,0.1366,0.1204,0.1399,0.1122,0.2629,0.1941
+B,goal,roman-noisy->urdu,clean,Translit+BM25,706,0.1445,0.1269,0.1465,0.1181,0.2776,0.2054
+B,goal,roman-noisy->urdu,all,Char n-gram TF-IDF,776,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,clean,Char n-gram TF-IDF,706,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,goal,roman-noisy->urdu,all,MiniLM-L12 (multilingual),776,0.0335,0.0371,0.0350,0.0321,0.0747,0.0656
+B,goal,roman-noisy->urdu,clean,MiniLM-L12 (multilingual),706,0.0212,0.0245,0.0225,0.0201,0.0496,0.0467
+B,goal,roman-noisy->urdu,all,mE5-small,776,0.0722,0.0526,0.0725,0.0519,0.1521,0.1240
+B,goal,roman-noisy->urdu,clean,mE5-small,706,0.0609,0.0394,0.0606,0.0396,0.1303,0.1077
+B,goal,roman-noisy->urdu,all,Hybrid RRF: BM25F(app)+mE5-small,776,0.0722,0.0526,0.0725,0.0519,0.1521,0.1240
+B,goal,roman-noisy->urdu,clean,Hybrid RRF: BM25F(app)+mE5-small,706,0.0609,0.0394,0.0606,0.0396,0.1303,0.1077
+B,goal,roman-noisy->urdu,all,Hybrid RRF: Translit+BM25+mE5-small,776,0.1353,0.1126,0.1360,0.1080,0.2899,0.2155
+B,goal,roman-noisy->urdu,clean,Hybrid RRF: Translit+BM25+mE5-small,706,0.1374,0.1132,0.1366,0.1082,0.2861,0.2154
+B,goal,roman-noisy->urdu,all,Hybrid RRF: BM25F(app)+MiniLM,776,0.0335,0.0371,0.0350,0.0321,0.0747,0.0656
+B,goal,roman-noisy->urdu,clean,Hybrid RRF: BM25F(app)+MiniLM,706,0.0212,0.0245,0.0225,0.0201,0.0496,0.0467

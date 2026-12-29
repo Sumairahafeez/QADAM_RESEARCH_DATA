@@ -1,0 +1,39 @@
+{
+ "selected_on": "s113",
+ "criterion": "MRR over merged intents",
+ "pool": [
+  "Hybrid RRF: BM25F(app)+mE5-small",
+  "mE5-small",
+  "Hybrid RRF: Translit+BM25+mE5-small",
+  "Hybrid RRF: BM25F(app)+MiniLM",
+  "Char n-gram TF-IDF",
+  "MiniLM-L12 (multilingual)"
+ ],
+ "dropped": [
+  "Field BM25 (no prefix/typo) [classical]",
+  "BM25",
+  "BM25F (app)",
+  "BM25 [classical]",
+  "Proximal nodes [classical]",
+  "TF-IDF cosine",
+  "VSM cosine [classical]",
+  "BIM [classical]",
+  "GVSM [classical]",
+  "Extended Boolean (p=2) [classical]",
+  "Non-overlapped lists [classical]",
+  "Overlapped lists [classical]",
+  "TF-IDF sum [classical]",
+  "Term overlap [classical]",
+  "Translit+BM25",
+  "LSI (k=50) [classical]",
+  "Fuzzy (OR) [classical]",
+  "Fuzzy (AND) [classical]",
+  "Boolean (AND) [classical]"
+ ],
+ "best_fusion": "RRF: mE5-small + Hybrid RRF: BM25F(app)+MiniLM + Char n-gram TF-IDF",
+ "route": {
+  "English": "RRF: mE5-small + MiniLM-L12 (multilingual)",
+  "Roman Urdu": "RRF: Hybrid RRF: Translit+BM25+mE5-small + Char n-gram TF-IDF",
+  "Urdu": "RRF: Hybrid RRF: BM25F(app)+mE5-small + mE5-small + MiniLM-L12 (multilingual)"
+ }
+}

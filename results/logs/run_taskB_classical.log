@@ -1,0 +1,425 @@
+[goal+ex / all] indexes built in 2.4s
+  mixed: roman           Proximal nodes [classical]             n= 390    2.7s
+  mixed: roman           Overlapped lists [classical]           n= 390    1.1s
+  mixed: roman           BM25 [classical]                       n= 390    0.8s
+  mixed: roman           Extended Boolean (p=2) [classical]     n= 390    0.2s
+  mixed: roman           Term overlap [classical]               n= 390    0.5s
+  mixed: roman           Boolean (AND) [classical]              n= 390    0.2s
+  mixed: roman           Fuzzy (AND) [classical]                n= 390    0.1s
+  mixed: roman           BIM [classical]                        n= 390    0.5s
+  mixed: roman           Non-overlapped lists [classical]       n= 390    1.1s
+  mixed: roman           VSM cosine [classical]                 n= 390    0.4s
+  mixed: roman           GVSM [classical]                       n= 390   15.3s
+  mixed: roman           Fuzzy (OR) [classical]                 n= 390    0.2s
+  mixed: roman           LSI (k=50) [classical]                 n= 390    0.3s
+  mixed: roman           TF-IDF sum [classical]                 n= 390    0.9s
+  mixed: roman           BM25                                   n= 390    1.0s
+  mixed: roman           BM25F (app)                            n= 390    8.5s
+  mixed: roman           Translit+BM25                          n= 390    0.1s
+  mixed: roman           Char n-gram TF-IDF                     n= 390    1.3s
+  mixed: roman           MiniLM-L12 (multilingual)              n= 390    0.2s
+  mixed: roman           mE5-small                              n= 390    0.2s
+  mixed: roman           Hybrid RRF: BM25F(app)+mE5-small       n= 390    8.3s
+  mixed: roman           Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.3s
+  mixed: roman           Hybrid RRF: BM25F(app)+MiniLM          n= 390    8.4s
+  mixed: urdu            Proximal nodes [classical]             n= 390    2.2s
+  mixed: urdu            Overlapped lists [classical]           n= 390    1.1s
+  mixed: urdu            BM25 [classical]                       n= 390    0.9s
+  mixed: urdu            Extended Boolean (p=2) [classical]     n= 390    0.2s
+  mixed: urdu            Term overlap [classical]               n= 390    0.5s
+  mixed: urdu            Boolean (AND) [classical]              n= 390    0.2s
+  mixed: urdu            Fuzzy (AND) [classical]                n= 390    0.1s
+  mixed: urdu            BIM [classical]                        n= 390    0.5s
+  mixed: urdu            Non-overlapped lists [classical]       n= 390    1.1s
+  mixed: urdu            VSM cosine [classical]                 n= 390    0.3s
+  mixed: urdu            GVSM [classical]                       n= 390   13.9s
+  mixed: urdu            Fuzzy (OR) [classical]                 n= 390    0.2s
+  mixed: urdu            LSI (k=50) [classical]                 n= 390    0.2s
+  mixed: urdu            TF-IDF sum [classical]                 n= 390    0.8s
+  mixed: urdu            BM25                                   n= 390    1.2s
+  mixed: urdu            BM25F (app)                            n= 390    7.1s
+  mixed: urdu            Translit+BM25                          n= 390    0.1s
+  mixed: urdu            Char n-gram TF-IDF                     n= 390    1.1s
+  mixed: urdu            MiniLM-L12 (multilingual)              n= 390    0.2s
+  mixed: urdu            mE5-small                              n= 390    0.2s
+  mixed: urdu            Hybrid RRF: BM25F(app)+mE5-small       n= 390    7.8s
+  mixed: urdu            Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.3s
+  mixed: urdu            Hybrid RRF: BM25F(app)+MiniLM          n= 390    7.4s
+  mixed: roman-noisy     Proximal nodes [classical]             n= 390    1.8s
+  mixed: roman-noisy     Overlapped lists [classical]           n= 390    0.8s
+  mixed: roman-noisy     BM25 [classical]                       n= 390    0.6s
+  mixed: roman-noisy     Extended Boolean (p=2) [classical]     n= 390    0.2s
+  mixed: roman-noisy     Term overlap [classical]               n= 390    0.4s
+  mixed: roman-noisy     Boolean (AND) [classical]              n= 390    0.2s
+  mixed: roman-noisy     Fuzzy (AND) [classical]                n= 390    0.1s
+  mixed: roman-noisy     BIM [classical]                        n= 390    0.4s
+  mixed: roman-noisy     Non-overlapped lists [classical]       n= 390    0.8s
+  mixed: roman-noisy     VSM cosine [classical]                 n= 390    0.3s
+  mixed: roman-noisy     GVSM [classical]                       n= 390   10.8s
+  mixed: roman-noisy     Fuzzy (OR) [classical]                 n= 390    0.2s
+  mixed: roman-noisy     LSI (k=50) [classical]                 n= 390    0.3s
+  mixed: roman-noisy     TF-IDF sum [classical]                 n= 390    0.6s
+  mixed: roman-noisy     BM25                                   n= 390    0.7s
+  mixed: roman-noisy     BM25F (app)                            n= 390   20.8s
+  mixed: roman-noisy     Translit+BM25                          n= 390    0.1s
+  mixed: roman-noisy     Char n-gram TF-IDF                     n= 390    1.1s
+  mixed: roman-noisy     MiniLM-L12 (multilingual)              n= 390    0.2s
+  mixed: roman-noisy     mE5-small                              n= 390    0.2s
+  mixed: roman-noisy     Hybrid RRF: BM25F(app)+mE5-small       n= 390   21.9s
+  mixed: roman-noisy     Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.3s
+  mixed: roman-noisy     Hybrid RRF: BM25F(app)+MiniLM          n= 390   21.0s
+[goal+ex / roman] indexes built in 1.2s
+  roman->roman           Proximal nodes [classical]             n= 390    2.1s
+  roman->roman           Overlapped lists [classical]           n= 390    1.0s
+  roman->roman           BM25 [classical]                       n= 390    0.8s
+  roman->roman           Extended Boolean (p=2) [classical]     n= 390    0.2s
+  roman->roman           Term overlap [classical]               n= 390    0.4s
+  roman->roman           Boolean (AND) [classical]              n= 390    0.2s
+  roman->roman           Fuzzy (AND) [classical]                n= 390    0.1s
+  roman->roman           BIM [classical]                        n= 390    0.5s
+  roman->roman           Non-overlapped lists [classical]       n= 390    1.0s
+  roman->roman           VSM cosine [classical]                 n= 390    0.2s
+  roman->roman           GVSM [classical]                       n= 390    3.6s
+  roman->roman           Fuzzy (OR) [classical]                 n= 390    0.2s
+  roman->roman           LSI (k=50) [classical]                 n= 390    0.3s
+  roman->roman           TF-IDF sum [classical]                 n= 390    0.8s
+  roman->roman           BM25                                   n= 390    0.9s
+  roman->roman           BM25F (app)                            n= 390    5.8s
+  roman->roman           Translit+BM25                          n= 390    0.1s
+  roman->roman           Char n-gram TF-IDF                     n= 390    0.4s
+  roman->roman           MiniLM-L12 (multilingual)              n= 390    0.1s
+  roman->roman           mE5-small                              n= 390    0.1s
+  roman->roman           Hybrid RRF: BM25F(app)+mE5-small       n= 390    6.1s
+  roman->roman           Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.2s
+  roman->roman           Hybrid RRF: BM25F(app)+MiniLM          n= 390    6.0s
+  urdu->roman            Proximal nodes [classical]             n= 390    0.1s
+  urdu->roman            Overlapped lists [classical]           n= 390    0.0s
+  urdu->roman            BM25 [classical]                       n= 390    0.0s
+  urdu->roman            Extended Boolean (p=2) [classical]     n= 390    0.0s
+  urdu->roman            Term overlap [classical]               n= 390    0.0s
+  urdu->roman            Boolean (AND) [classical]              n= 390    0.0s
+  urdu->roman            Fuzzy (AND) [classical]                n= 390    0.0s
+  urdu->roman            BIM [classical]                        n= 390    0.0s
+  urdu->roman            Non-overlapped lists [classical]       n= 390    0.0s
+  urdu->roman            VSM cosine [classical]                 n= 390    0.0s
+  urdu->roman            GVSM [classical]                       n= 390    0.1s
+  urdu->roman            Fuzzy (OR) [classical]                 n= 390    0.0s
+  urdu->roman            LSI (k=50) [classical]                 n= 390    0.0s
+  urdu->roman            TF-IDF sum [classical]                 n= 390    0.0s
+  urdu->roman            BM25                                   n= 390    0.1s
+  urdu->roman            BM25F (app)                            n= 390   18.2s
+  urdu->roman            Translit+BM25                          n= 390    0.1s
+  urdu->roman            Char n-gram TF-IDF                     n= 390    0.4s
+  urdu->roman            MiniLM-L12 (multilingual)              n= 390    0.1s
+  urdu->roman            mE5-small                              n= 390    0.1s
+  urdu->roman            Hybrid RRF: BM25F(app)+mE5-small       n= 390   17.5s
+  urdu->roman            Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.2s
+  urdu->roman            Hybrid RRF: BM25F(app)+MiniLM          n= 390   17.6s
+  roman-noisy->roman     Proximal nodes [classical]             n= 390    1.6s
+  roman-noisy->roman     Overlapped lists [classical]           n= 390    0.8s
+  roman-noisy->roman     BM25 [classical]                       n= 390    0.6s
+  roman-noisy->roman     Extended Boolean (p=2) [classical]     n= 390    0.2s
+  roman-noisy->roman     Term overlap [classical]               n= 390    0.4s
+  roman-noisy->roman     Boolean (AND) [classical]              n= 390    0.2s
+  roman-noisy->roman     Fuzzy (AND) [classical]                n= 390    0.1s
+  roman-noisy->roman     BIM [classical]                        n= 390    0.4s
+  roman-noisy->roman     Non-overlapped lists [classical]       n= 390    0.8s
+  roman-noisy->roman     VSM cosine [classical]                 n= 390    0.2s
+  roman-noisy->roman     GVSM [classical]                       n= 390    2.8s
+  roman-noisy->roman     Fuzzy (OR) [classical]                 n= 390    0.2s
+  roman-noisy->roman     LSI (k=50) [classical]                 n= 390    0.3s
+  roman-noisy->roman     TF-IDF sum [classical]                 n= 390    0.6s
+  roman-noisy->roman     BM25                                   n= 390    0.7s
+  roman-noisy->roman     BM25F (app)                            n= 390   13.6s
+  roman-noisy->roman     Translit+BM25                          n= 390    0.1s
+  roman-noisy->roman     Char n-gram TF-IDF                     n= 390    0.4s
+  roman-noisy->roman     MiniLM-L12 (multilingual)              n= 390    0.1s
+  roman-noisy->roman     mE5-small                              n= 390    0.1s
+  roman-noisy->roman     Hybrid RRF: BM25F(app)+mE5-small       n= 390   13.6s
+  roman-noisy->roman     Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.2s
+  roman-noisy->roman     Hybrid RRF: BM25F(app)+MiniLM          n= 390   13.5s
+[goal+ex / urdu] indexes built in 0.6s
+  urdu->urdu             Proximal nodes [classical]             n= 390    2.4s
+  urdu->urdu             Overlapped lists [classical]           n= 390    1.1s
+  urdu->urdu             BM25 [classical]                       n= 390    0.8s
+  urdu->urdu             Extended Boolean (p=2) [classical]     n= 390    0.2s
+  urdu->urdu             Term overlap [classical]               n= 390    0.4s
+  urdu->urdu             Boolean (AND) [classical]              n= 390    0.2s
+  urdu->urdu             Fuzzy (AND) [classical]                n= 390    0.1s
+  urdu->urdu             BIM [classical]                        n= 390    0.5s
+  urdu->urdu             Non-overlapped lists [classical]       n= 390    1.0s
+  urdu->urdu             VSM cosine [classical]                 n= 390    0.2s
+  urdu->urdu             GVSM [classical]                       n= 390    2.8s
+  urdu->urdu             Fuzzy (OR) [classical]                 n= 390    0.2s
+  urdu->urdu             LSI (k=50) [classical]                 n= 390    0.2s
+  urdu->urdu             TF-IDF sum [classical]                 n= 390    0.8s
+  urdu->urdu             BM25                                   n= 390    1.1s
+  urdu->urdu             BM25F (app)                            n= 390    3.3s
+  urdu->urdu             Translit+BM25                          n= 390    0.1s
+  urdu->urdu             Char n-gram TF-IDF                     n= 390    0.3s
+  urdu->urdu             MiniLM-L12 (multilingual)              n= 390    0.1s
+  urdu->urdu             mE5-small                              n= 390    0.1s
+  urdu->urdu             Hybrid RRF: BM25F(app)+mE5-small       n= 390    3.4s
+  urdu->urdu             Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.2s
+  urdu->urdu             Hybrid RRF: BM25F(app)+MiniLM          n= 390    3.3s
+  roman->urdu            Proximal nodes [classical]             n= 390    0.1s
+  roman->urdu            Overlapped lists [classical]           n= 390    0.1s
+  roman->urdu            BM25 [classical]                       n= 390    0.1s
+  roman->urdu            Extended Boolean (p=2) [classical]     n= 390    0.0s
+  roman->urdu            Term overlap [classical]               n= 390    0.1s
+  roman->urdu            Boolean (AND) [classical]              n= 390    0.1s
+  roman->urdu            Fuzzy (AND) [classical]                n= 390    0.6s
+  roman->urdu            BIM [classical]                        n= 390    0.1s
+  roman->urdu            Non-overlapped lists [classical]       n= 390    0.1s
+  roman->urdu            VSM cosine [classical]                 n= 390    0.0s
+  roman->urdu            GVSM [classical]                       n= 390    0.2s
+  roman->urdu            Fuzzy (OR) [classical]                 n= 390    0.0s
+  roman->urdu            LSI (k=50) [classical]                 n= 390    0.1s
+  roman->urdu            TF-IDF sum [classical]                 n= 390    0.1s
+  roman->urdu            BM25                                   n= 390    0.1s
+  roman->urdu            BM25F (app)                            n= 390    8.1s
+  roman->urdu            Translit+BM25                          n= 390    0.1s
+  roman->urdu            Char n-gram TF-IDF                     n= 390    0.3s
+  roman->urdu            MiniLM-L12 (multilingual)              n= 390    0.1s
+  roman->urdu            mE5-small                              n= 390    0.1s
+  roman->urdu            Hybrid RRF: BM25F(app)+mE5-small       n= 390    8.5s
+  roman->urdu            Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.2s
+  roman->urdu            Hybrid RRF: BM25F(app)+MiniLM          n= 390    9.3s
+  roman-noisy->urdu      Proximal nodes [classical]             n= 390    0.1s
+  roman-noisy->urdu      Overlapped lists [classical]           n= 390    0.1s
+  roman-noisy->urdu      BM25 [classical]                       n= 390    0.1s
+  roman-noisy->urdu      Extended Boolean (p=2) [classical]     n= 390    0.1s
+  roman-noisy->urdu      Term overlap [classical]               n= 390    0.1s
+  roman-noisy->urdu      Boolean (AND) [classical]              n= 390    0.1s
+  roman-noisy->urdu      Fuzzy (AND) [classical]                n= 390    0.1s
+  roman-noisy->urdu      BIM [classical]                        n= 390    0.1s
+  roman-noisy->urdu      Non-overlapped lists [classical]       n= 390    0.1s
+  roman-noisy->urdu      VSM cosine [classical]                 n= 390    0.1s
+  roman-noisy->urdu      GVSM [classical]                       n= 390    0.2s
+  roman-noisy->urdu      Fuzzy (OR) [classical]                 n= 390    0.1s
+  roman-noisy->urdu      LSI (k=50) [classical]                 n= 390    0.1s
+  roman-noisy->urdu      TF-IDF sum [classical]                 n= 390    0.1s
+  roman-noisy->urdu      BM25                                   n= 390    0.2s
+  roman-noisy->urdu      BM25F (app)                            n= 390    8.6s
+  roman-noisy->urdu      Translit+BM25                          n= 390    0.1s
+  roman-noisy->urdu      Char n-gram TF-IDF                     n= 390    0.3s
+  roman-noisy->urdu      MiniLM-L12 (multilingual)              n= 390    0.1s
+  roman-noisy->urdu      mE5-small                              n= 390    0.1s
+  roman-noisy->urdu      Hybrid RRF: BM25F(app)+mE5-small       n= 390    8.9s
+  roman-noisy->urdu      Hybrid RRF: Translit+BM25+mE5-small    n= 390    0.2s
+  roman-noisy->urdu      Hybrid RRF: BM25F(app)+MiniLM          n= 390    8.9s
+[goal / all] indexes built in 1.3s
+  mixed: roman           Proximal nodes [classical]             n= 776    3.6s
+  mixed: roman           Overlapped lists [classical]           n= 776    1.6s
+  mixed: roman           BM25 [classical]                       n= 776    1.3s
+  mixed: roman           Extended Boolean (p=2) [classical]     n= 776    0.4s
+  mixed: roman           Term overlap [classical]               n= 776    0.7s
+  mixed: roman           Boolean (AND) [classical]              n= 776    0.4s
+  mixed: roman           Fuzzy (AND) [classical]                n= 776    0.3s
+  mixed: roman           BIM [classical]                        n= 776    0.8s
+  mixed: roman           Non-overlapped lists [classical]       n= 776    1.6s
+  mixed: roman           VSM cosine [classical]                 n= 776    0.6s
+  mixed: roman           GVSM [classical]                       n= 776   11.2s
+  mixed: roman           Fuzzy (OR) [classical]                 n= 776    0.3s
+  mixed: roman           LSI (k=50) [classical]                 n= 776    0.5s
+  mixed: roman           TF-IDF sum [classical]                 n= 776    1.4s
+  mixed: roman           BM25                                   n= 776    1.5s
+  mixed: roman           BM25F (app)                            n= 776   21.3s
+  mixed: roman           Translit+BM25                          n= 776    0.2s
+  mixed: roman           Char n-gram TF-IDF                     n= 776    1.6s
+  mixed: roman           MiniLM-L12 (multilingual)              n= 776    0.1s
+  mixed: roman           mE5-small                              n= 776    0.1s
+  mixed: roman           Hybrid RRF: BM25F(app)+mE5-small       n= 776   21.4s
+  mixed: roman           Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.4s
+  mixed: roman           Hybrid RRF: BM25F(app)+MiniLM          n= 776   22.4s
+  mixed: urdu            Proximal nodes [classical]             n= 776    4.0s
+  mixed: urdu            Overlapped lists [classical]           n= 776    1.7s
+  mixed: urdu            BM25 [classical]                       n= 776    1.4s
+  mixed: urdu            Extended Boolean (p=2) [classical]     n= 776    0.3s
+  mixed: urdu            Term overlap [classical]               n= 776    0.8s
+  mixed: urdu            Boolean (AND) [classical]              n= 776    0.3s
+  mixed: urdu            Fuzzy (AND) [classical]                n= 776    0.2s
+  mixed: urdu            BIM [classical]                        n= 776    0.8s
+  mixed: urdu            Non-overlapped lists [classical]       n= 776    1.7s
+  mixed: urdu            VSM cosine [classical]                 n= 776    0.5s
+  mixed: urdu            GVSM [classical]                       n= 776   11.3s
+  mixed: urdu            Fuzzy (OR) [classical]                 n= 776    0.4s
+  mixed: urdu            LSI (k=50) [classical]                 n= 776    0.6s
+  mixed: urdu            TF-IDF sum [classical]                 n= 776    1.5s
+  mixed: urdu            BM25                                   n= 776    1.6s
+  mixed: urdu            BM25F (app)                            n= 776   19.2s
+  mixed: urdu            Translit+BM25                          n= 776    0.2s
+  mixed: urdu            Char n-gram TF-IDF                     n= 776    2.0s
+  mixed: urdu            MiniLM-L12 (multilingual)              n= 776    0.2s
+  mixed: urdu            mE5-small                              n= 776    0.2s
+  mixed: urdu            Hybrid RRF: BM25F(app)+mE5-small       n= 776   19.3s
+  mixed: urdu            Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.4s
+  mixed: urdu            Hybrid RRF: BM25F(app)+MiniLM          n= 776   18.8s
+  mixed: roman-noisy     Proximal nodes [classical]             n= 776    3.1s
+  mixed: roman-noisy     Overlapped lists [classical]           n= 776    1.4s
+  mixed: roman-noisy     BM25 [classical]                       n= 776    1.1s
+  mixed: roman-noisy     Extended Boolean (p=2) [classical]     n= 776    0.4s
+  mixed: roman-noisy     Term overlap [classical]               n= 776    0.7s
+  mixed: roman-noisy     Boolean (AND) [classical]              n= 776    0.4s
+  mixed: roman-noisy     Fuzzy (AND) [classical]                n= 776    0.3s
+  mixed: roman-noisy     BIM [classical]                        n= 776    0.7s
+  mixed: roman-noisy     Non-overlapped lists [classical]       n= 776    1.4s
+  mixed: roman-noisy     VSM cosine [classical]                 n= 776    0.6s
+  mixed: roman-noisy     GVSM [classical]                       n= 776   11.0s
+  mixed: roman-noisy     Fuzzy (OR) [classical]                 n= 776    0.5s
+  mixed: roman-noisy     LSI (k=50) [classical]                 n= 776    0.7s
+  mixed: roman-noisy     TF-IDF sum [classical]                 n= 776    1.3s
+  mixed: roman-noisy     BM25                                   n= 776    1.2s
+  mixed: roman-noisy     BM25F (app)                            n= 776   38.7s
+  mixed: roman-noisy     Translit+BM25                          n= 776    0.2s
+  mixed: roman-noisy     Char n-gram TF-IDF                     n= 776    2.0s
+  mixed: roman-noisy     MiniLM-L12 (multilingual)              n= 776    0.1s
+  mixed: roman-noisy     mE5-small                              n= 776    0.1s
+  mixed: roman-noisy     Hybrid RRF: BM25F(app)+mE5-small       n= 776   38.4s
+  mixed: roman-noisy     Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.5s
+  mixed: roman-noisy     Hybrid RRF: BM25F(app)+MiniLM          n= 776   37.1s
+[goal / roman] indexes built in 0.8s
+  roman->roman           Proximal nodes [classical]             n= 776    3.6s
+  roman->roman           Overlapped lists [classical]           n= 776    1.6s
+  roman->roman           BM25 [classical]                       n= 776    1.3s
+  roman->roman           Extended Boolean (p=2) [classical]     n= 776    0.4s
+  roman->roman           Term overlap [classical]               n= 776    0.8s
+  roman->roman           Boolean (AND) [classical]              n= 776    0.4s
+  roman->roman           Fuzzy (AND) [classical]                n= 776    0.3s
+  roman->roman           BIM [classical]                        n= 776    0.8s
+  roman->roman           Non-overlapped lists [classical]       n= 776    1.6s
+  roman->roman           VSM cosine [classical]                 n= 776    0.4s
+  roman->roman           GVSM [classical]                       n= 776    3.7s
+  roman->roman           Fuzzy (OR) [classical]                 n= 776    0.4s
+  roman->roman           LSI (k=50) [classical]                 n= 776    0.6s
+  roman->roman           TF-IDF sum [classical]                 n= 776    1.3s
+  roman->roman           BM25                                   n= 776    1.3s
+  roman->roman           BM25F (app)                            n= 776   14.7s
+  roman->roman           Translit+BM25                          n= 776    0.2s
+  roman->roman           Char n-gram TF-IDF                     n= 776    0.7s
+  roman->roman           MiniLM-L12 (multilingual)              n= 776    0.1s
+  roman->roman           mE5-small                              n= 776    0.1s
+  roman->roman           Hybrid RRF: BM25F(app)+mE5-small       n= 776   15.0s
+  roman->roman           Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  roman->roman           Hybrid RRF: BM25F(app)+MiniLM          n= 776   15.4s
+  urdu->roman            Proximal nodes [classical]             n= 776    0.0s
+  urdu->roman            Overlapped lists [classical]           n= 776    0.0s
+  urdu->roman            BM25 [classical]                       n= 776    0.0s
+  urdu->roman            Extended Boolean (p=2) [classical]     n= 776    0.0s
+  urdu->roman            Term overlap [classical]               n= 776    0.0s
+  urdu->roman            Boolean (AND) [classical]              n= 776    0.0s
+  urdu->roman            Fuzzy (AND) [classical]                n= 776    0.0s
+  urdu->roman            BIM [classical]                        n= 776    0.0s
+  urdu->roman            Non-overlapped lists [classical]       n= 776    0.0s
+  urdu->roman            VSM cosine [classical]                 n= 776    0.0s
+  urdu->roman            GVSM [classical]                       n= 776    0.0s
+  urdu->roman            Fuzzy (OR) [classical]                 n= 776    0.0s
+  urdu->roman            LSI (k=50) [classical]                 n= 776    0.0s
+  urdu->roman            TF-IDF sum [classical]                 n= 776    0.0s
+  urdu->roman            BM25                                   n= 776    0.2s
+  urdu->roman            BM25F (app)                            n= 776   23.6s
+  urdu->roman            Translit+BM25                          n= 776    0.2s
+  urdu->roman            Char n-gram TF-IDF                     n= 776    0.6s
+  urdu->roman            MiniLM-L12 (multilingual)              n= 776    0.1s
+  urdu->roman            mE5-small                              n= 776    0.1s
+  urdu->roman            Hybrid RRF: BM25F(app)+mE5-small       n= 776   24.0s
+  urdu->roman            Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  urdu->roman            Hybrid RRF: BM25F(app)+MiniLM          n= 776   24.3s
+  roman-noisy->roman     Proximal nodes [classical]             n= 776    2.8s
+  roman-noisy->roman     Overlapped lists [classical]           n= 776    1.4s
+  roman-noisy->roman     BM25 [classical]                       n= 776    1.0s
+  roman-noisy->roman     Extended Boolean (p=2) [classical]     n= 776    0.3s
+  roman-noisy->roman     Term overlap [classical]               n= 776    0.7s
+  roman-noisy->roman     Boolean (AND) [classical]              n= 776    0.4s
+  roman-noisy->roman     Fuzzy (AND) [classical]                n= 776    0.3s
+  roman-noisy->roman     BIM [classical]                        n= 776    0.6s
+  roman-noisy->roman     Non-overlapped lists [classical]       n= 776    1.3s
+  roman-noisy->roman     VSM cosine [classical]                 n= 776    0.3s
+  roman-noisy->roman     GVSM [classical]                       n= 776    3.0s
+  roman-noisy->roman     Fuzzy (OR) [classical]                 n= 776    0.3s
+  roman-noisy->roman     LSI (k=50) [classical]                 n= 776    0.5s
+  roman-noisy->roman     TF-IDF sum [classical]                 n= 776    1.2s
+  roman-noisy->roman     BM25                                   n= 776    1.0s
+  roman-noisy->roman     BM25F (app)                            n= 776   24.3s
+  roman-noisy->roman     Translit+BM25                          n= 776    0.2s
+  roman-noisy->roman     Char n-gram TF-IDF                     n= 776    0.8s
+  roman-noisy->roman     MiniLM-L12 (multilingual)              n= 776    0.1s
+  roman-noisy->roman     mE5-small                              n= 776    0.1s
+  roman-noisy->roman     Hybrid RRF: BM25F(app)+mE5-small       n= 776   23.2s
+  roman-noisy->roman     Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  roman-noisy->roman     Hybrid RRF: BM25F(app)+MiniLM          n= 776   23.0s
+[goal / urdu] indexes built in 0.5s
+  urdu->urdu             Proximal nodes [classical]             n= 776    3.8s
+  urdu->urdu             Overlapped lists [classical]           n= 776    1.8s
+  urdu->urdu             BM25 [classical]                       n= 776    1.4s
+  urdu->urdu             Extended Boolean (p=2) [classical]     n= 776    0.4s
+  urdu->urdu             Term overlap [classical]               n= 776    0.8s
+  urdu->urdu             Boolean (AND) [classical]              n= 776    0.3s
+  urdu->urdu             Fuzzy (AND) [classical]                n= 776    0.2s
+  urdu->urdu             BIM [classical]                        n= 776    0.8s
+  urdu->urdu             Non-overlapped lists [classical]       n= 776    1.7s
+  urdu->urdu             VSM cosine [classical]                 n= 776    0.3s
+  urdu->urdu             GVSM [classical]                       n= 776    3.2s
+  urdu->urdu             Fuzzy (OR) [classical]                 n= 776    0.3s
+  urdu->urdu             LSI (k=50) [classical]                 n= 776    0.5s
+  urdu->urdu             TF-IDF sum [classical]                 n= 776    1.4s
+  urdu->urdu             BM25                                   n= 776    1.6s
+  urdu->urdu             BM25F (app)                            n= 776    6.5s
+  urdu->urdu             Translit+BM25                          n= 776    0.2s
+  urdu->urdu             Char n-gram TF-IDF                     n= 776    0.6s
+  urdu->urdu             MiniLM-L12 (multilingual)              n= 776    0.1s
+  urdu->urdu             mE5-small                              n= 776    0.1s
+  urdu->urdu             Hybrid RRF: BM25F(app)+mE5-small       n= 776    6.8s
+  urdu->urdu             Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  urdu->urdu             Hybrid RRF: BM25F(app)+MiniLM          n= 776    6.8s
+  roman->urdu            Proximal nodes [classical]             n= 776    0.1s
+  roman->urdu            Overlapped lists [classical]           n= 776    0.1s
+  roman->urdu            BM25 [classical]                       n= 776    0.1s
+  roman->urdu            Extended Boolean (p=2) [classical]     n= 776    0.1s
+  roman->urdu            Term overlap [classical]               n= 776    0.1s
+  roman->urdu            Boolean (AND) [classical]              n= 776    0.1s
+  roman->urdu            Fuzzy (AND) [classical]                n= 776    0.1s
+  roman->urdu            BIM [classical]                        n= 776    0.1s
+  roman->urdu            Non-overlapped lists [classical]       n= 776    0.1s
+  roman->urdu            VSM cosine [classical]                 n= 776    0.1s
+  roman->urdu            GVSM [classical]                       n= 776    0.1s
+  roman->urdu            Fuzzy (OR) [classical]                 n= 776    0.1s
+  roman->urdu            LSI (k=50) [classical]                 n= 776    0.1s
+  roman->urdu            TF-IDF sum [classical]                 n= 776    0.1s
+  roman->urdu            BM25                                   n= 776    0.3s
+  roman->urdu            BM25F (app)                            n= 776   10.5s
+  roman->urdu            Translit+BM25                          n= 776    0.2s
+  roman->urdu            Char n-gram TF-IDF                     n= 776    0.5s
+  roman->urdu            MiniLM-L12 (multilingual)              n= 776    0.1s
+  roman->urdu            mE5-small                              n= 776    0.1s
+  roman->urdu            Hybrid RRF: BM25F(app)+mE5-small       n= 776   10.8s
+  roman->urdu            Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  roman->urdu            Hybrid RRF: BM25F(app)+MiniLM          n= 776   11.3s
+  roman-noisy->urdu      Proximal nodes [classical]             n= 776    0.1s
+  roman-noisy->urdu      Overlapped lists [classical]           n= 776    0.1s
+  roman-noisy->urdu      BM25 [classical]                       n= 776    0.1s
+  roman-noisy->urdu      Extended Boolean (p=2) [classical]     n= 776    0.1s
+  roman-noisy->urdu      Term overlap [classical]               n= 776    0.1s
+  roman-noisy->urdu      Boolean (AND) [classical]              n= 776    0.1s
+  roman-noisy->urdu      Fuzzy (AND) [classical]                n= 776    0.1s
+  roman-noisy->urdu      BIM [classical]                        n= 776    0.1s
+  roman-noisy->urdu      Non-overlapped lists [classical]       n= 776    0.1s
+  roman-noisy->urdu      VSM cosine [classical]                 n= 776    0.1s
+  roman-noisy->urdu      GVSM [classical]                       n= 776    0.1s
+  roman-noisy->urdu      Fuzzy (OR) [classical]                 n= 776    0.1s
+  roman-noisy->urdu      LSI (k=50) [classical]                 n= 776    0.1s
+  roman-noisy->urdu      TF-IDF sum [classical]                 n= 776    0.1s
+  roman-noisy->urdu      BM25                                   n= 776    0.3s
+  roman-noisy->urdu      BM25F (app)                            n= 776   10.9s
+  roman-noisy->urdu      Translit+BM25                          n= 776    0.2s
+  roman-noisy->urdu      Char n-gram TF-IDF                     n= 776    0.5s
+  roman-noisy->urdu      MiniLM-L12 (multilingual)              n= 776    0.1s
+  roman-noisy->urdu      mE5-small                              n= 776    0.1s
+  roman-noisy->urdu      Hybrid RRF: BM25F(app)+mE5-small       n= 776  401.5s
+  roman-noisy->urdu      Hybrid RRF: Translit+BM25+mE5-small    n= 776    0.3s
+  roman-noisy->urdu      Hybrid RRF: BM25F(app)+MiniLM          n= 776   10.4s
+wrote E:\7th Sem\FYP\research_paper\results\taskB_per_query.csv
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  38%|###8      | 76/199 [00:00<00:00, 691.15it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 979.52it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  26%|##5       | 51/199 [00:00<00:00, 488.06it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 1007.95it/s]
+E:\7th Sem\FYP\research_paper\scripts\embed.py:64: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  "dim": m.get_sentence_embedding_dimension(),

@@ -1,0 +1,18 @@
+cluster,size,scenarios,example_goals
+2,110,105,End the conversation politely | Thank the coach for their support. | Thank the cashier and say goodbye. | Thank the librarian and leave | Thank the assistant and say goodbye | Close the conversation politely | Thank the shop assistant and leave | Thank the seller and say goodbye. | Thank the cashier and say goodbye | Thank the teacher and say goodbye | Thank the driver | Politely end the chat | En
+19,6,6,Ask the seller how much the house costs. | Ask how much the book costs | Ask for the price | Ask the price of the car | Ask for the price of the cheapest apples | Ask how much the new part will cost.
+32,3,3,Ask how the friend is doing | Ask how the neighbour is doing
+159,3,3,Share how you feel about the exam result. | Share feelings about the move. | Share how you feel about failing.
+4,2,2,Offer to help find a solution | Offer to wash dishes
+9,2,2,Ask for book recommendations | Ask for a suit recommendation
+17,2,2,Ask what food you need | Ask for some food
+33,2,2,Talk about your work
+44,2,2,Ask if you need help | Ask if the father needs any help
+47,2,2,Tell your father what you enjoyed most | Tell how long you have played chess.
+64,2,2,Ask to try it on | Ask to try on the suit
+65,2,2,Decide to buy | Decide to buy the suit
+80,2,2,Share how you felt during the run | Share how you feel about the project
+92,2,2,Say hello and ask how the friend is
+121,2,2,Ask the friend how they are doing. | Ask how they are doing
+125,2,2,Ask the coach for advice on starting training | Ask the friend for help deciding
+129,2,2,Explain why you want to learn swimming. | Explain why you are selling the house.

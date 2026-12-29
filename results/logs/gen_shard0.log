@@ -1,0 +1,38 @@
+    369322 ok (30/360) friend: Learning to Swim
+   6065980 ok (31/360) shop assistant: Buying Tools
+   5397214 ok (32/360) shop assistant: Finding a Dress
+   6277547 ok (33/360) bank teller: Deposit Savings
+   3259205 ok (34/360) coach: Training Progress
+    838250 ok (35/360) customer: Product Info Chat
+   3982670 ok (36/360) friend: Morning Exercise
+    957123 ok (37/360) mechanic: Car Repair
+   4883235 ok (38/360) mother: Invite Mom to Dinner
+   4636740 ok (39/360) shop assistant: Grocery Purchase
+   2325028 ok (40/360) shopkeeper: Market Shopping
+   1530885 ok (41/360) boss: Accepting Garden Job
+    133464 ok (42/360) customer: Used Car Sale
+    718167 ok (43/360) customer: Vegetable Stall Sale
+   1577325 ok (44/360) librarian: Library Business Research
+   5726976 ok (45/360) mother: Failed Exam Support
+   4427804 ok (46/360) neighbour: Helping with a birthday cake
+    125944 rejected: bad Urdu or Roman Urdu: Say "Can I try this shirt on?"
+   1282901 ok (47/360) shop assistant: Shopping List Check
+   6116769 ok (48/360) shop assistant: Shopping for Clothes
+   2525079 ok (49/360) shop assistant: Car price negotiation
+   3265783 error: ValueError: zip() argument 2 is shorter than argument 1
+   6267637 ok (50/360) cafe worker: Coffee at the cafe
+   2108607 ok (51/360) coach: Swimming Practice
+   2512940 rejected: unsafe content
+   5909201 ok (52/360) customer: Grocery shop help
+   1915146 ok (53/360) father: Returning Home
+    300124 ok (54/360) hairdresser: Hair Salon Visit
+   1997505 ok (55/360) librarian: Finding the Library
+   2912256 rejected: bad Urdu or Roman Urdu: I won the spelling bee!
+     42905 ok (56/360) mother: Exam Prep Talk
+   6223331 ok (57/360) mother: Reading a Letter
+   4092353 ok (58/360) photographer: Photo Session
+  openai/gpt-oss-120b is out of quota for now; next model
+  openai/gpt-oss-20b is out of quota for now; next model
+   1393995 ok (59/360) shopkeeper: Buying a House
+  qwen/qwen3.8-27b is out of quota for now; next model
+59 scenarios generated

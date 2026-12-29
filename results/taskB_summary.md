@@ -8,6 +8,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.341 | 0.505 | 0.564 | 0.413 | 0.721 |
+| Overlapped lists [classical] | 0.328 | 0.526 | 0.577 | 0.414 | 0.733 |
+| BM25 [classical] | 0.351 | 0.526 | 0.585 | 0.432 | 0.749 |
+| Extended Boolean (p=2) [classical] | 0.313 | 0.490 | 0.562 | 0.396 | 0.736 |
+| Term overlap [classical] | 0.264 | 0.431 | 0.505 | 0.344 | 0.708 |
+| Boolean (AND) [classical] | 0.103 | 0.146 | 0.156 | 0.119 | 0.169 |
+| Fuzzy (AND) [classical] | 0.103 | 0.149 | 0.154 | 0.122 | 0.174 |
+| BIM [classical] | 0.328 | 0.500 | 0.562 | 0.402 | 0.713 |
+| Non-overlapped lists [classical] | 0.328 | 0.508 | 0.579 | 0.406 | 0.715 |
+| VSM cosine [classical] | 0.338 | 0.526 | 0.572 | 0.423 | 0.741 |
+| GVSM [classical] | 0.318 | 0.487 | 0.549 | 0.399 | 0.815 |
+| Fuzzy (OR) [classical] | 0.233 | 0.459 | 0.526 | 0.338 | 0.715 |
+| LSI (k=50) [classical] | 0.249 | 0.454 | 0.533 | 0.344 | 0.767 |
+| TF-IDF sum [classical] | 0.338 | 0.518 | 0.579 | 0.419 | 0.741 |
 | BM25 | 0.349 | 0.521 | 0.585 | 0.430 | 0.749 |
 | BM25F (app) | 0.356 | 0.536 | 0.587 | 0.437 | 0.751 |
 | Translit+BM25 | 0.292 | 0.459 | 0.528 | 0.371 | 0.710 |
@@ -22,6 +36,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.343 | 0.506 | 0.568 | 0.415 | 0.731 |
+| Overlapped lists [classical] | 0.331 | 0.530 | 0.583 | 0.418 | 0.740 |
+| BM25 [classical] | 0.349 | 0.527 | 0.595 | 0.433 | 0.754 |
+| Extended Boolean (p=2) [classical] | 0.314 | 0.497 | 0.568 | 0.399 | 0.740 |
+| Term overlap [classical] | 0.275 | 0.447 | 0.512 | 0.354 | 0.716 |
+| Boolean (AND) [classical] | 0.107 | 0.154 | 0.163 | 0.123 | 0.172 |
+| Fuzzy (AND) [classical] | 0.104 | 0.154 | 0.160 | 0.124 | 0.175 |
+| BIM [classical] | 0.334 | 0.503 | 0.571 | 0.407 | 0.722 |
+| Non-overlapped lists [classical] | 0.334 | 0.512 | 0.592 | 0.411 | 0.725 |
+| VSM cosine [classical] | 0.337 | 0.530 | 0.580 | 0.424 | 0.749 |
+| GVSM [classical] | 0.311 | 0.488 | 0.553 | 0.395 | 0.811 |
+| Fuzzy (OR) [classical] | 0.234 | 0.462 | 0.524 | 0.337 | 0.722 |
+| LSI (k=50) [classical] | 0.249 | 0.459 | 0.544 | 0.346 | 0.763 |
+| TF-IDF sum [classical] | 0.334 | 0.518 | 0.583 | 0.415 | 0.749 |
 | BM25 | 0.349 | 0.524 | 0.595 | 0.432 | 0.754 |
 | BM25F (app) | 0.355 | 0.541 | 0.595 | 0.438 | 0.757 |
 | Translit+BM25 | 0.302 | 0.459 | 0.536 | 0.376 | 0.731 |
@@ -36,6 +64,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.333 | 0.500 | 0.551 | 0.408 | 0.733 |
+| Overlapped lists [classical] | 0.351 | 0.521 | 0.569 | 0.424 | 0.744 |
+| BM25 [classical] | 0.356 | 0.528 | 0.585 | 0.433 | 0.756 |
+| Extended Boolean (p=2) [classical] | 0.300 | 0.472 | 0.549 | 0.383 | 0.756 |
+| Term overlap [classical] | 0.267 | 0.421 | 0.485 | 0.345 | 0.718 |
+| Boolean (AND) [classical] | 0.087 | 0.121 | 0.128 | 0.101 | 0.136 |
+| Fuzzy (AND) [classical] | 0.092 | 0.121 | 0.126 | 0.105 | 0.138 |
+| BIM [classical] | 0.321 | 0.487 | 0.551 | 0.400 | 0.723 |
+| Non-overlapped lists [classical] | 0.318 | 0.523 | 0.572 | 0.406 | 0.726 |
+| VSM cosine [classical] | 0.344 | 0.533 | 0.572 | 0.426 | 0.749 |
+| GVSM [classical] | 0.287 | 0.451 | 0.526 | 0.367 | 0.813 |
+| Fuzzy (OR) [classical] | 0.154 | 0.405 | 0.482 | 0.269 | 0.713 |
+| LSI (k=50) [classical] | 0.233 | 0.423 | 0.521 | 0.328 | 0.772 |
+| TF-IDF sum [classical] | 0.338 | 0.503 | 0.567 | 0.415 | 0.741 |
 | BM25 | 0.362 | 0.521 | 0.585 | 0.435 | 0.754 |
 | BM25F (app) | 0.362 | 0.526 | 0.579 | 0.438 | 0.754 |
 | Translit+BM25 | 0.269 | 0.441 | 0.510 | 0.353 | 0.713 |
@@ -50,6 +92,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.277 | 0.421 | 0.467 | 0.342 | 0.587 |
+| Overlapped lists [classical] | 0.262 | 0.446 | 0.477 | 0.343 | 0.613 |
+| BM25 [classical] | 0.297 | 0.426 | 0.479 | 0.360 | 0.621 |
+| Extended Boolean (p=2) [classical] | 0.267 | 0.428 | 0.477 | 0.338 | 0.618 |
+| Term overlap [classical] | 0.246 | 0.374 | 0.433 | 0.310 | 0.587 |
+| Boolean (AND) [classical] | 0.126 | 0.167 | 0.177 | 0.144 | 0.215 |
+| Fuzzy (AND) [classical] | 0.126 | 0.164 | 0.179 | 0.143 | 0.215 |
+| BIM [classical] | 0.272 | 0.421 | 0.469 | 0.337 | 0.590 |
+| Non-overlapped lists [classical] | 0.274 | 0.415 | 0.472 | 0.339 | 0.587 |
+| VSM cosine [classical] | 0.272 | 0.428 | 0.485 | 0.344 | 0.615 |
+| GVSM [classical] | 0.259 | 0.408 | 0.451 | 0.335 | 0.738 |
+| Fuzzy (OR) [classical] | 0.174 | 0.377 | 0.444 | 0.269 | 0.592 |
+| LSI (k=50) [classical] | 0.210 | 0.395 | 0.464 | 0.296 | 0.690 |
+| TF-IDF sum [classical] | 0.264 | 0.438 | 0.477 | 0.344 | 0.615 |
 | BM25 | 0.300 | 0.426 | 0.479 | 0.361 | 0.618 |
 | BM25F (app) | 0.310 | 0.492 | 0.554 | 0.395 | 0.751 |
 | Translit+BM25 | 0.295 | 0.459 | 0.528 | 0.373 | 0.708 |
@@ -64,6 +120,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.275 | 0.426 | 0.473 | 0.343 | 0.595 |
+| Overlapped lists [classical] | 0.260 | 0.450 | 0.485 | 0.344 | 0.618 |
+| BM25 [classical] | 0.296 | 0.426 | 0.488 | 0.360 | 0.630 |
+| Extended Boolean (p=2) [classical] | 0.263 | 0.435 | 0.485 | 0.338 | 0.624 |
+| Term overlap [classical] | 0.243 | 0.379 | 0.438 | 0.309 | 0.595 |
+| Boolean (AND) [classical] | 0.115 | 0.157 | 0.166 | 0.133 | 0.204 |
+| Fuzzy (AND) [classical] | 0.115 | 0.151 | 0.169 | 0.132 | 0.201 |
+| BIM [classical] | 0.269 | 0.426 | 0.476 | 0.337 | 0.598 |
+| Non-overlapped lists [classical] | 0.272 | 0.420 | 0.479 | 0.339 | 0.595 |
+| VSM cosine [classical] | 0.269 | 0.429 | 0.494 | 0.344 | 0.624 |
+| GVSM [classical] | 0.254 | 0.405 | 0.453 | 0.331 | 0.737 |
+| Fuzzy (OR) [classical] | 0.169 | 0.379 | 0.444 | 0.265 | 0.598 |
+| LSI (k=50) [classical] | 0.201 | 0.391 | 0.467 | 0.289 | 0.692 |
+| TF-IDF sum [classical] | 0.257 | 0.438 | 0.482 | 0.339 | 0.621 |
 | BM25 | 0.299 | 0.426 | 0.488 | 0.361 | 0.627 |
 | BM25F (app) | 0.308 | 0.497 | 0.559 | 0.396 | 0.757 |
 | Translit+BM25 | 0.305 | 0.459 | 0.536 | 0.379 | 0.728 |
@@ -78,6 +148,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.338 | 0.508 | 0.567 | 0.416 | 0.708 |
+| Overlapped lists [classical] | 0.341 | 0.528 | 0.577 | 0.422 | 0.713 |
+| BM25 [classical] | 0.354 | 0.531 | 0.587 | 0.436 | 0.726 |
+| Extended Boolean (p=2) [classical] | 0.300 | 0.497 | 0.554 | 0.389 | 0.718 |
+| Term overlap [classical] | 0.269 | 0.454 | 0.521 | 0.354 | 0.695 |
+| Boolean (AND) [classical] | 0.108 | 0.154 | 0.162 | 0.125 | 0.167 |
+| Fuzzy (AND) [classical] | 0.105 | 0.154 | 0.156 | 0.127 | 0.172 |
+| BIM [classical] | 0.326 | 0.503 | 0.567 | 0.405 | 0.700 |
+| Non-overlapped lists [classical] | 0.323 | 0.515 | 0.587 | 0.409 | 0.700 |
+| VSM cosine [classical] | 0.338 | 0.528 | 0.574 | 0.427 | 0.723 |
+| GVSM [classical] | 0.287 | 0.456 | 0.544 | 0.375 | 0.792 |
+| Fuzzy (OR) [classical] | 0.210 | 0.459 | 0.536 | 0.325 | 0.682 |
+| LSI (k=50) [classical] | 0.254 | 0.444 | 0.526 | 0.345 | 0.767 |
+| TF-IDF sum [classical] | 0.328 | 0.515 | 0.574 | 0.411 | 0.713 |
 | BM25 | 0.356 | 0.526 | 0.587 | 0.436 | 0.723 |
 | BM25F (app) | 0.351 | 0.541 | 0.587 | 0.436 | 0.731 |
 | Translit+BM25 | 0.305 | 0.472 | 0.531 | 0.382 | 0.710 |
@@ -92,6 +176,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.340 | 0.497 | 0.556 | 0.411 | 0.722 |
+| Overlapped lists [classical] | 0.337 | 0.521 | 0.568 | 0.416 | 0.725 |
+| BM25 [classical] | 0.352 | 0.521 | 0.577 | 0.432 | 0.737 |
+| Extended Boolean (p=2) [classical] | 0.290 | 0.485 | 0.541 | 0.379 | 0.728 |
+| Term overlap [classical] | 0.269 | 0.438 | 0.503 | 0.347 | 0.704 |
+| Boolean (AND) [classical] | 0.104 | 0.154 | 0.163 | 0.122 | 0.172 |
+| Fuzzy (AND) [classical] | 0.098 | 0.154 | 0.157 | 0.123 | 0.175 |
+| BIM [classical] | 0.328 | 0.491 | 0.556 | 0.400 | 0.713 |
+| Non-overlapped lists [classical] | 0.325 | 0.506 | 0.580 | 0.405 | 0.713 |
+| VSM cosine [classical] | 0.334 | 0.515 | 0.565 | 0.421 | 0.734 |
+| GVSM [classical] | 0.284 | 0.438 | 0.527 | 0.367 | 0.787 |
+| Fuzzy (OR) [classical] | 0.207 | 0.447 | 0.521 | 0.318 | 0.692 |
+| LSI (k=50) [classical] | 0.251 | 0.426 | 0.509 | 0.340 | 0.763 |
+| TF-IDF sum [classical] | 0.322 | 0.506 | 0.565 | 0.403 | 0.725 |
 | BM25 | 0.355 | 0.515 | 0.577 | 0.433 | 0.734 |
 | BM25F (app) | 0.343 | 0.530 | 0.577 | 0.429 | 0.743 |
 | Translit+BM25 | 0.308 | 0.467 | 0.530 | 0.381 | 0.734 |
@@ -106,6 +204,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.021 | 0.026 | 0.026 | 0.022 | 0.026 |
+| Overlapped lists [classical] | 0.021 | 0.026 | 0.026 | 0.022 | 0.026 |
+| BM25 [classical] | 0.021 | 0.026 | 0.026 | 0.022 | 0.026 |
+| Extended Boolean (p=2) [classical] | 0.018 | 0.026 | 0.026 | 0.021 | 0.026 |
+| Term overlap [classical] | 0.021 | 0.026 | 0.026 | 0.022 | 0.026 |
+| Boolean (AND) [classical] | 0.021 | 0.026 | 0.026 | 0.022 | 0.026 |
+| Fuzzy (AND) [classical] | 0.018 | 0.026 | 0.026 | 0.021 | 0.026 |
+| BIM [classical] | 0.021 | 0.026 | 0.026 | 0.022 | 0.026 |
+| Non-overlapped lists [classical] | 0.021 | 0.026 | 0.026 | 0.022 | 0.026 |
+| VSM cosine [classical] | 0.018 | 0.026 | 0.026 | 0.021 | 0.026 |
+| GVSM [classical] | 0.018 | 0.026 | 0.026 | 0.021 | 0.026 |
+| Fuzzy (OR) [classical] | 0.015 | 0.026 | 0.026 | 0.020 | 0.026 |
+| LSI (k=50) [classical] | 0.018 | 0.023 | 0.026 | 0.020 | 0.026 |
+| TF-IDF sum [classical] | 0.021 | 0.026 | 0.026 | 0.022 | 0.026 |
 | BM25 | 0.021 | 0.026 | 0.026 | 0.022 | 0.026 |
 | BM25F (app) | 0.021 | 0.026 | 0.026 | 0.022 | 0.026 |
 | Translit+BM25 | 0.213 | 0.377 | 0.438 | 0.289 | 0.644 |
@@ -120,6 +232,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.279 | 0.431 | 0.482 | 0.348 | 0.577 |
+| Overlapped lists [classical] | 0.267 | 0.446 | 0.485 | 0.348 | 0.597 |
+| BM25 [classical] | 0.295 | 0.433 | 0.487 | 0.362 | 0.603 |
+| Extended Boolean (p=2) [classical] | 0.262 | 0.428 | 0.490 | 0.340 | 0.603 |
+| Term overlap [classical] | 0.249 | 0.385 | 0.444 | 0.316 | 0.577 |
+| Boolean (AND) [classical] | 0.128 | 0.172 | 0.179 | 0.147 | 0.210 |
+| Fuzzy (AND) [classical] | 0.121 | 0.169 | 0.187 | 0.145 | 0.208 |
+| BIM [classical] | 0.272 | 0.428 | 0.482 | 0.341 | 0.579 |
+| Non-overlapped lists [classical] | 0.272 | 0.426 | 0.485 | 0.342 | 0.574 |
+| VSM cosine [classical] | 0.274 | 0.444 | 0.490 | 0.351 | 0.603 |
+| GVSM [classical] | 0.262 | 0.390 | 0.477 | 0.335 | 0.733 |
+| Fuzzy (OR) [classical] | 0.179 | 0.390 | 0.467 | 0.276 | 0.574 |
+| LSI (k=50) [classical] | 0.200 | 0.374 | 0.451 | 0.288 | 0.682 |
+| TF-IDF sum [classical] | 0.264 | 0.433 | 0.482 | 0.345 | 0.595 |
 | BM25 | 0.297 | 0.433 | 0.490 | 0.364 | 0.600 |
 | BM25F (app) | 0.313 | 0.505 | 0.559 | 0.399 | 0.736 |
 | Translit+BM25 | 0.308 | 0.472 | 0.531 | 0.384 | 0.710 |
@@ -134,6 +260,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.275 | 0.420 | 0.473 | 0.340 | 0.586 |
+| Overlapped lists [classical] | 0.266 | 0.438 | 0.476 | 0.343 | 0.604 |
+| BM25 [classical] | 0.293 | 0.426 | 0.476 | 0.358 | 0.609 |
+| Extended Boolean (p=2) [classical] | 0.254 | 0.423 | 0.482 | 0.334 | 0.612 |
+| Term overlap [classical] | 0.240 | 0.373 | 0.429 | 0.305 | 0.586 |
+| Boolean (AND) [classical] | 0.115 | 0.157 | 0.166 | 0.133 | 0.204 |
+| Fuzzy (AND) [classical] | 0.107 | 0.157 | 0.175 | 0.131 | 0.198 |
+| BIM [classical] | 0.266 | 0.417 | 0.473 | 0.333 | 0.589 |
+| Non-overlapped lists [classical] | 0.266 | 0.414 | 0.476 | 0.333 | 0.583 |
+| VSM cosine [classical] | 0.272 | 0.435 | 0.482 | 0.348 | 0.612 |
+| GVSM [classical] | 0.249 | 0.373 | 0.459 | 0.321 | 0.731 |
+| Fuzzy (OR) [classical] | 0.172 | 0.379 | 0.456 | 0.267 | 0.580 |
+| LSI (k=50) [classical] | 0.186 | 0.358 | 0.435 | 0.274 | 0.683 |
+| TF-IDF sum [classical] | 0.263 | 0.423 | 0.473 | 0.340 | 0.601 |
 | BM25 | 0.296 | 0.426 | 0.479 | 0.360 | 0.607 |
 | BM25F (app) | 0.308 | 0.494 | 0.544 | 0.392 | 0.746 |
 | Translit+BM25 | 0.311 | 0.467 | 0.530 | 0.384 | 0.734 |
@@ -148,6 +288,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.333 | 0.500 | 0.551 | 0.408 | 0.733 |
+| Overlapped lists [classical] | 0.351 | 0.521 | 0.569 | 0.424 | 0.744 |
+| BM25 [classical] | 0.359 | 0.528 | 0.577 | 0.438 | 0.759 |
+| Extended Boolean (p=2) [classical] | 0.285 | 0.467 | 0.556 | 0.374 | 0.762 |
+| Term overlap [classical] | 0.267 | 0.421 | 0.485 | 0.345 | 0.718 |
+| Boolean (AND) [classical] | 0.087 | 0.121 | 0.128 | 0.101 | 0.136 |
+| Fuzzy (AND) [classical] | 0.090 | 0.121 | 0.123 | 0.104 | 0.138 |
+| BIM [classical] | 0.321 | 0.487 | 0.551 | 0.400 | 0.723 |
+| Non-overlapped lists [classical] | 0.318 | 0.523 | 0.572 | 0.407 | 0.726 |
+| VSM cosine [classical] | 0.341 | 0.533 | 0.577 | 0.428 | 0.749 |
+| GVSM [classical] | 0.279 | 0.444 | 0.513 | 0.362 | 0.808 |
+| Fuzzy (OR) [classical] | 0.208 | 0.436 | 0.515 | 0.319 | 0.718 |
+| LSI (k=50) [classical] | 0.221 | 0.421 | 0.505 | 0.316 | 0.756 |
+| TF-IDF sum [classical] | 0.338 | 0.503 | 0.567 | 0.416 | 0.741 |
 | BM25 | 0.362 | 0.521 | 0.574 | 0.436 | 0.759 |
 | BM25F (app) | 0.359 | 0.526 | 0.579 | 0.437 | 0.749 |
 | Translit+BM25 | 0.292 | 0.459 | 0.523 | 0.371 | 0.718 |
@@ -162,6 +316,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
+| Overlapped lists [classical] | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
+| BM25 [classical] | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
+| Extended Boolean (p=2) [classical] | 0.018 | 0.026 | 0.026 | 0.022 | 0.026 |
+| Term overlap [classical] | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
+| Boolean (AND) [classical] | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
+| Fuzzy (AND) [classical] | 0.018 | 0.026 | 0.026 | 0.022 | 0.026 |
+| BIM [classical] | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
+| Non-overlapped lists [classical] | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
+| VSM cosine [classical] | 0.018 | 0.026 | 0.026 | 0.022 | 0.026 |
+| GVSM [classical] | 0.023 | 0.028 | 0.028 | 0.025 | 0.026 |
+| Fuzzy (OR) [classical] | 0.018 | 0.026 | 0.026 | 0.022 | 0.026 |
+| LSI (k=50) [classical] | 0.018 | 0.026 | 0.026 | 0.022 | 0.031 |
+| TF-IDF sum [classical] | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
 | BM25 | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
 | BM25F (app) | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
 | Translit+BM25 | 0.195 | 0.382 | 0.431 | 0.277 | 0.631 |
@@ -176,6 +344,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
+| Overlapped lists [classical] | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
+| BM25 [classical] | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
+| Extended Boolean (p=2) [classical] | 0.018 | 0.027 | 0.027 | 0.022 | 0.027 |
+| Term overlap [classical] | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
+| Boolean (AND) [classical] | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
+| Fuzzy (AND) [classical] | 0.018 | 0.027 | 0.027 | 0.022 | 0.027 |
+| BIM [classical] | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
+| Non-overlapped lists [classical] | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
+| VSM cosine [classical] | 0.018 | 0.027 | 0.027 | 0.022 | 0.027 |
+| GVSM [classical] | 0.024 | 0.030 | 0.030 | 0.026 | 0.027 |
+| Fuzzy (OR) [classical] | 0.018 | 0.027 | 0.027 | 0.022 | 0.027 |
+| LSI (k=50) [classical] | 0.018 | 0.027 | 0.027 | 0.022 | 0.033 |
+| TF-IDF sum [classical] | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
 | BM25 | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
 | BM25F (app) | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
 | **Translit+BM25** | 0.216 | 0.405 | 0.462 | **0.300** | 0.683 |
@@ -190,6 +372,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.018 | 0.023 | 0.023 | 0.021 | 0.023 |
+| Overlapped lists [classical] | 0.018 | 0.023 | 0.023 | 0.021 | 0.023 |
+| BM25 [classical] | 0.018 | 0.023 | 0.023 | 0.021 | 0.023 |
+| Extended Boolean (p=2) [classical] | 0.015 | 0.023 | 0.023 | 0.019 | 0.023 |
+| Term overlap [classical] | 0.018 | 0.023 | 0.023 | 0.021 | 0.023 |
+| Boolean (AND) [classical] | 0.018 | 0.023 | 0.023 | 0.021 | 0.023 |
+| Fuzzy (AND) [classical] | 0.015 | 0.023 | 0.023 | 0.019 | 0.023 |
+| BIM [classical] | 0.018 | 0.023 | 0.023 | 0.021 | 0.023 |
+| Non-overlapped lists [classical] | 0.018 | 0.023 | 0.023 | 0.021 | 0.023 |
+| VSM cosine [classical] | 0.015 | 0.023 | 0.023 | 0.019 | 0.023 |
+| GVSM [classical] | 0.021 | 0.026 | 0.026 | 0.022 | 0.023 |
+| Fuzzy (OR) [classical] | 0.015 | 0.023 | 0.023 | 0.019 | 0.023 |
+| LSI (k=50) [classical] | 0.015 | 0.023 | 0.023 | 0.019 | 0.028 |
+| TF-IDF sum [classical] | 0.018 | 0.023 | 0.023 | 0.021 | 0.023 |
 | BM25 | 0.018 | 0.023 | 0.023 | 0.021 | 0.023 |
 | BM25F (app) | 0.021 | 0.026 | 0.026 | 0.023 | 0.026 |
 | **Translit+BM25** | 0.197 | 0.385 | 0.433 | **0.280** | 0.631 |
@@ -204,6 +400,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.018 | 0.024 | 0.024 | 0.021 | 0.024 |
+| Overlapped lists [classical] | 0.018 | 0.024 | 0.024 | 0.021 | 0.024 |
+| BM25 [classical] | 0.018 | 0.024 | 0.024 | 0.021 | 0.024 |
+| Extended Boolean (p=2) [classical] | 0.015 | 0.024 | 0.024 | 0.019 | 0.024 |
+| Term overlap [classical] | 0.018 | 0.024 | 0.024 | 0.021 | 0.024 |
+| Boolean (AND) [classical] | 0.018 | 0.024 | 0.024 | 0.021 | 0.024 |
+| Fuzzy (AND) [classical] | 0.015 | 0.024 | 0.024 | 0.019 | 0.024 |
+| BIM [classical] | 0.018 | 0.024 | 0.024 | 0.021 | 0.024 |
+| Non-overlapped lists [classical] | 0.018 | 0.024 | 0.024 | 0.021 | 0.024 |
+| VSM cosine [classical] | 0.015 | 0.024 | 0.024 | 0.019 | 0.024 |
+| GVSM [classical] | 0.021 | 0.027 | 0.027 | 0.023 | 0.024 |
+| Fuzzy (OR) [classical] | 0.015 | 0.024 | 0.024 | 0.019 | 0.024 |
+| LSI (k=50) [classical] | 0.015 | 0.024 | 0.024 | 0.019 | 0.030 |
+| TF-IDF sum [classical] | 0.018 | 0.024 | 0.024 | 0.021 | 0.024 |
 | BM25 | 0.018 | 0.024 | 0.024 | 0.021 | 0.024 |
 | BM25F (app) | 0.021 | 0.027 | 0.027 | 0.024 | 0.027 |
 | **Translit+BM25** | 0.219 | 0.408 | 0.464 | **0.304** | 0.683 |
@@ -220,6 +430,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.223 | 0.383 | 0.441 | 0.292 | 0.557 |
+| Overlapped lists [classical] | 0.222 | 0.381 | 0.438 | 0.291 | 0.554 |
+| BM25 [classical] | 0.244 | 0.398 | 0.450 | 0.311 | 0.555 |
+| Extended Boolean (p=2) [classical] | 0.227 | 0.383 | 0.442 | 0.297 | 0.559 |
+| Term overlap [classical] | 0.197 | 0.343 | 0.407 | 0.264 | 0.555 |
+| Boolean (AND) [classical] | 0.058 | 0.097 | 0.104 | 0.073 | 0.119 |
+| Fuzzy (AND) [classical] | 0.070 | 0.094 | 0.103 | 0.081 | 0.122 |
+| BIM [classical] | 0.223 | 0.383 | 0.441 | 0.292 | 0.557 |
+| Non-overlapped lists [classical] | 0.222 | 0.381 | 0.438 | 0.291 | 0.554 |
+| VSM cosine [classical] | 0.249 | 0.394 | 0.452 | 0.316 | 0.553 |
+| GVSM [classical] | 0.192 | 0.334 | 0.401 | 0.264 | 0.677 |
+| Fuzzy (OR) [classical] | 0.166 | 0.357 | 0.430 | 0.251 | 0.541 |
+| LSI (k=50) [classical] | 0.157 | 0.317 | 0.390 | 0.237 | 0.640 |
+| TF-IDF sum [classical] | 0.235 | 0.396 | 0.446 | 0.305 | 0.553 |
 | BM25 | 0.240 | 0.398 | 0.450 | 0.308 | 0.554 |
 | BM25F (app) | 0.235 | 0.398 | 0.459 | 0.309 | 0.572 |
 | Translit+BM25 | 0.213 | 0.345 | 0.410 | 0.275 | 0.561 |
@@ -234,6 +458,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.212 | 0.373 | 0.434 | 0.283 | 0.551 |
+| Overlapped lists [classical] | 0.211 | 0.373 | 0.431 | 0.281 | 0.550 |
+| BM25 [classical] | 0.230 | 0.383 | 0.441 | 0.298 | 0.548 |
+| Extended Boolean (p=2) [classical] | 0.212 | 0.370 | 0.437 | 0.284 | 0.553 |
+| Term overlap [classical] | 0.190 | 0.330 | 0.400 | 0.256 | 0.550 |
+| Boolean (AND) [classical] | 0.046 | 0.083 | 0.091 | 0.061 | 0.103 |
+| Fuzzy (AND) [classical] | 0.052 | 0.079 | 0.089 | 0.065 | 0.105 |
+| BIM [classical] | 0.212 | 0.373 | 0.434 | 0.283 | 0.551 |
+| Non-overlapped lists [classical] | 0.211 | 0.373 | 0.431 | 0.281 | 0.550 |
+| VSM cosine [classical] | 0.232 | 0.380 | 0.446 | 0.301 | 0.547 |
+| GVSM [classical] | 0.171 | 0.309 | 0.385 | 0.244 | 0.673 |
+| Fuzzy (OR) [classical] | 0.153 | 0.342 | 0.423 | 0.238 | 0.538 |
+| LSI (k=50) [classical] | 0.143 | 0.299 | 0.373 | 0.220 | 0.639 |
+| TF-IDF sum [classical] | 0.223 | 0.385 | 0.437 | 0.294 | 0.548 |
 | BM25 | 0.224 | 0.383 | 0.441 | 0.294 | 0.547 |
 | BM25F (app) | 0.218 | 0.382 | 0.449 | 0.294 | 0.565 |
 | Translit+BM25 | 0.208 | 0.337 | 0.407 | 0.270 | 0.572 |
@@ -248,6 +486,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.218 | 0.349 | 0.412 | 0.280 | 0.546 |
+| Overlapped lists [classical] | 0.220 | 0.353 | 0.419 | 0.283 | 0.544 |
+| BM25 [classical] | 0.224 | 0.362 | 0.424 | 0.291 | 0.549 |
+| Extended Boolean (p=2) [classical] | 0.175 | 0.322 | 0.398 | 0.248 | 0.554 |
+| Term overlap [classical] | 0.184 | 0.305 | 0.376 | 0.245 | 0.539 |
+| Boolean (AND) [classical] | 0.036 | 0.054 | 0.058 | 0.044 | 0.076 |
+| Fuzzy (AND) [classical] | 0.037 | 0.052 | 0.057 | 0.044 | 0.077 |
+| BIM [classical] | 0.216 | 0.348 | 0.412 | 0.279 | 0.546 |
+| Non-overlapped lists [classical] | 0.220 | 0.353 | 0.419 | 0.283 | 0.544 |
+| VSM cosine [classical] | 0.223 | 0.365 | 0.434 | 0.291 | 0.548 |
+| GVSM [classical] | 0.157 | 0.284 | 0.360 | 0.224 | 0.669 |
+| Fuzzy (OR) [classical] | 0.079 | 0.233 | 0.361 | 0.161 | 0.530 |
+| LSI (k=50) [classical] | 0.121 | 0.271 | 0.347 | 0.195 | 0.631 |
+| TF-IDF sum [classical] | 0.196 | 0.352 | 0.418 | 0.269 | 0.544 |
 | BM25 | 0.231 | 0.357 | 0.425 | 0.293 | 0.549 |
 | BM25F (app) | 0.227 | 0.363 | 0.439 | 0.294 | 0.567 |
 | Translit+BM25 | 0.195 | 0.338 | 0.405 | 0.262 | 0.562 |
@@ -262,6 +514,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.177 | 0.287 | 0.338 | 0.228 | 0.421 |
+| Overlapped lists [classical] | 0.177 | 0.286 | 0.338 | 0.228 | 0.420 |
+| BM25 [classical] | 0.175 | 0.307 | 0.351 | 0.234 | 0.420 |
+| Extended Boolean (p=2) [classical] | 0.173 | 0.302 | 0.351 | 0.230 | 0.429 |
+| Term overlap [classical] | 0.159 | 0.264 | 0.320 | 0.208 | 0.420 |
+| Boolean (AND) [classical] | 0.072 | 0.102 | 0.117 | 0.087 | 0.142 |
+| Fuzzy (AND) [classical] | 0.080 | 0.106 | 0.121 | 0.093 | 0.147 |
+| BIM [classical] | 0.177 | 0.287 | 0.338 | 0.228 | 0.421 |
+| Non-overlapped lists [classical] | 0.177 | 0.286 | 0.338 | 0.228 | 0.420 |
+| VSM cosine [classical] | 0.182 | 0.312 | 0.352 | 0.239 | 0.418 |
+| GVSM [classical] | 0.159 | 0.284 | 0.330 | 0.220 | 0.577 |
+| Fuzzy (OR) [classical] | 0.138 | 0.286 | 0.339 | 0.203 | 0.414 |
+| LSI (k=50) [classical] | 0.129 | 0.259 | 0.314 | 0.193 | 0.536 |
+| TF-IDF sum [classical] | 0.178 | 0.293 | 0.341 | 0.233 | 0.419 |
 | BM25 | 0.175 | 0.309 | 0.352 | 0.234 | 0.419 |
 | BM25F (app) | 0.205 | 0.351 | 0.419 | 0.274 | 0.553 |
 | Translit+BM25 | 0.213 | 0.345 | 0.410 | 0.275 | 0.561 |
@@ -276,6 +542,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.174 | 0.285 | 0.334 | 0.226 | 0.416 |
+| Overlapped lists [classical] | 0.174 | 0.285 | 0.334 | 0.226 | 0.416 |
+| BM25 [classical] | 0.168 | 0.302 | 0.346 | 0.228 | 0.416 |
+| Extended Boolean (p=2) [classical] | 0.165 | 0.297 | 0.351 | 0.223 | 0.423 |
+| Term overlap [classical] | 0.158 | 0.260 | 0.315 | 0.206 | 0.415 |
+| Boolean (AND) [classical] | 0.065 | 0.094 | 0.107 | 0.080 | 0.129 |
+| Fuzzy (AND) [classical] | 0.068 | 0.095 | 0.111 | 0.082 | 0.134 |
+| BIM [classical] | 0.174 | 0.285 | 0.334 | 0.226 | 0.416 |
+| Non-overlapped lists [classical] | 0.174 | 0.285 | 0.334 | 0.226 | 0.416 |
+| VSM cosine [classical] | 0.175 | 0.308 | 0.348 | 0.233 | 0.415 |
+| GVSM [classical] | 0.155 | 0.270 | 0.318 | 0.214 | 0.577 |
+| Fuzzy (OR) [classical] | 0.131 | 0.279 | 0.337 | 0.197 | 0.410 |
+| LSI (k=50) [classical] | 0.123 | 0.248 | 0.305 | 0.185 | 0.547 |
+| TF-IDF sum [classical] | 0.172 | 0.290 | 0.336 | 0.228 | 0.415 |
 | BM25 | 0.168 | 0.303 | 0.346 | 0.228 | 0.415 |
 | BM25F (app) | 0.195 | 0.336 | 0.407 | 0.264 | 0.550 |
 | Translit+BM25 | 0.208 | 0.337 | 0.407 | 0.271 | 0.572 |
@@ -290,6 +570,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.218 | 0.365 | 0.415 | 0.281 | 0.515 |
+| Overlapped lists [classical] | 0.216 | 0.363 | 0.412 | 0.279 | 0.513 |
+| BM25 [classical] | 0.220 | 0.361 | 0.418 | 0.284 | 0.515 |
+| Extended Boolean (p=2) [classical] | 0.206 | 0.345 | 0.412 | 0.271 | 0.513 |
+| Term overlap [classical] | 0.189 | 0.326 | 0.381 | 0.252 | 0.514 |
+| Boolean (AND) [classical] | 0.061 | 0.094 | 0.101 | 0.074 | 0.108 |
+| Fuzzy (AND) [classical] | 0.061 | 0.091 | 0.097 | 0.074 | 0.111 |
+| BIM [classical] | 0.218 | 0.365 | 0.415 | 0.281 | 0.515 |
+| Non-overlapped lists [classical] | 0.216 | 0.363 | 0.412 | 0.279 | 0.513 |
+| VSM cosine [classical] | 0.224 | 0.356 | 0.415 | 0.286 | 0.514 |
+| GVSM [classical] | 0.149 | 0.262 | 0.322 | 0.211 | 0.629 |
+| Fuzzy (OR) [classical] | 0.140 | 0.313 | 0.398 | 0.222 | 0.500 |
+| LSI (k=50) [classical] | 0.125 | 0.236 | 0.320 | 0.188 | 0.571 |
+| TF-IDF sum [classical] | 0.197 | 0.362 | 0.412 | 0.269 | 0.513 |
 | BM25 | 0.223 | 0.357 | 0.419 | 0.286 | 0.513 |
 | BM25F (app) | 0.226 | 0.361 | 0.427 | 0.291 | 0.528 |
 | Translit+BM25 | 0.214 | 0.325 | 0.389 | 0.269 | 0.540 |
@@ -304,6 +598,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.214 | 0.371 | 0.426 | 0.281 | 0.538 |
+| Overlapped lists [classical] | 0.212 | 0.371 | 0.423 | 0.280 | 0.536 |
+| BM25 [classical] | 0.215 | 0.367 | 0.431 | 0.284 | 0.538 |
+| Extended Boolean (p=2) [classical] | 0.202 | 0.348 | 0.425 | 0.271 | 0.535 |
+| Term overlap [classical] | 0.187 | 0.327 | 0.389 | 0.252 | 0.536 |
+| Boolean (AND) [classical] | 0.046 | 0.083 | 0.091 | 0.061 | 0.101 |
+| Fuzzy (AND) [classical] | 0.048 | 0.080 | 0.086 | 0.062 | 0.104 |
+| BIM [classical] | 0.214 | 0.371 | 0.426 | 0.281 | 0.538 |
+| Non-overlapped lists [classical] | 0.212 | 0.371 | 0.423 | 0.280 | 0.536 |
+| VSM cosine [classical] | 0.220 | 0.361 | 0.428 | 0.286 | 0.536 |
+| GVSM [classical] | 0.140 | 0.257 | 0.318 | 0.203 | 0.642 |
+| Fuzzy (OR) [classical] | 0.131 | 0.311 | 0.409 | 0.217 | 0.522 |
+| LSI (k=50) [classical] | 0.113 | 0.230 | 0.319 | 0.181 | 0.582 |
+| TF-IDF sum [classical] | 0.192 | 0.370 | 0.423 | 0.269 | 0.536 |
 | BM25 | 0.218 | 0.363 | 0.432 | 0.286 | 0.535 |
 | BM25F (app) | 0.221 | 0.367 | 0.440 | 0.291 | 0.550 |
 | Translit+BM25 | 0.217 | 0.328 | 0.403 | 0.274 | 0.566 |
@@ -318,6 +626,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Overlapped lists [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| BM25 [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Extended Boolean (p=2) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Term overlap [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Boolean (AND) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Fuzzy (AND) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| BIM [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Non-overlapped lists [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| VSM cosine [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| GVSM [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.001 |
+| Fuzzy (OR) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| LSI (k=50) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| TF-IDF sum [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | BM25 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | BM25F (app) | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | Translit+BM25 | 0.143 | 0.269 | 0.339 | 0.204 | 0.508 |
@@ -332,6 +654,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.171 | 0.274 | 0.317 | 0.220 | 0.384 |
+| Overlapped lists [classical] | 0.171 | 0.273 | 0.317 | 0.219 | 0.383 |
+| BM25 [classical] | 0.169 | 0.285 | 0.326 | 0.222 | 0.384 |
+| Extended Boolean (p=2) [classical] | 0.164 | 0.280 | 0.318 | 0.214 | 0.381 |
+| Term overlap [classical] | 0.153 | 0.249 | 0.298 | 0.199 | 0.383 |
+| Boolean (AND) [classical] | 0.071 | 0.097 | 0.110 | 0.084 | 0.125 |
+| Fuzzy (AND) [classical] | 0.068 | 0.102 | 0.111 | 0.083 | 0.128 |
+| BIM [classical] | 0.171 | 0.274 | 0.317 | 0.220 | 0.384 |
+| Non-overlapped lists [classical] | 0.171 | 0.273 | 0.317 | 0.219 | 0.383 |
+| VSM cosine [classical] | 0.178 | 0.289 | 0.325 | 0.227 | 0.383 |
+| GVSM [classical] | 0.121 | 0.228 | 0.272 | 0.178 | 0.539 |
+| Fuzzy (OR) [classical] | 0.125 | 0.258 | 0.309 | 0.185 | 0.372 |
+| LSI (k=50) [classical] | 0.088 | 0.204 | 0.265 | 0.150 | 0.485 |
+| TF-IDF sum [classical] | 0.159 | 0.272 | 0.317 | 0.212 | 0.383 |
 | BM25 | 0.170 | 0.286 | 0.326 | 0.222 | 0.383 |
 | BM25F (app) | 0.197 | 0.325 | 0.390 | 0.259 | 0.513 |
 | Translit+BM25 | 0.211 | 0.325 | 0.388 | 0.268 | 0.539 |
@@ -346,6 +682,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.174 | 0.284 | 0.328 | 0.225 | 0.404 |
+| Overlapped lists [classical] | 0.174 | 0.284 | 0.328 | 0.225 | 0.404 |
+| BM25 [classical] | 0.169 | 0.296 | 0.339 | 0.227 | 0.406 |
+| Extended Boolean (p=2) [classical] | 0.163 | 0.291 | 0.331 | 0.218 | 0.401 |
+| Term overlap [classical] | 0.156 | 0.256 | 0.308 | 0.203 | 0.403 |
+| Boolean (AND) [classical] | 0.065 | 0.094 | 0.107 | 0.080 | 0.126 |
+| Fuzzy (AND) [classical] | 0.062 | 0.100 | 0.108 | 0.079 | 0.129 |
+| BIM [classical] | 0.174 | 0.284 | 0.328 | 0.225 | 0.404 |
+| Non-overlapped lists [classical] | 0.174 | 0.284 | 0.328 | 0.225 | 0.404 |
+| VSM cosine [classical] | 0.181 | 0.299 | 0.339 | 0.233 | 0.404 |
+| GVSM [classical] | 0.122 | 0.233 | 0.282 | 0.181 | 0.551 |
+| Fuzzy (OR) [classical] | 0.120 | 0.266 | 0.321 | 0.185 | 0.392 |
+| LSI (k=50) [classical] | 0.082 | 0.208 | 0.273 | 0.149 | 0.502 |
+| TF-IDF sum [classical] | 0.160 | 0.282 | 0.328 | 0.217 | 0.404 |
 | BM25 | 0.171 | 0.297 | 0.339 | 0.227 | 0.404 |
 | BM25F (app) | 0.196 | 0.330 | 0.400 | 0.260 | 0.535 |
 | Translit+BM25 | 0.215 | 0.328 | 0.401 | 0.274 | 0.565 |
@@ -360,6 +710,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.218 | 0.349 | 0.412 | 0.280 | 0.546 |
+| Overlapped lists [classical] | 0.220 | 0.353 | 0.419 | 0.283 | 0.544 |
+| BM25 [classical] | 0.222 | 0.366 | 0.429 | 0.289 | 0.550 |
+| Extended Boolean (p=2) [classical] | 0.200 | 0.334 | 0.411 | 0.267 | 0.548 |
+| Term overlap [classical] | 0.184 | 0.305 | 0.376 | 0.245 | 0.539 |
+| Boolean (AND) [classical] | 0.036 | 0.054 | 0.058 | 0.044 | 0.077 |
+| Fuzzy (AND) [classical] | 0.039 | 0.054 | 0.058 | 0.046 | 0.077 |
+| BIM [classical] | 0.216 | 0.348 | 0.412 | 0.279 | 0.546 |
+| Non-overlapped lists [classical] | 0.220 | 0.353 | 0.419 | 0.283 | 0.544 |
+| VSM cosine [classical] | 0.233 | 0.365 | 0.433 | 0.296 | 0.550 |
+| GVSM [classical] | 0.129 | 0.245 | 0.317 | 0.191 | 0.646 |
+| Fuzzy (OR) [classical] | 0.122 | 0.312 | 0.401 | 0.208 | 0.531 |
+| LSI (k=50) [classical] | 0.107 | 0.228 | 0.312 | 0.172 | 0.606 |
+| TF-IDF sum [classical] | 0.196 | 0.352 | 0.418 | 0.269 | 0.544 |
 | BM25 | 0.229 | 0.360 | 0.429 | 0.293 | 0.548 |
 | BM25F (app) | 0.231 | 0.362 | 0.443 | 0.296 | 0.566 |
 | Translit+BM25 | 0.204 | 0.338 | 0.405 | 0.265 | 0.563 |
@@ -374,6 +738,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Overlapped lists [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| BM25 [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Extended Boolean (p=2) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Term overlap [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Boolean (AND) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Fuzzy (AND) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| BIM [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Non-overlapped lists [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| VSM cosine [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| GVSM [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Fuzzy (OR) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| LSI (k=50) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| TF-IDF sum [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | BM25 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | BM25F (app) | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | Translit+BM25 | 0.135 | 0.260 | 0.322 | 0.192 | 0.486 |
@@ -388,6 +766,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Overlapped lists [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| BM25 [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Extended Boolean (p=2) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Term overlap [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Boolean (AND) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Fuzzy (AND) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| BIM [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Non-overlapped lists [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| VSM cosine [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| GVSM [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Fuzzy (OR) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| LSI (k=50) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| TF-IDF sum [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | BM25 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | BM25F (app) | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | Translit+BM25 | 0.149 | 0.275 | 0.345 | 0.207 | 0.525 |
@@ -402,6 +794,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Overlapped lists [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| BM25 [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Extended Boolean (p=2) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Term overlap [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Boolean (AND) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Fuzzy (AND) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| BIM [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Non-overlapped lists [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| VSM cosine [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| GVSM [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Fuzzy (OR) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| LSI (k=50) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| TF-IDF sum [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | BM25 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | BM25F (app) | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | Translit+BM25 | 0.137 | 0.263 | 0.325 | 0.194 | 0.488 |
@@ -416,6 +822,20 @@
 
 | Method | R@1 | R@5 | R@10 | MRR | Within-scen R@1 |
 |---|---:|---:|---:|---:|---:|
+| Proximal nodes [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Overlapped lists [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| BM25 [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Extended Boolean (p=2) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Term overlap [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Boolean (AND) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Fuzzy (AND) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| BIM [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Non-overlapped lists [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| VSM cosine [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| GVSM [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Fuzzy (OR) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| LSI (k=50) [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| TF-IDF sum [classical] | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | BM25 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | BM25F (app) | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
 | Translit+BM25 | 0.150 | 0.276 | 0.346 | 0.209 | 0.526 |

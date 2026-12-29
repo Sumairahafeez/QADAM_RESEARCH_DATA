@@ -1,0 +1,3751 @@
+system,language,query_id,ms
+Language-routed fusion,Urdu,Q001391,201.526
+Three-way fusion,Urdu,Q001391,239.821
+BM25F+mE5-small,Urdu,Q001391,161.473
+mE5-small,Urdu,Q001391,110.149
+BM25F (app),Urdu,Q001391,48.659
+Language-routed fusion,Roman Urdu,Q000495,48.984
+Three-way fusion,Roman Urdu,Q000495,101.434
+BM25F+mE5-small,Roman Urdu,Q000495,61.795
+mE5-small,Roman Urdu,Q000495,40.172
+BM25F (app),Roman Urdu,Q000495,21.47
+Language-routed fusion,English,Q001944,83.058
+Three-way fusion,English,Q001944,100.567
+BM25F+mE5-small,English,Q001944,57.959
+mE5-small,English,Q001944,45.61
+BM25F (app),English,Q001944,12.199
+Language-routed fusion,English,Q000406,73.91
+Three-way fusion,English,Q000406,80.315
+BM25F+mE5-small,English,Q000406,41.359
+mE5-small,English,Q000406,36.885
+BM25F (app),English,Q000406,4.321
+Language-routed fusion,English,Q001427,80.208
+Three-way fusion,English,Q001427,96.879
+BM25F+mE5-small,English,Q001427,54.627
+mE5-small,English,Q001427,40.328
+BM25F (app),English,Q001427,14.138
+Language-routed fusion,Roman Urdu,Q000472,46.437
+Three-way fusion,Roman Urdu,Q000472,101.326
+BM25F+mE5-small,Roman Urdu,Q000472,56.693
+mE5-small,Roman Urdu,Q000472,43.217
+BM25F (app),Roman Urdu,Q000472,13.313
+Language-routed fusion,English,Q001494,94.765
+Three-way fusion,English,Q001494,108.282
+BM25F+mE5-small,English,Q001494,58.235
+mE5-small,English,Q001494,48.458
+BM25F (app),English,Q001494,9.622
+Language-routed fusion,English,Q002113,88.563
+Three-way fusion,English,Q002113,103.529
+BM25F+mE5-small,English,Q002113,64.595
+mE5-small,English,Q002113,52.44
+BM25F (app),English,Q002113,11.98
+Language-routed fusion,English,Q000904,112.336
+Three-way fusion,English,Q000904,126.288
+BM25F+mE5-small,English,Q000904,69.986
+mE5-small,English,Q000904,57.616
+BM25F (app),English,Q000904,12.215
+Language-routed fusion,English,Q001802,90.097
+Three-way fusion,English,Q001802,103.825
+BM25F+mE5-small,English,Q001802,57.717
+mE5-small,English,Q001802,48.22
+BM25F (app),English,Q001802,9.292
+Language-routed fusion,Urdu,Q000677,114.739
+Three-way fusion,Urdu,Q000677,117.702
+BM25F+mE5-small,Urdu,Q000677,74.908
+mE5-small,Urdu,Q000677,56.45
+BM25F (app),Urdu,Q000677,18.285
+Language-routed fusion,Roman Urdu,Q002126,45.943
+Three-way fusion,Roman Urdu,Q002126,147.794
+BM25F+mE5-small,Roman Urdu,Q002126,109.937
+mE5-small,Roman Urdu,Q002126,42.047
+BM25F (app),Roman Urdu,Q002126,67.766
+Language-routed fusion,Urdu,Q001606,85.004
+Three-way fusion,Urdu,Q001606,86.495
+BM25F+mE5-small,Urdu,Q001606,53.71
+mE5-small,Urdu,Q001606,34.948
+BM25F (app),Urdu,Q001606,18.567
+Language-routed fusion,Roman Urdu,Q001030,36.251
+Three-way fusion,Roman Urdu,Q001030,74.544
+BM25F+mE5-small,Roman Urdu,Q001030,40.584
+mE5-small,Roman Urdu,Q001030,33.564
+BM25F (app),Roman Urdu,Q001030,6.894
+Language-routed fusion,Urdu,Q001502,97.975
+Three-way fusion,Urdu,Q001502,99.743
+BM25F+mE5-small,Urdu,Q001502,64.262
+mE5-small,Urdu,Q001502,37.122
+BM25F (app),Urdu,Q001502,26.914
+Language-routed fusion,English,Q000155,75.101
+Three-way fusion,English,Q000155,96.821
+BM25F+mE5-small,English,Q000155,59.601
+mE5-small,English,Q000155,40.969
+BM25F (app),English,Q000155,18.479
+Language-routed fusion,Urdu,Q000092,89.461
+Three-way fusion,Urdu,Q000092,91.418
+BM25F+mE5-small,Urdu,Q000092,57.321
+mE5-small,Urdu,Q000092,39.046
+BM25F (app),Urdu,Q000092,18.082
+Language-routed fusion,Urdu,Q001455,77.455
+Three-way fusion,Urdu,Q001455,80.855
+BM25F+mE5-small,Urdu,Q001455,45.941
+mE5-small,Urdu,Q001455,32.089
+BM25F (app),Urdu,Q001455,13.662
+Language-routed fusion,Urdu,Q001910,85.778
+Three-way fusion,Urdu,Q001910,87.923
+BM25F+mE5-small,Urdu,Q001910,52.443
+mE5-small,Urdu,Q001910,35.386
+BM25F (app),Urdu,Q001910,16.902
+Language-routed fusion,Urdu,Q000012,73.691
+Three-way fusion,Urdu,Q000012,74.887
+BM25F+mE5-small,Urdu,Q000012,43.844
+mE5-small,Urdu,Q000012,33.688
+BM25F (app),Urdu,Q000012,9.964
+Language-routed fusion,Roman Urdu,Q000563,37.362
+Three-way fusion,Roman Urdu,Q000563,77.661
+BM25F+mE5-small,Roman Urdu,Q000563,43.229
+mE5-small,Roman Urdu,Q000563,34.334
+BM25F (app),Roman Urdu,Q000563,8.702
+Language-routed fusion,Roman Urdu,Q000526,39.743
+Three-way fusion,Roman Urdu,Q000526,175.793
+BM25F+mE5-small,Roman Urdu,Q000526,140.009
+mE5-small,Roman Urdu,Q000526,35.768
+BM25F (app),Roman Urdu,Q000526,104.12
+Language-routed fusion,English,Q001008,67.443
+Three-way fusion,English,Q001008,188.633
+BM25F+mE5-small,English,Q001008,153.809
+mE5-small,English,Q001008,35.482
+BM25F (app),English,Q001008,118.174
+Language-routed fusion,English,Q001163,98.969
+Three-way fusion,English,Q001163,120.274
+BM25F+mE5-small,English,Q001163,54.422
+mE5-small,English,Q001163,37.452
+BM25F (app),English,Q001163,16.785
+Language-routed fusion,Roman Urdu,Q000855,77.108
+Three-way fusion,Roman Urdu,Q000855,133.476
+BM25F+mE5-small,Roman Urdu,Q000855,97.683
+mE5-small,Roman Urdu,Q000855,73.022
+BM25F (app),Roman Urdu,Q000855,24.49
+Language-routed fusion,English,Q002057,61.222
+Three-way fusion,English,Q002057,67.812
+BM25F+mE5-small,English,Q002057,36.13
+mE5-small,English,Q002057,31.137
+BM25F (app),English,Q002057,4.844
+Language-routed fusion,Roman Urdu,Q000604,37.535
+Three-way fusion,Roman Urdu,Q000604,75.723
+BM25F+mE5-small,Roman Urdu,Q000604,42.535
+mE5-small,Roman Urdu,Q000604,34.553
+BM25F (app),Roman Urdu,Q000604,7.86
+Language-routed fusion,English,Q000910,69.886
+Three-way fusion,English,Q000910,88.343
+BM25F+mE5-small,English,Q000910,51.537
+mE5-small,English,Q000910,35.98
+BM25F (app),English,Q000910,15.407
+Language-routed fusion,Urdu,Q000459,183.585
+Three-way fusion,Urdu,Q000459,186.15
+BM25F+mE5-small,Urdu,Q000459,148.839
+mE5-small,Urdu,Q000459,37.228
+BM25F (app),Urdu,Q000459,111.455
+Language-routed fusion,English,Q000477,69.263
+Three-way fusion,English,Q000477,83.141
+BM25F+mE5-small,English,Q000477,47.568
+mE5-small,English,Q000477,35.376
+BM25F (app),English,Q000477,12.041
+Language-routed fusion,Roman Urdu,Q000509,35.985
+Three-way fusion,Roman Urdu,Q000509,155.443
+BM25F+mE5-small,Roman Urdu,Q000509,123.158
+mE5-small,Roman Urdu,Q000509,32.947
+BM25F (app),Roman Urdu,Q000509,90.066
+Language-routed fusion,Urdu,Q001884,79.041
+Three-way fusion,Urdu,Q001884,80.206
+BM25F+mE5-small,Urdu,Q001884,47.162
+mE5-small,Urdu,Q001884,32.082
+BM25F (app),Urdu,Q001884,14.918
+Language-routed fusion,Urdu,Q001184,176.013
+Three-way fusion,Urdu,Q001184,178.39
+BM25F+mE5-small,Urdu,Q001184,143.125
+mE5-small,Urdu,Q001184,35.95
+BM25F (app),Urdu,Q001184,106.983
+Language-routed fusion,Roman Urdu,Q000492,36.294
+Three-way fusion,Roman Urdu,Q000492,81.225
+BM25F+mE5-small,Roman Urdu,Q000492,47.338
+mE5-small,Roman Urdu,Q000492,32.932
+BM25F (app),Roman Urdu,Q000492,14.175
+Language-routed fusion,Roman Urdu,Q000017,36.81
+Three-way fusion,Roman Urdu,Q000017,160.685
+BM25F+mE5-small,Roman Urdu,Q000017,128.076
+mE5-small,Roman Urdu,Q000017,33.931
+BM25F (app),Roman Urdu,Q000017,93.982
+Language-routed fusion,Urdu,Q001438,81.572
+Three-way fusion,Urdu,Q001438,83.085
+BM25F+mE5-small,Urdu,Q001438,51.581
+mE5-small,Urdu,Q001438,35.253
+BM25F (app),Urdu,Q001438,15.792
+Language-routed fusion,Roman Urdu,Q000449,36.589
+Three-way fusion,Roman Urdu,Q000449,77.784
+BM25F+mE5-small,Roman Urdu,Q000449,45.225
+mE5-small,Roman Urdu,Q000449,33.937
+BM25F (app),Roman Urdu,Q000449,11.16
+Language-routed fusion,Roman Urdu,Q001353,41.057
+Three-way fusion,Roman Urdu,Q001353,96.962
+BM25F+mE5-small,Roman Urdu,Q001353,60.755
+mE5-small,Roman Urdu,Q001353,36.33
+BM25F (app),Roman Urdu,Q001353,24.27
+Language-routed fusion,Urdu,Q000822,192.419
+Three-way fusion,Urdu,Q000822,194.931
+BM25F+mE5-small,Urdu,Q000822,160.19
+mE5-small,Urdu,Q000822,38.798
+BM25F (app),Urdu,Q000822,121.236
+Language-routed fusion,Roman Urdu,Q000876,45.949
+Three-way fusion,Roman Urdu,Q000876,105.32
+BM25F+mE5-small,Roman Urdu,Q000876,66.055
+mE5-small,Roman Urdu,Q000876,40.637
+BM25F (app),Roman Urdu,Q000876,25.286
+Language-routed fusion,English,Q000200,61.639
+Three-way fusion,English,Q000200,67.587
+BM25F+mE5-small,English,Q000200,34.231
+mE5-small,English,Q000200,30.08
+BM25F (app),English,Q000200,3.986
+Language-routed fusion,Urdu,Q000771,81.454
+Three-way fusion,Urdu,Q000771,84.189
+BM25F+mE5-small,Urdu,Q000771,48.679
+mE5-small,Urdu,Q000771,35.905
+BM25F (app),Urdu,Q000771,12.608
+Language-routed fusion,Urdu,Q000054,228.284
+Three-way fusion,Urdu,Q000054,231.39
+BM25F+mE5-small,Urdu,Q000054,196.309
+mE5-small,Urdu,Q000054,36.788
+BM25F (app),Urdu,Q000054,159.347
+Language-routed fusion,Urdu,Q000992,71.236
+Three-way fusion,Urdu,Q000992,74.154
+BM25F+mE5-small,Urdu,Q000992,41.234
+mE5-small,Urdu,Q000992,31.997
+BM25F (app),Urdu,Q000992,9.048
+Language-routed fusion,Roman Urdu,Q001148,39.869
+Three-way fusion,Roman Urdu,Q001148,82.206
+BM25F+mE5-small,Roman Urdu,Q001148,47.068
+mE5-small,Roman Urdu,Q001148,36.244
+BM25F (app),Roman Urdu,Q001148,10.667
+Language-routed fusion,English,Q000921,66.75
+Three-way fusion,English,Q000921,78.949
+BM25F+mE5-small,English,Q000921,43.733
+mE5-small,English,Q000921,33.411
+BM25F (app),English,Q000921,10.171
+Language-routed fusion,Roman Urdu,Q001788,39.326
+Three-way fusion,Roman Urdu,Q001788,85.606
+BM25F+mE5-small,Roman Urdu,Q001788,48.948
+mE5-small,Roman Urdu,Q001788,35.964
+BM25F (app),Roman Urdu,Q001788,12.833
+Language-routed fusion,Roman Urdu,Q001515,34.459
+Three-way fusion,Roman Urdu,Q001515,72.79
+BM25F+mE5-small,Roman Urdu,Q001515,35.703
+mE5-small,Roman Urdu,Q001515,31.165
+BM25F (app),Roman Urdu,Q001515,4.381
+Language-routed fusion,Roman Urdu,Q001840,35.125
+Three-way fusion,Roman Urdu,Q001840,81.646
+BM25F+mE5-small,Roman Urdu,Q001840,48.861
+mE5-small,Roman Urdu,Q001840,32.366
+BM25F (app),Roman Urdu,Q001840,16.35
+Language-routed fusion,Urdu,Q002065,166.988
+Three-way fusion,Urdu,Q002065,168.863
+BM25F+mE5-small,Urdu,Q002065,134.129
+mE5-small,Urdu,Q002065,34.098
+BM25F (app),Urdu,Q002065,99.837
+Language-routed fusion,Urdu,Q000827,75.934
+Three-way fusion,Urdu,Q000827,78.017
+BM25F+mE5-small,Urdu,Q000827,43.668
+mE5-small,Urdu,Q000827,34.822
+BM25F (app),Urdu,Q000827,8.687
+Language-routed fusion,Roman Urdu,Q001695,37.71
+Three-way fusion,Roman Urdu,Q001695,132.933
+BM25F+mE5-small,Roman Urdu,Q001695,99.538
+mE5-small,Roman Urdu,Q001695,34.207
+BM25F (app),Roman Urdu,Q001695,65.18
+Language-routed fusion,Urdu,Q001830,93.18
+Three-way fusion,Urdu,Q001830,95.465
+BM25F+mE5-small,Urdu,Q001830,59.723
+mE5-small,Urdu,Q001830,38.562
+BM25F (app),Urdu,Q001830,20.972
+Language-routed fusion,English,Q001069,68.749
+Three-way fusion,English,Q001069,136.32
+BM25F+mE5-small,English,Q001069,101.226
+mE5-small,English,Q001069,36.203
+BM25F (app),English,Q001069,64.871
+Language-routed fusion,Roman Urdu,Q000096,37.11
+Three-way fusion,Roman Urdu,Q000096,80.304
+BM25F+mE5-small,Roman Urdu,Q000096,46.17
+mE5-small,Roman Urdu,Q000096,33.841
+BM25F (app),Roman Urdu,Q000096,12.177
+Language-routed fusion,Urdu,Q000880,147.7
+Three-way fusion,Urdu,Q000880,149.792
+BM25F+mE5-small,Urdu,Q000880,114.714
+mE5-small,Urdu,Q000880,35.336
+BM25F (app),Urdu,Q000880,79.213
+Language-routed fusion,Urdu,Q000296,82.26
+Three-way fusion,Urdu,Q000296,83.983
+BM25F+mE5-small,Urdu,Q000296,50.67
+mE5-small,Urdu,Q000296,34.498
+BM25F (app),Urdu,Q000296,15.978
+Language-routed fusion,Roman Urdu,Q000891,38.129
+Three-way fusion,Roman Urdu,Q000891,81.895
+BM25F+mE5-small,Roman Urdu,Q000891,46.57
+mE5-small,Roman Urdu,Q000891,34.582
+BM25F (app),Roman Urdu,Q000891,11.835
+Language-routed fusion,Urdu,Q001556,87.967
+Three-way fusion,Urdu,Q001556,90.06
+BM25F+mE5-small,Urdu,Q001556,55.976
+mE5-small,Urdu,Q001556,34.654
+BM25F (app),Urdu,Q001556,21.164
+Language-routed fusion,Urdu,Q001473,80.232
+Three-way fusion,Urdu,Q001473,82.501
+BM25F+mE5-small,Urdu,Q001473,48.364
+mE5-small,Urdu,Q001473,34.537
+BM25F (app),Urdu,Q001473,13.637
+Language-routed fusion,Roman Urdu,Q000972,38.826
+Three-way fusion,Roman Urdu,Q000972,87.929
+BM25F+mE5-small,Roman Urdu,Q000972,52.958
+mE5-small,Roman Urdu,Q000972,35.355
+BM25F (app),Roman Urdu,Q000972,17.446
+Language-routed fusion,Urdu,Q001913,80.408
+Three-way fusion,Urdu,Q001913,82.174
+BM25F+mE5-small,Urdu,Q001913,48.454
+mE5-small,Urdu,Q001913,33.086
+BM25F (app),Urdu,Q001913,15.2
+Language-routed fusion,Roman Urdu,Q001547,38.022
+Three-way fusion,Roman Urdu,Q001547,96.492
+BM25F+mE5-small,Roman Urdu,Q001547,61.182
+mE5-small,Roman Urdu,Q001547,34.735
+BM25F (app),Roman Urdu,Q001547,26.326
+Language-routed fusion,Roman Urdu,Q002079,37.016
+Three-way fusion,Roman Urdu,Q002079,70.769
+BM25F+mE5-small,Roman Urdu,Q002079,38.064
+mE5-small,Roman Urdu,Q002079,34.016
+BM25F (app),Roman Urdu,Q002079,3.913
+Language-routed fusion,Urdu,Q002008,163.713
+Three-way fusion,Urdu,Q002008,165.849
+BM25F+mE5-small,Urdu,Q002008,132.499
+mE5-small,Urdu,Q002008,34.701
+BM25F (app),Urdu,Q002008,97.605
+Language-routed fusion,Urdu,Q001091,75.056
+Three-way fusion,Urdu,Q001091,76.424
+BM25F+mE5-small,Urdu,Q001091,45.149
+mE5-small,Urdu,Q001091,31.84
+BM25F (app),Urdu,Q001091,13.081
+Language-routed fusion,Urdu,Q001955,161.458
+Three-way fusion,Urdu,Q001955,165.88
+BM25F+mE5-small,Urdu,Q001955,118.785
+mE5-small,Urdu,Q001955,44.465
+BM25F (app),Urdu,Q001955,74.153
+Language-routed fusion,Urdu,Q002127,82.249
+Three-way fusion,Urdu,Q002127,83.923
+BM25F+mE5-small,Urdu,Q002127,50.837
+mE5-small,Urdu,Q002127,37.928
+BM25F (app),Urdu,Q002127,12.706
+Language-routed fusion,Roman Urdu,Q000691,39.052
+Three-way fusion,Roman Urdu,Q000691,89.323
+BM25F+mE5-small,Roman Urdu,Q000691,53.727
+mE5-small,Roman Urdu,Q000691,35.711
+BM25F (app),Roman Urdu,Q000691,17.887
+Language-routed fusion,Roman Urdu,Q002061,35.536
+Three-way fusion,Roman Urdu,Q002061,81.44
+BM25F+mE5-small,Roman Urdu,Q002061,47.85
+mE5-small,Roman Urdu,Q002061,32.683
+BM25F (app),Roman Urdu,Q002061,15.016
+Language-routed fusion,English,Q000396,64.066
+Three-way fusion,English,Q000396,76.479
+BM25F+mE5-small,English,Q000396,44.585
+mE5-small,English,Q000396,33.825
+BM25F (app),English,Q000396,10.706
+Language-routed fusion,Roman Urdu,Q000123,40.846
+Three-way fusion,Roman Urdu,Q000123,92.247
+BM25F+mE5-small,Roman Urdu,Q000123,57.164
+mE5-small,Roman Urdu,Q000123,37.496
+BM25F (app),Roman Urdu,Q000123,19.508
+Language-routed fusion,Urdu,Q000429,86.714
+Three-way fusion,Urdu,Q000429,88.472
+BM25F+mE5-small,Urdu,Q000429,54.527
+mE5-small,Urdu,Q000429,35.213
+BM25F (app),Urdu,Q000429,19.121
+Language-routed fusion,Urdu,Q000833,234.292
+Three-way fusion,Urdu,Q000833,236.734
+BM25F+mE5-small,Urdu,Q000833,201.021
+mE5-small,Urdu,Q000833,35.545
+BM25F (app),Urdu,Q000833,165.283
+Language-routed fusion,Roman Urdu,Q002160,36.94
+Three-way fusion,Roman Urdu,Q002160,136.436
+BM25F+mE5-small,Roman Urdu,Q002160,102.725
+mE5-small,Roman Urdu,Q002160,33.912
+BM25F (app),Roman Urdu,Q002160,68.664
+Language-routed fusion,English,Q001415,69.77
+Three-way fusion,English,Q001415,88.068
+BM25F+mE5-small,English,Q001415,51.821
+mE5-small,English,Q001415,35.386
+BM25F (app),English,Q001415,16.284
+Language-routed fusion,Roman Urdu,Q000180,41.319
+Three-way fusion,Roman Urdu,Q000180,87.407
+BM25F+mE5-small,Roman Urdu,Q000180,53.421
+mE5-small,Roman Urdu,Q000180,37.859
+BM25F (app),Roman Urdu,Q000180,15.4
+Language-routed fusion,Roman Urdu,Q000401,36.43
+Three-way fusion,Roman Urdu,Q000401,78.365
+BM25F+mE5-small,Roman Urdu,Q000401,46.074
+mE5-small,Roman Urdu,Q000401,33.492
+BM25F (app),Roman Urdu,Q000401,12.457
+Language-routed fusion,English,Q000084,70.165
+Three-way fusion,English,Q000084,81.558
+BM25F+mE5-small,English,Q000084,45.854
+mE5-small,English,Q000084,36.11
+BM25F (app),English,Q000084,9.595
+Language-routed fusion,Roman Urdu,Q002040,35.375
+Three-way fusion,Roman Urdu,Q002040,206.524
+BM25F+mE5-small,Roman Urdu,Q002040,173.324
+mE5-small,Roman Urdu,Q002040,31.946
+BM25F (app),Roman Urdu,Q002040,141.228
+Language-routed fusion,Roman Urdu,Q001136,39.969
+Three-way fusion,Roman Urdu,Q001136,233.043
+BM25F+mE5-small,Roman Urdu,Q001136,196.953
+mE5-small,Roman Urdu,Q001136,36.923
+BM25F (app),Roman Urdu,Q001136,159.879
+Language-routed fusion,Urdu,Q001360,104.758
+Three-way fusion,Urdu,Q001360,106.771
+BM25F+mE5-small,Urdu,Q001360,72.138
+mE5-small,Urdu,Q001360,37.853
+BM25F (app),Urdu,Q001360,34.106
+Language-routed fusion,English,Q000326,66.715
+Three-way fusion,English,Q000326,78.403
+BM25F+mE5-small,English,Q000326,43.425
+mE5-small,English,Q000326,33.763
+BM25F (app),English,Q000326,9.51
+Language-routed fusion,Roman Urdu,Q001634,37.496
+Three-way fusion,Roman Urdu,Q001634,159.407
+BM25F+mE5-small,Roman Urdu,Q001634,124.881
+mE5-small,Roman Urdu,Q001634,34.502
+BM25F (app),Roman Urdu,Q001634,90.226
+Language-routed fusion,Roman Urdu,Q000183,36.445
+Three-way fusion,Roman Urdu,Q000183,81.567
+BM25F+mE5-small,Roman Urdu,Q000183,48.935
+mE5-small,Roman Urdu,Q000183,33.41
+BM25F (app),Roman Urdu,Q000183,15.399
+Language-routed fusion,English,Q000681,64.224
+Three-way fusion,English,Q000681,159.284
+BM25F+mE5-small,English,Q000681,126.742
+mE5-small,English,Q000681,33.83
+BM25F (app),English,Q000681,92.758
+Language-routed fusion,Roman Urdu,Q000029,38.065
+Three-way fusion,Roman Urdu,Q000029,78.329
+BM25F+mE5-small,Roman Urdu,Q000029,44.378
+mE5-small,Roman Urdu,Q000029,35.154
+BM25F (app),Roman Urdu,Q000029,9.057
+Language-routed fusion,Urdu,Q000418,102.715
+Three-way fusion,Urdu,Q000418,105.586
+BM25F+mE5-small,Urdu,Q000418,69.008
+mE5-small,Urdu,Q000418,37.434
+BM25F (app),Urdu,Q000418,31.381
+Language-routed fusion,Urdu,Q001825,91.982
+Three-way fusion,Urdu,Q001825,93.583
+BM25F+mE5-small,Urdu,Q001825,60.617
+mE5-small,Urdu,Q001825,37.934
+BM25F (app),Urdu,Q001825,22.494
+Language-routed fusion,Roman Urdu,Q001578,35.037
+Three-way fusion,Roman Urdu,Q001578,73.257
+BM25F+mE5-small,Roman Urdu,Q001578,41.752
+mE5-small,Roman Urdu,Q001578,32.564
+BM25F (app),Roman Urdu,Q001578,9.037
+Language-routed fusion,Roman Urdu,Q000005,36.663
+Three-way fusion,Roman Urdu,Q000005,160.619
+BM25F+mE5-small,Roman Urdu,Q000005,125.081
+mE5-small,Roman Urdu,Q000005,33.363
+BM25F (app),Roman Urdu,Q000005,91.535
+Language-routed fusion,Urdu,Q001219,92.409
+Three-way fusion,Urdu,Q001219,94.394
+BM25F+mE5-small,Urdu,Q001219,60.216
+mE5-small,Urdu,Q001219,33.296
+BM25F (app),Urdu,Q001219,26.766
+Language-routed fusion,English,Q000728,62.673
+Three-way fusion,English,Q000728,78.172
+BM25F+mE5-small,English,Q000728,45.068
+mE5-small,English,Q000728,32.104
+BM25F (app),English,Q000728,12.809
+Language-routed fusion,Urdu,Q000949,95.142
+Three-way fusion,Urdu,Q000949,96.982
+BM25F+mE5-small,Urdu,Q000949,61.851
+mE5-small,Urdu,Q000949,35.462
+BM25F (app),Urdu,Q000949,26.2
+Language-routed fusion,Urdu,Q000426,142.681
+Three-way fusion,Urdu,Q000426,144.735
+BM25F+mE5-small,Urdu,Q000426,108.94
+mE5-small,Urdu,Q000426,35.59
+BM25F (app),Urdu,Q000426,73.16
+Language-routed fusion,English,Q000792,61.903
+Three-way fusion,English,Q000792,76.628
+BM25F+mE5-small,English,Q000792,44.538
+mE5-small,English,Q000792,31.527
+BM25F (app),English,Q000792,12.866
+Language-routed fusion,Roman Urdu,Q001599,40.098
+Three-way fusion,Roman Urdu,Q001599,93.679
+BM25F+mE5-small,Roman Urdu,Q001599,58.146
+mE5-small,Roman Urdu,Q001599,36.613
+BM25F (app),Roman Urdu,Q001599,21.381
+Language-routed fusion,Roman Urdu,Q000301,43.324
+Three-way fusion,Roman Urdu,Q000301,157.458
+BM25F+mE5-small,Roman Urdu,Q000301,116.466
+mE5-small,Roman Urdu,Q000301,38.05
+BM25F (app),Roman Urdu,Q000301,78.265
+Language-routed fusion,English,Q000255,70.951
+Three-way fusion,English,Q000255,92.074
+BM25F+mE5-small,English,Q000255,55.89
+mE5-small,English,Q000255,37.032
+BM25F (app),English,Q000255,18.649
+Language-routed fusion,Urdu,Q001858,90.977
+Three-way fusion,Urdu,Q001858,93.189
+BM25F+mE5-small,Urdu,Q001858,56.473
+mE5-small,Urdu,Q001858,35.863
+BM25F (app),Urdu,Q001858,20.422
+Language-routed fusion,English,Q000303,71.47
+Three-way fusion,English,Q000303,89.924
+BM25F+mE5-small,English,Q000303,52.848
+mE5-small,English,Q000303,36.366
+BM25F (app),English,Q000303,16.327
+Language-routed fusion,English,Q000306,68.926
+Three-way fusion,English,Q000306,85.048
+BM25F+mE5-small,English,Q000306,49.149
+mE5-small,English,Q000306,35.594
+BM25F (app),English,Q000306,13.404
+Language-routed fusion,English,Q001042,64.432
+Three-way fusion,English,Q001042,76.785
+BM25F+mE5-small,English,Q001042,43.232
+mE5-small,English,Q001042,32.505
+BM25F (app),English,Q001042,10.577
+Language-routed fusion,English,Q002134,66.175
+Three-way fusion,English,Q002134,204.804
+BM25F+mE5-small,English,Q002134,170.887
+mE5-small,English,Q002134,34.413
+BM25F (app),English,Q002134,136.351
+Language-routed fusion,English,Q000137,61.831
+Three-way fusion,English,Q000137,79.66
+BM25F+mE5-small,English,Q000137,46.754
+mE5-small,English,Q000137,30.82
+BM25F (app),English,Q000137,15.779
+Language-routed fusion,Urdu,Q000745,80.45
+Three-way fusion,Urdu,Q000745,82.145
+BM25F+mE5-small,Urdu,Q000745,49.802
+mE5-small,Urdu,Q000745,34.506
+BM25F (app),Urdu,Q000745,15.106
+Language-routed fusion,English,Q000517,64.292
+Three-way fusion,English,Q000517,81.825
+BM25F+mE5-small,English,Q000517,47.706
+mE5-small,English,Q000517,31.993
+BM25F (app),English,Q000517,15.563
+Language-routed fusion,Roman Urdu,Q001735,34.916
+Three-way fusion,Roman Urdu,Q001735,74.773
+BM25F+mE5-small,Roman Urdu,Q001735,41.379
+mE5-small,Roman Urdu,Q001735,31.622
+BM25F (app),Roman Urdu,Q001735,9.605
+Language-routed fusion,English,Q000013,66.674
+Three-way fusion,English,Q000013,141.524
+BM25F+mE5-small,English,Q000013,107.293
+mE5-small,English,Q000013,34.644
+BM25F (app),English,Q000013,72.498
+Language-routed fusion,Urdu,Q000124,91.963
+Three-way fusion,Urdu,Q000124,93.56
+BM25F+mE5-small,Urdu,Q000124,57.385
+mE5-small,Urdu,Q000124,33.807
+BM25F (app),Urdu,Q000124,23.39
+Language-routed fusion,Roman Urdu,Q000099,37.242
+Three-way fusion,Roman Urdu,Q000099,80.98
+BM25F+mE5-small,Roman Urdu,Q000099,46.846
+mE5-small,Roman Urdu,Q000099,34.363
+BM25F (app),Roman Urdu,Q000099,12.357
+Language-routed fusion,English,Q000531,68.198
+Three-way fusion,English,Q000531,85.803
+BM25F+mE5-small,English,Q000531,50.78
+mE5-small,English,Q000531,35.091
+BM25F (app),English,Q000531,15.536
+Language-routed fusion,Roman Urdu,Q001915,43.558
+Three-way fusion,Roman Urdu,Q001915,177.056
+BM25F+mE5-small,Roman Urdu,Q001915,134.401
+mE5-small,Roman Urdu,Q001915,39.309
+BM25F (app),Roman Urdu,Q001915,94.958
+Language-routed fusion,English,Q000439,66.74
+Three-way fusion,English,Q000439,87.844
+BM25F+mE5-small,English,Q000439,53.563
+mE5-small,English,Q000439,34.657
+BM25F (app),English,Q000439,18.721
+Language-routed fusion,English,Q001503,65.819
+Three-way fusion,English,Q001503,86.364
+BM25F+mE5-small,English,Q001503,53.919
+mE5-small,English,Q001503,35.419
+BM25F (app),English,Q001503,18.344
+Language-routed fusion,Roman Urdu,Q001323,35.001
+Three-way fusion,Roman Urdu,Q001323,76.124
+BM25F+mE5-small,Roman Urdu,Q001323,42.644
+mE5-small,Roman Urdu,Q001323,32.364
+BM25F (app),Roman Urdu,Q001323,10.128
+Language-routed fusion,Roman Urdu,Q001359,39.22
+Three-way fusion,Roman Urdu,Q001359,93.134
+BM25F+mE5-small,Roman Urdu,Q001359,57.041
+mE5-small,Roman Urdu,Q001359,35.194
+BM25F (app),Roman Urdu,Q001359,21.694
+Language-routed fusion,English,Q001671,71.15
+Three-way fusion,English,Q001671,82.816
+BM25F+mE5-small,English,Q001671,48.081
+mE5-small,English,Q001671,38.475
+BM25F (app),English,Q001671,9.452
+Language-routed fusion,Urdu,Q002121,133.212
+Three-way fusion,Urdu,Q002121,134.928
+BM25F+mE5-small,Urdu,Q002121,102.207
+mE5-small,Urdu,Q002121,34.303
+BM25F (app),Urdu,Q002121,67.712
+Language-routed fusion,Roman Urdu,Q001527,39.673
+Three-way fusion,Roman Urdu,Q001527,98.565
+BM25F+mE5-small,Roman Urdu,Q001527,61.579
+mE5-small,Roman Urdu,Q001527,35.885
+BM25F (app),Roman Urdu,Q001527,25.544
+Language-routed fusion,English,Q001559,69.885
+Three-way fusion,English,Q001559,87.112
+BM25F+mE5-small,English,Q001559,51.448
+mE5-small,English,Q001559,36.259
+BM25F (app),English,Q001559,15.032
+Language-routed fusion,English,Q001764,62.629
+Three-way fusion,English,Q001764,72.089
+BM25F+mE5-small,English,Q001764,39.21
+mE5-small,English,Q001764,31.642
+BM25F (app),English,Q001764,7.416
+Language-routed fusion,Urdu,Q002071,81.891
+Three-way fusion,Urdu,Q002071,82.988
+BM25F+mE5-small,Urdu,Q002071,50.106
+mE5-small,Urdu,Q002071,32.097
+BM25F (app),Urdu,Q002071,17.852
+Language-routed fusion,Roman Urdu,Q001886,39.224
+Three-way fusion,Roman Urdu,Q001886,84.515
+BM25F+mE5-small,Roman Urdu,Q001886,49.622
+mE5-small,Roman Urdu,Q001886,36.291
+BM25F (app),Roman Urdu,Q001886,13.18
+Language-routed fusion,Roman Urdu,Q000023,42.249
+Three-way fusion,Roman Urdu,Q000023,104.886
+BM25F+mE5-small,Roman Urdu,Q000023,67.39
+mE5-small,Roman Urdu,Q000023,38.343
+BM25F (app),Roman Urdu,Q000023,28.922
+Language-routed fusion,Roman Urdu,Q001569,35.766
+Three-way fusion,Roman Urdu,Q001569,164.283
+BM25F+mE5-small,Roman Urdu,Q001569,128.119
+mE5-small,Roman Urdu,Q001569,32.447
+BM25F (app),Roman Urdu,Q001569,95.52
+Language-routed fusion,Urdu,Q000712,75.531
+Three-way fusion,Urdu,Q000712,77.655
+BM25F+mE5-small,Urdu,Q000712,44.933
+mE5-small,Urdu,Q000712,32.795
+BM25F (app),Urdu,Q000712,11.91
+Language-routed fusion,English,Q000878,69.695
+Three-way fusion,English,Q000878,129.96
+BM25F+mE5-small,English,Q000878,94.787
+mE5-small,English,Q000878,36.662
+BM25F (app),English,Q000878,57.973
+Language-routed fusion,Urdu,Q001164,183.31
+Three-way fusion,Urdu,Q001164,186.038
+BM25F+mE5-small,Urdu,Q001164,146.251
+mE5-small,Urdu,Q001164,37.938
+BM25F (app),Urdu,Q001164,108.122
+Language-routed fusion,Roman Urdu,Q001815,39.51
+Three-way fusion,Roman Urdu,Q001815,89.29
+BM25F+mE5-small,Roman Urdu,Q001815,55.198
+mE5-small,Roman Urdu,Q001815,36.681
+BM25F (app),Roman Urdu,Q001815,18.355
+Language-routed fusion,English,Q001247,66.81
+Three-way fusion,English,Q001247,79.993
+BM25F+mE5-small,English,Q001247,43.586
+mE5-small,English,Q001247,32.348
+BM25F (app),English,Q001247,11.078
+Language-routed fusion,Urdu,Q001478,145.013
+Three-way fusion,Urdu,Q001478,147.571
+BM25F+mE5-small,Urdu,Q001478,112.603
+mE5-small,Urdu,Q001478,34.555
+BM25F (app),Urdu,Q001478,77.875
+Language-routed fusion,Urdu,Q002179,160.034
+Three-way fusion,Urdu,Q002179,162.641
+BM25F+mE5-small,Urdu,Q002179,128.787
+mE5-small,Urdu,Q002179,32.886
+BM25F (app),Urdu,Q002179,95.711
+Language-routed fusion,English,Q000766,66.06
+Three-way fusion,English,Q000766,86.269
+BM25F+mE5-small,English,Q000766,52.296
+mE5-small,English,Q000766,34.156
+BM25F (app),English,Q000766,17.987
+Language-routed fusion,English,Q000350,63.568
+Three-way fusion,English,Q000350,73.276
+BM25F+mE5-small,English,Q000350,41.649
+mE5-small,English,Q000350,33.931
+BM25F (app),English,Q000350,7.572
+Language-routed fusion,English,Q000713,62.83
+Three-way fusion,English,Q000713,68.966
+BM25F+mE5-small,English,Q000713,35.457
+mE5-small,English,Q000713,31.3
+BM25F (app),English,Q000713,3.998
+Language-routed fusion,Roman Urdu,Q000085,40.539
+Three-way fusion,Roman Urdu,Q000085,87.521
+BM25F+mE5-small,Roman Urdu,Q000085,51.57
+mE5-small,Roman Urdu,Q000085,36.764
+BM25F (app),Roman Urdu,Q000085,14.658
+Language-routed fusion,Roman Urdu,Q001747,47.601
+Three-way fusion,Roman Urdu,Q001747,93.938
+BM25F+mE5-small,Roman Urdu,Q001747,57.216
+mE5-small,Roman Urdu,Q001747,44.432
+BM25F (app),Roman Urdu,Q001747,12.634
+Language-routed fusion,Urdu,Q001054,251.046
+Three-way fusion,Urdu,Q001054,252.637
+BM25F+mE5-small,Urdu,Q001054,219.772
+mE5-small,Urdu,Q001054,32.902
+BM25F (app),Urdu,Q001054,186.713
+Language-routed fusion,English,Q002154,62.872
+Three-way fusion,English,Q002154,77.692
+BM25F+mE5-small,English,Q002154,45.114
+mE5-small,English,Q002154,32.044
+BM25F (app),English,Q002154,12.946
+Language-routed fusion,Roman Urdu,Q002055,36.807
+Three-way fusion,Roman Urdu,Q002055,90.047
+BM25F+mE5-small,Roman Urdu,Q002055,53.12
+mE5-small,Roman Urdu,Q002055,33.744
+BM25F (app),Roman Urdu,Q002055,19.223
+Language-routed fusion,Urdu,Q000777,72.672
+Three-way fusion,Urdu,Q000777,74.368
+BM25F+mE5-small,Urdu,Q000777,42.678
+mE5-small,Urdu,Q000777,30.763
+BM25F (app),Urdu,Q000777,11.722
+Language-routed fusion,Roman Urdu,Q001082,41.22
+Three-way fusion,Roman Urdu,Q001082,99.763
+BM25F+mE5-small,Roman Urdu,Q001082,61.937
+mE5-small,Roman Urdu,Q001082,37.575
+BM25F (app),Roman Urdu,Q001082,24.21
+Language-routed fusion,Roman Urdu,Q002005,38.397
+Three-way fusion,Roman Urdu,Q002005,169.169
+BM25F+mE5-small,Roman Urdu,Q002005,132.507
+mE5-small,Roman Urdu,Q002005,35.104
+BM25F (app),Roman Urdu,Q002005,97.256
+Language-routed fusion,English,Q000772,67.495
+Three-way fusion,English,Q000772,78.371
+BM25F+mE5-small,English,Q000772,44.138
+mE5-small,English,Q000772,35.096
+BM25F (app),English,Q000772,8.89
+Language-routed fusion,Roman Urdu,Q000841,39.147
+Three-way fusion,Roman Urdu,Q000841,99.01
+BM25F+mE5-small,Roman Urdu,Q000841,62.113
+mE5-small,Roman Urdu,Q000841,35.274
+BM25F (app),Roman Urdu,Q000841,26.679
+Language-routed fusion,Urdu,Q000420,84.273
+Three-way fusion,Urdu,Q000420,86.007
+BM25F+mE5-small,Urdu,Q000420,51.066
+mE5-small,Urdu,Q000420,33.034
+BM25F (app),Urdu,Q000420,17.842
+Language-routed fusion,Roman Urdu,Q000336,36.196
+Three-way fusion,Roman Urdu,Q000336,82.274
+BM25F+mE5-small,Roman Urdu,Q000336,48.909
+mE5-small,Roman Urdu,Q000336,33.255
+BM25F (app),Roman Urdu,Q000336,15.504
+Language-routed fusion,Urdu,Q000468,161.033
+Three-way fusion,Urdu,Q000468,162.713
+BM25F+mE5-small,Urdu,Q000468,129.374
+mE5-small,Urdu,Q000468,32.334
+BM25F (app),Urdu,Q000468,96.844
+Language-routed fusion,English,Q001239,68.45
+Three-way fusion,English,Q001239,151.225
+BM25F+mE5-small,English,Q001239,115.814
+mE5-small,English,Q001239,35.528
+BM25F (app),English,Q001239,80.115
+Language-routed fusion,Urdu,Q001991,110.522
+Three-way fusion,Urdu,Q001991,112.542
+BM25F+mE5-small,Urdu,Q001991,74.085
+mE5-small,Urdu,Q001991,37.332
+BM25F (app),Urdu,Q001991,36.56
+Language-routed fusion,Roman Urdu,Q000852,36.508
+Three-way fusion,Roman Urdu,Q000852,81.569
+BM25F+mE5-small,Roman Urdu,Q000852,47.079
+mE5-small,Roman Urdu,Q000852,33.798
+BM25F (app),Roman Urdu,Q000852,13.129
+Language-routed fusion,Urdu,Q002068,77.512
+Three-way fusion,Urdu,Q002068,79.379
+BM25F+mE5-small,Urdu,Q002068,47.214
+mE5-small,Urdu,Q002068,31.955
+BM25F (app),Urdu,Q002068,15.106
+Language-routed fusion,Urdu,Q002023,84.61
+Three-way fusion,Urdu,Q002023,86.403
+BM25F+mE5-small,Urdu,Q002023,53.059
+mE5-small,Urdu,Q002023,35.038
+BM25F (app),Urdu,Q002023,17.864
+Language-routed fusion,English,Q001888,66.15
+Three-way fusion,English,Q001888,78.051
+BM25F+mE5-small,English,Q001888,45.05
+mE5-small,English,Q001888,34.97
+BM25F (app),English,Q001888,9.957
+Language-routed fusion,English,Q001130,62.583
+Three-way fusion,English,Q001130,77.545
+BM25F+mE5-small,English,Q001130,44.366
+mE5-small,English,Q001130,31.144
+BM25F (app),English,Q001130,13.065
+Language-routed fusion,English,Q001648,63.522
+Three-way fusion,English,Q001648,81.378
+BM25F+mE5-small,English,Q001648,48.448
+mE5-small,English,Q001648,32.37
+BM25F (app),English,Q001648,15.925
+Language-routed fusion,Urdu,Q001627,217.663
+Three-way fusion,Urdu,Q001627,219.561
+BM25F+mE5-small,Urdu,Q001627,183.814
+mE5-small,Urdu,Q001627,35.764
+BM25F (app),Urdu,Q001627,147.864
+Language-routed fusion,English,Q001679,74.54
+Three-way fusion,English,Q001679,89.831
+BM25F+mE5-small,English,Q001679,51.183
+mE5-small,English,Q001679,37.541
+BM25F (app),English,Q001679,13.485
+Language-routed fusion,Urdu,Q000272,87.395
+Three-way fusion,Urdu,Q000272,88.927
+BM25F+mE5-small,Urdu,Q000272,53.398
+mE5-small,Urdu,Q000272,41.177
+BM25F (app),Urdu,Q000272,12.024
+Language-routed fusion,Urdu,Q000617,83.89
+Three-way fusion,Urdu,Q000617,85.531
+BM25F+mE5-small,Urdu,Q000617,50.189
+mE5-small,Urdu,Q000617,34.216
+BM25F (app),Urdu,Q000617,15.768
+Language-routed fusion,Roman Urdu,Q001894,39.687
+Three-way fusion,Roman Urdu,Q001894,91.823
+BM25F+mE5-small,Roman Urdu,Q001894,56.812
+mE5-small,Roman Urdu,Q001894,35.82
+BM25F (app),Roman Urdu,Q001894,20.869
+Language-routed fusion,Roman Urdu,Q002155,35.68
+Three-way fusion,Roman Urdu,Q002155,81.94
+BM25F+mE5-small,Roman Urdu,Q002155,47.709
+mE5-small,Roman Urdu,Q002155,33.068
+BM25F (app),Roman Urdu,Q002155,14.485
+Language-routed fusion,Urdu,Q000136,79.117
+Three-way fusion,Urdu,Q000136,80.561
+BM25F+mE5-small,Urdu,Q000136,47.117
+mE5-small,Urdu,Q000136,33.103
+BM25F (app),Urdu,Q000136,13.824
+Language-routed fusion,Roman Urdu,Q000147,46.512
+Three-way fusion,Roman Urdu,Q000147,124.805
+BM25F+mE5-small,Roman Urdu,Q000147,68.138
+mE5-small,Roman Urdu,Q000147,41.702
+BM25F (app),Roman Urdu,Q000147,26.242
+Language-routed fusion,English,Q002096,76.017
+Three-way fusion,English,Q002096,175.407
+BM25F+mE5-small,English,Q002096,134.889
+mE5-small,English,Q002096,38.099
+BM25F (app),English,Q002096,96.639
+Language-routed fusion,English,Q001039,64.897
+Three-way fusion,English,Q001039,70.248
+BM25F+mE5-small,English,Q001039,35.437
+mE5-small,English,Q001039,31.964
+BM25F (app),English,Q001039,3.302
+Language-routed fusion,Urdu,Q000819,78.375
+Three-way fusion,Urdu,Q000819,80.02
+BM25F+mE5-small,Urdu,Q000819,45.709
+mE5-small,Urdu,Q000819,32.424
+BM25F (app),Urdu,Q000819,13.111
+Language-routed fusion,Roman Urdu,Q001428,38.519
+Three-way fusion,Roman Urdu,Q001428,83.389
+BM25F+mE5-small,Roman Urdu,Q001428,48.498
+mE5-small,Roman Urdu,Q001428,35.346
+BM25F (app),Roman Urdu,Q001428,13.014
+Language-routed fusion,English,Q000603,60.382
+Three-way fusion,English,Q000603,69.822
+BM25F+mE5-small,English,Q000603,39.229
+mE5-small,English,Q000603,31.468
+BM25F (app),English,Q000603,7.608
+Language-routed fusion,Roman Urdu,Q001927,46.913
+Three-way fusion,Roman Urdu,Q001927,98.698
+BM25F+mE5-small,Roman Urdu,Q001927,60.634
+mE5-small,Roman Urdu,Q001927,42.867
+BM25F (app),Roman Urdu,Q001927,17.617
+Language-routed fusion,Roman Urdu,Q001780,38.678
+Three-way fusion,Roman Urdu,Q001780,142.119
+BM25F+mE5-small,Roman Urdu,Q001780,108.093
+mE5-small,Roman Urdu,Q001780,35.282
+BM25F (app),Roman Urdu,Q001780,72.655
+Language-routed fusion,Roman Urdu,Q000377,41.601
+Three-way fusion,Roman Urdu,Q000377,130.137
+BM25F+mE5-small,Roman Urdu,Q000377,90.753
+mE5-small,Roman Urdu,Q000377,37.97
+BM25F (app),Roman Urdu,Q000377,52.632
+Language-routed fusion,Urdu,Q001399,89.826
+Three-way fusion,Urdu,Q001399,91.861
+BM25F+mE5-small,Urdu,Q001399,53.227
+mE5-small,Urdu,Q001399,34.845
+BM25F (app),Urdu,Q001399,18.189
+Language-routed fusion,Roman Urdu,Q001921,47.689
+Three-way fusion,Roman Urdu,Q001921,113.798
+BM25F+mE5-small,Roman Urdu,Q001921,72.151
+mE5-small,Roman Urdu,Q001921,43.019
+BM25F (app),Roman Urdu,Q001921,28.944
+Language-routed fusion,Urdu,Q002144,80.629
+Three-way fusion,Urdu,Q002144,82.245
+BM25F+mE5-small,Urdu,Q002144,47.298
+mE5-small,Urdu,Q002144,32.919
+BM25F (app),Urdu,Q002144,14.141
+Language-routed fusion,English,Q000834,74.294
+Three-way fusion,English,Q000834,92.766
+BM25F+mE5-small,English,Q000834,55.086
+mE5-small,English,Q000834,37.058
+BM25F (app),English,Q000834,17.876
+Language-routed fusion,Roman Urdu,Q000138,38.747
+Three-way fusion,Roman Urdu,Q000138,90.395
+BM25F+mE5-small,Roman Urdu,Q000138,50.615
+mE5-small,Roman Urdu,Q000138,35.093
+BM25F (app),Roman Urdu,Q000138,15.337
+Language-routed fusion,Urdu,Q001324,81.929
+Three-way fusion,Urdu,Q001324,83.489
+BM25F+mE5-small,Urdu,Q001324,46.711
+mE5-small,Urdu,Q001324,35.834
+BM25F (app),Urdu,Q001324,10.62
+Language-routed fusion,Roman Urdu,Q001783,41.286
+Three-way fusion,Roman Urdu,Q001783,98.054
+BM25F+mE5-small,Roman Urdu,Q001783,56.172
+mE5-small,Roman Urdu,Q001783,38.363
+BM25F (app),Roman Urdu,Q001783,17.657
+Language-routed fusion,English,Q001147,68.6
+Three-way fusion,English,Q001147,79.116
+BM25F+mE5-small,English,Q001147,43.966
+mE5-small,English,Q001147,34.933
+BM25F (app),English,Q001147,8.867
+Language-routed fusion,English,Q000365,64.762
+Three-way fusion,English,Q000365,73.226
+BM25F+mE5-small,English,Q000365,42.003
+mE5-small,English,Q000365,34.828
+BM25F (app),English,Q000365,7.016
+Language-routed fusion,English,Q000182,66.018
+Three-way fusion,English,Q000182,82.177
+BM25F+mE5-small,English,Q000182,46.702
+mE5-small,English,Q000182,32.215
+BM25F (app),English,Q000182,14.286
+Language-routed fusion,English,Q001412,79.267
+Three-way fusion,English,Q001412,95.469
+BM25F+mE5-small,English,Q001412,52.246
+mE5-small,English,Q001412,38.236
+BM25F (app),English,Q001412,13.847
+Language-routed fusion,Urdu,Q001594,80.975
+Three-way fusion,Urdu,Q001594,82.697
+BM25F+mE5-small,Urdu,Q001594,46.08
+mE5-small,Urdu,Q001594,35.057
+BM25F (app),Urdu,Q001594,10.802
+Language-routed fusion,Roman Urdu,Q000685,53.912
+Three-way fusion,Roman Urdu,Q000685,202.52
+BM25F+mE5-small,Roman Urdu,Q000685,160.405
+mE5-small,Roman Urdu,Q000685,50.163
+BM25F (app),Roman Urdu,Q000685,110.086
+Language-routed fusion,English,Q000194,76.142
+Three-way fusion,English,Q000194,85.654
+BM25F+mE5-small,English,Q000194,46.225
+mE5-small,English,Q000194,38.589
+BM25F (app),English,Q000194,7.458
+Language-routed fusion,Urdu,Q000845,138.245
+Three-way fusion,Urdu,Q000845,141.285
+BM25F+mE5-small,Urdu,Q000845,74.355
+mE5-small,Urdu,Q000845,43.447
+BM25F (app),Urdu,Q000845,30.663
+Language-routed fusion,Roman Urdu,Q002016,67.744
+Three-way fusion,Roman Urdu,Q002016,125.582
+BM25F+mE5-small,Roman Urdu,Q002016,87.057
+mE5-small,Roman Urdu,Q002016,63.226
+BM25F (app),Roman Urdu,Q002016,23.696
+Language-routed fusion,English,Q001081,83.156
+Three-way fusion,English,Q001081,174.861
+BM25F+mE5-small,English,Q001081,126.822
+mE5-small,English,Q001081,38.242
+BM25F (app),English,Q001081,88.433
+Language-routed fusion,English,Q001214,70.492
+Three-way fusion,English,Q001214,80.948
+BM25F+mE5-small,English,Q001214,44.123
+mE5-small,English,Q001214,35.69
+BM25F (app),English,Q001214,8.28
+Language-routed fusion,English,Q001349,133.436
+Three-way fusion,English,Q001349,154.464
+BM25F+mE5-small,English,Q001349,94.061
+mE5-small,English,Q001349,75.087
+BM25F (app),English,Q001349,18.816
+Language-routed fusion,English,Q000534,87.363
+Three-way fusion,English,Q000534,94.392
+BM25F+mE5-small,English,Q000534,49.73
+mE5-small,English,Q000534,44.699
+BM25F (app),English,Q000534,4.814
+Language-routed fusion,English,Q002093,91.002
+Three-way fusion,English,Q002093,109.032
+BM25F+mE5-small,English,Q002093,62.775
+mE5-small,English,Q002093,46.76
+BM25F (app),English,Q002093,15.814
+Language-routed fusion,English,Q001676,93.867
+Three-way fusion,English,Q001676,116.977
+BM25F+mE5-small,English,Q001676,71.054
+mE5-small,English,Q001676,50.866
+BM25F (app),English,Q001676,20.019
+Language-routed fusion,Urdu,Q000056,90.422
+Three-way fusion,Urdu,Q000056,92.241
+BM25F+mE5-small,Urdu,Q000056,54.927
+mE5-small,Urdu,Q000056,33.152
+BM25F (app),Urdu,Q000056,21.494
+Language-routed fusion,English,Q001165,71.111
+Three-way fusion,English,Q001165,92.546
+BM25F+mE5-small,English,Q001165,55.46
+mE5-small,English,Q001165,36.079
+BM25F (app),English,Q001165,19.162
+Language-routed fusion,Urdu,Q002176,78.492
+Three-way fusion,Urdu,Q002176,80.093
+BM25F+mE5-small,Urdu,Q002176,44.985
+mE5-small,Urdu,Q002176,37.594
+BM25F (app),Urdu,Q002176,7.199
+Language-routed fusion,English,Q000308,66.873
+Three-way fusion,English,Q000308,81.088
+BM25F+mE5-small,English,Q000308,49.027
+mE5-small,English,Q000308,36.653
+BM25F (app),English,Q000308,12.188
+Language-routed fusion,English,Q001101,69.054
+Three-way fusion,English,Q001101,101.599
+BM25F+mE5-small,English,Q001101,66.564
+mE5-small,English,Q001101,36.705
+BM25F (app),English,Q001101,29.7
+Language-routed fusion,Urdu,Q001534,99.239
+Three-way fusion,Urdu,Q001534,101.253
+BM25F+mE5-small,Urdu,Q001534,65.522
+mE5-small,Urdu,Q001534,39.936
+BM25F (app),Urdu,Q001534,25.35
+Language-routed fusion,English,Q001980,73.227
+Three-way fusion,English,Q001980,89.654
+BM25F+mE5-small,English,Q001980,54.138
+mE5-small,English,Q001980,39.469
+BM25F (app),English,Q001980,14.508
+Language-routed fusion,Roman Urdu,Q000652,47.091
+Three-way fusion,Roman Urdu,Q000652,123.654
+BM25F+mE5-small,Roman Urdu,Q000652,74.941
+mE5-small,Roman Urdu,Q000652,43.315
+BM25F (app),Roman Urdu,Q000652,31.454
+Language-routed fusion,Roman Urdu,Q001154,43.122
+Three-way fusion,Roman Urdu,Q001154,97.889
+BM25F+mE5-small,Roman Urdu,Q001154,59.591
+mE5-small,Roman Urdu,Q001154,39.289
+BM25F (app),Roman Urdu,Q001154,20.127
+Language-routed fusion,Urdu,Q000355,269.962
+Three-way fusion,Urdu,Q000355,272.63
+BM25F+mE5-small,Urdu,Q000355,224.897
+mE5-small,Urdu,Q000355,47.246
+BM25F (app),Urdu,Q000355,177.456
+Language-routed fusion,Roman Urdu,Q000141,48.782
+Three-way fusion,Roman Urdu,Q000141,103.434
+BM25F+mE5-small,Roman Urdu,Q000141,63.853
+mE5-small,Roman Urdu,Q000141,45.018
+BM25F (app),Roman Urdu,Q000141,18.716
+Language-routed fusion,Roman Urdu,Q000756,40.515
+Three-way fusion,Roman Urdu,Q000756,140.105
+BM25F+mE5-small,Roman Urdu,Q000756,105.522
+mE5-small,Roman Urdu,Q000756,35.838
+BM25F (app),Roman Urdu,Q000756,69.563
+Language-routed fusion,Roman Urdu,Q000844,36.91
+Three-way fusion,Roman Urdu,Q000844,138.29
+BM25F+mE5-small,Roman Urdu,Q000844,102.574
+mE5-small,Roman Urdu,Q000844,32.397
+BM25F (app),Roman Urdu,Q000844,70.025
+Language-routed fusion,Roman Urdu,Q000348,36.933
+Three-way fusion,Roman Urdu,Q000348,84.956
+BM25F+mE5-small,Roman Urdu,Q000348,48.655
+mE5-small,Roman Urdu,Q000348,33.616
+BM25F (app),Roman Urdu,Q000348,14.849
+Language-routed fusion,Roman Urdu,Q001407,40.659
+Three-way fusion,Roman Urdu,Q001407,94.955
+BM25F+mE5-small,Roman Urdu,Q001407,51.078
+mE5-small,Roman Urdu,Q001407,37.258
+BM25F (app),Roman Urdu,Q001407,13.667
+Language-routed fusion,English,Q001947,80.244
+Three-way fusion,English,Q001947,105.51
+BM25F+mE5-small,English,Q001947,59.495
+mE5-small,English,Q001947,38.247
+BM25F (app),English,Q001947,20.9
+Language-routed fusion,English,Q001334,86.892
+Three-way fusion,English,Q001334,95.066
+BM25F+mE5-small,English,Q001334,51.179
+mE5-small,English,Q001334,44.734
+BM25F (app),English,Q001334,6.294
+Language-routed fusion,Urdu,Q001659,79.142
+Three-way fusion,Urdu,Q001659,81.125
+BM25F+mE5-small,Urdu,Q001659,45.173
+mE5-small,Urdu,Q001659,36.512
+BM25F (app),Urdu,Q001659,8.462
+Language-routed fusion,Urdu,Q001065,126.202
+Three-way fusion,Urdu,Q001065,129.048
+BM25F+mE5-small,Urdu,Q001065,80.146
+mE5-small,Urdu,Q001065,58.912
+BM25F (app),Urdu,Q001065,21.023
+Language-routed fusion,Roman Urdu,Q001794,55.396
+Three-way fusion,Roman Urdu,Q001794,229.958
+BM25F+mE5-small,Roman Urdu,Q001794,168.34
+mE5-small,Roman Urdu,Q001794,50.641
+BM25F (app),Roman Urdu,Q001794,117.539
+Language-routed fusion,Roman Urdu,Q001371,50.224
+Three-way fusion,Roman Urdu,Q001371,110.292
+BM25F+mE5-small,Roman Urdu,Q001371,63.632
+mE5-small,Roman Urdu,Q001371,46.862
+BM25F (app),Roman Urdu,Q001371,16.615
+Language-routed fusion,English,Q001442,107.272
+Three-way fusion,English,Q001442,116.969
+BM25F+mE5-small,English,Q001442,76.088
+mE5-small,English,Q001442,68.153
+BM25F (app),English,Q001442,7.78
+Language-routed fusion,Roman Urdu,Q000529,45.093
+Three-way fusion,Roman Urdu,Q000529,96.999
+BM25F+mE5-small,Roman Urdu,Q000529,56.751
+mE5-small,Roman Urdu,Q000529,41.138
+BM25F (app),Roman Urdu,Q000529,15.461
+Language-routed fusion,Roman Urdu,Q000171,40.963
+Three-way fusion,Roman Urdu,Q000171,92.828
+BM25F+mE5-small,Roman Urdu,Q000171,55.434
+mE5-small,Roman Urdu,Q000171,38.342
+BM25F (app),Roman Urdu,Q000171,16.953
+Language-routed fusion,Urdu,Q000587,82.755
+Three-way fusion,Urdu,Q000587,84.305
+BM25F+mE5-small,Urdu,Q000587,51.049
+mE5-small,Urdu,Q000587,31.849
+BM25F (app),Urdu,Q000587,19.01
+Language-routed fusion,Roman Urdu,Q000044,41.484
+Three-way fusion,Roman Urdu,Q000044,181.978
+BM25F+mE5-small,Roman Urdu,Q000044,139.755
+mE5-small,Roman Urdu,Q000044,38.14
+BM25F (app),Roman Urdu,Q000044,101.424
+Language-routed fusion,English,Q000206,87.123
+Three-way fusion,English,Q000206,193.401
+BM25F+mE5-small,English,Q000206,152.397
+mE5-small,English,Q000206,48.354
+BM25F (app),English,Q000206,103.858
+Language-routed fusion,English,Q000965,95.715
+Three-way fusion,English,Q000965,107.845
+BM25F+mE5-small,English,Q000965,68.013
+mE5-small,English,Q000965,57.64
+BM25F (app),English,Q000965,10.253
+Language-routed fusion,Urdu,Q000955,188.093
+Three-way fusion,Urdu,Q000955,190.233
+BM25F+mE5-small,Urdu,Q000955,147.648
+mE5-small,Urdu,Q000955,45.212
+BM25F (app),Urdu,Q000955,102.201
+Language-routed fusion,English,Q000078,75.986
+Three-way fusion,English,Q000078,91.892
+BM25F+mE5-small,English,Q000078,55.24
+mE5-small,English,Q000078,41.812
+BM25F (app),English,Q000078,13.274
+Language-routed fusion,English,Q001424,84.585
+Three-way fusion,English,Q001424,112.012
+BM25F+mE5-small,English,Q001424,70.057
+mE5-small,English,Q001424,45.363
+BM25F (app),English,Q001424,24.54
+Language-routed fusion,Urdu,Q000231,86.326
+Three-way fusion,Urdu,Q000231,87.821
+BM25F+mE5-small,Urdu,Q000231,52.044
+mE5-small,Urdu,Q000231,37.636
+BM25F (app),Urdu,Q000231,14.218
+Language-routed fusion,English,Q001571,74.597
+Three-way fusion,English,Q001571,93.078
+BM25F+mE5-small,English,Q001571,52.518
+mE5-small,English,Q001571,35.788
+BM25F (app),English,Q001571,16.577
+Language-routed fusion,English,Q001398,71.391
+Three-way fusion,English,Q001398,88.439
+BM25F+mE5-small,English,Q001398,51.03
+mE5-small,English,Q001398,35.634
+BM25F (app),English,Q001398,15.207
+Language-routed fusion,English,Q000559,83.289
+Three-way fusion,English,Q000559,99.14
+BM25F+mE5-small,English,Q000559,57.119
+mE5-small,English,Q000559,43.457
+BM25F (app),English,Q000559,13.51
+Language-routed fusion,Urdu,Q000223,167.734
+Three-way fusion,Urdu,Q000223,169.758
+BM25F+mE5-small,Urdu,Q000223,133.697
+mE5-small,Urdu,Q000223,35.364
+BM25F (app),Urdu,Q000223,98.176
+Language-routed fusion,Urdu,Q001715,92.948
+Three-way fusion,Urdu,Q001715,95.539
+BM25F+mE5-small,Urdu,Q001715,57.975
+mE5-small,Urdu,Q001715,35.263
+BM25F (app),Urdu,Q001715,22.52
+Language-routed fusion,English,Q001526,85.58
+Three-way fusion,English,Q001526,101.79
+BM25F+mE5-small,English,Q001526,48.633
+mE5-small,English,Q001526,34.593
+BM25F (app),English,Q001526,13.886
+Language-routed fusion,Urdu,Q000068,93.58
+Three-way fusion,Urdu,Q000068,94.623
+BM25F+mE5-small,Urdu,Q000068,55.317
+mE5-small,Urdu,Q000068,38.078
+BM25F (app),Urdu,Q000068,17.014
+Language-routed fusion,Roman Urdu,Q000324,37.344
+Three-way fusion,Roman Urdu,Q000324,82.807
+BM25F+mE5-small,Roman Urdu,Q000324,45.747
+mE5-small,Roman Urdu,Q000324,34.618
+BM25F (app),Roman Urdu,Q000324,10.969
+Language-routed fusion,Roman Urdu,Q000076,41.774
+Three-way fusion,Roman Urdu,Q000076,88.064
+BM25F+mE5-small,Roman Urdu,Q000076,51.46
+mE5-small,Roman Urdu,Q000076,38.687
+BM25F (app),Roman Urdu,Q000076,12.618
+Language-routed fusion,Roman Urdu,Q000557,37.384
+Three-way fusion,Roman Urdu,Q000557,85.144
+BM25F+mE5-small,Roman Urdu,Q000557,49.625
+mE5-small,Roman Urdu,Q000557,33.779
+BM25F (app),Roman Urdu,Q000557,15.695
+Language-routed fusion,English,Q000110,79.811
+Three-way fusion,English,Q000110,93.288
+BM25F+mE5-small,English,Q000110,52.524
+mE5-small,English,Q000110,40.99
+BM25F (app),English,Q000110,11.407
+Language-routed fusion,Urdu,Q001420,144.009
+Three-way fusion,Urdu,Q001420,145.879
+BM25F+mE5-small,Urdu,Q001420,109.878
+mE5-small,Urdu,Q001420,36.823
+BM25F (app),Urdu,Q001420,72.895
+Language-routed fusion,English,Q000640,75.195
+Three-way fusion,English,Q000640,148.087
+BM25F+mE5-small,English,Q000640,106.604
+mE5-small,English,Q000640,35.421
+BM25F (app),English,Q000640,71.056
+Language-routed fusion,Urdu,Q000686,145.728
+Three-way fusion,Urdu,Q000686,148.398
+BM25F+mE5-small,Urdu,Q000686,110.817
+mE5-small,Urdu,Q000686,36.931
+BM25F (app),Urdu,Q000686,73.713
+Language-routed fusion,English,Q001479,69.432
+Three-way fusion,English,Q001479,79.653
+BM25F+mE5-small,English,Q001479,46.084
+mE5-small,English,Q001479,37.938
+BM25F (app),English,Q001479,7.994
+Language-routed fusion,English,Q000820,72.45
+Three-way fusion,English,Q000820,134.464
+BM25F+mE5-small,English,Q000820,97.059
+mE5-small,English,Q000820,37.593
+BM25F (app),English,Q000820,59.313
+Language-routed fusion,English,Q001847,67.917
+Three-way fusion,English,Q001847,86.891
+BM25F+mE5-small,English,Q001847,52.004
+mE5-small,English,Q001847,35.112
+BM25F (app),English,Q001847,16.766
+Language-routed fusion,Roman Urdu,Q000201,34.036
+Three-way fusion,Roman Urdu,Q000201,68.292
+BM25F+mE5-small,Roman Urdu,Q000201,35.835
+mE5-small,Roman Urdu,Q000201,31.637
+BM25F (app),Roman Urdu,Q000201,4.044
+Language-routed fusion,Roman Urdu,Q000873,39.562
+Three-way fusion,Roman Urdu,Q000873,88.496
+BM25F+mE5-small,Roman Urdu,Q000873,54.655
+mE5-small,Roman Urdu,Q000873,35.926
+BM25F (app),Roman Urdu,Q000873,18.602
+Language-routed fusion,Urdu,Q000018,157.292
+Three-way fusion,Urdu,Q000018,158.975
+BM25F+mE5-small,Urdu,Q000018,125.303
+mE5-small,Urdu,Q000018,34.604
+BM25F (app),Urdu,Q000018,90.506
+Language-routed fusion,Roman Urdu,Q000747,41.453
+Three-way fusion,Roman Urdu,Q000747,87.832
+BM25F+mE5-small,Roman Urdu,Q000747,53.817
+mE5-small,Roman Urdu,Q000747,38.088
+BM25F (app),Roman Urdu,Q000747,15.577
+Language-routed fusion,Urdu,Q000039,90.233
+Three-way fusion,Urdu,Q000039,91.617
+BM25F+mE5-small,Urdu,Q000039,57.929
+mE5-small,Urdu,Q000039,33.941
+BM25F (app),Urdu,Q000039,23.8
+Language-routed fusion,Urdu,Q000006,106.533
+Three-way fusion,Urdu,Q000006,108.406
+BM25F+mE5-small,Urdu,Q000006,67.898
+mE5-small,Urdu,Q000006,44.482
+BM25F (app),Urdu,Q000006,23.167
+Language-routed fusion,Urdu,Q002112,68.816
+Three-way fusion,Urdu,Q002112,70.248
+BM25F+mE5-small,Urdu,Q002112,40.106
+mE5-small,Urdu,Q002112,36.018
+BM25F (app),Urdu,Q002112,3.884
+Language-routed fusion,Urdu,Q000103,90.824
+Three-way fusion,Urdu,Q000103,92.531
+BM25F+mE5-small,Urdu,Q000103,56.496
+mE5-small,Urdu,Q000103,34.601
+BM25F (app),Urdu,Q000103,21.706
+Language-routed fusion,Urdu,Q000634,93.934
+Three-way fusion,Urdu,Q000634,96.18
+BM25F+mE5-small,Urdu,Q000634,59.435
+mE5-small,Urdu,Q000634,41.67
+BM25F (app),Urdu,Q000634,17.572
+Language-routed fusion,English,Q001026,72.9
+Three-way fusion,English,Q001026,82.783
+BM25F+mE5-small,English,Q001026,44.833
+mE5-small,English,Q001026,37.401
+BM25F (app),English,Q001026,7.24
+Language-routed fusion,English,Q001829,115.745
+Three-way fusion,English,Q001829,139.474
+BM25F+mE5-small,English,Q001829,86.781
+mE5-small,English,Q001829,64.955
+BM25F (app),English,Q001829,21.676
+Language-routed fusion,Urdu,Q001155,79.96
+Three-way fusion,Urdu,Q001155,81.842
+BM25F+mE5-small,Urdu,Q001155,49.793
+mE5-small,Urdu,Q001155,31.875
+BM25F (app),Urdu,Q001155,17.728
+Language-routed fusion,Urdu,Q000358,92.847
+Three-way fusion,Urdu,Q000358,94.906
+BM25F+mE5-small,Urdu,Q000358,52.106
+mE5-small,Urdu,Q000358,34.487
+BM25F (app),Urdu,Q000358,17.425
+Language-routed fusion,Roman Urdu,Q001590,41.468
+Three-way fusion,Roman Urdu,Q001590,110.972
+BM25F+mE5-small,Roman Urdu,Q001590,63.202
+mE5-small,Roman Urdu,Q001590,38.0
+BM25F (app),Roman Urdu,Q001590,24.99
+Language-routed fusion,Urdu,Q001252,157.225
+Three-way fusion,Urdu,Q001252,159.618
+BM25F+mE5-small,Urdu,Q001252,116.483
+mE5-small,Urdu,Q001252,41.843
+BM25F (app),Urdu,Q001252,74.447
+Language-routed fusion,Urdu,Q001863,85.445
+Three-way fusion,Urdu,Q001863,86.949
+BM25F+mE5-small,Urdu,Q001863,45.499
+mE5-small,Urdu,Q001863,35.139
+BM25F (app),Urdu,Q001863,10.1
+Language-routed fusion,Urdu,Q000228,109.782
+Three-way fusion,Urdu,Q000228,111.482
+BM25F+mE5-small,Urdu,Q000228,63.296
+mE5-small,Urdu,Q000228,37.176
+BM25F (app),Urdu,Q000228,25.963
+Language-routed fusion,Urdu,Q000275,85.765
+Three-way fusion,Urdu,Q000275,87.296
+BM25F+mE5-small,Urdu,Q000275,49.747
+mE5-small,Urdu,Q000275,34.692
+BM25F (app),Urdu,Q000275,14.864
+Language-routed fusion,Roman Urdu,Q002143,46.08
+Three-way fusion,Roman Urdu,Q002143,118.76
+BM25F+mE5-small,Roman Urdu,Q002143,70.262
+mE5-small,Roman Urdu,Q002143,42.667
+BM25F (app),Roman Urdu,Q002143,27.44
+Language-routed fusion,Urdu,Q000151,86.259
+Three-way fusion,Urdu,Q000151,88.05
+BM25F+mE5-small,Urdu,Q000151,53.311
+mE5-small,Urdu,Q000151,37.22
+BM25F (app),Urdu,Q000151,15.895
+Language-routed fusion,English,Q001630,71.765
+Three-way fusion,English,Q001630,90.863
+BM25F+mE5-small,English,Q001630,55.17
+mE5-small,English,Q001630,37.851
+BM25F (app),English,Q001630,17.115
+Language-routed fusion,Urdu,Q001169,188.358
+Three-way fusion,Urdu,Q001169,190.583
+BM25F+mE5-small,Urdu,Q001169,149.573
+mE5-small,Urdu,Q001169,44.188
+BM25F (app),Urdu,Q001169,105.182
+Language-routed fusion,Roman Urdu,Q002175,39.561
+Three-way fusion,Roman Urdu,Q002175,160.26
+BM25F+mE5-small,Roman Urdu,Q002175,127.038
+mE5-small,Roman Urdu,Q002175,37.4
+BM25F (app),Roman Urdu,Q002175,89.464
+Language-routed fusion,Urdu,Q000791,118.074
+Three-way fusion,Urdu,Q000791,120.129
+BM25F+mE5-small,Urdu,Q000791,80.221
+mE5-small,Urdu,Q000791,45.502
+BM25F (app),Urdu,Q000791,34.542
+Language-routed fusion,English,Q000279,65.167
+Three-way fusion,English,Q000279,80.039
+BM25F+mE5-small,English,Q000279,46.062
+mE5-small,English,Q000279,33.179
+BM25F (app),English,Q000279,12.728
+Language-routed fusion,English,Q001361,58.114
+Three-way fusion,English,Q001361,148.287
+BM25F+mE5-small,English,Q001361,118.202
+mE5-small,English,Q001361,29.554
+BM25F (app),English,Q001361,88.182
+Language-routed fusion,Roman Urdu,Q000661,40.638
+Three-way fusion,Roman Urdu,Q000661,151.646
+BM25F+mE5-small,Roman Urdu,Q000661,112.51
+mE5-small,Roman Urdu,Q000661,37.245
+BM25F (app),Roman Urdu,Q000661,75.113
+Language-routed fusion,Urdu,Q001838,135.625
+Three-way fusion,Urdu,Q001838,137.943
+BM25F+mE5-small,Urdu,Q001838,100.946
+mE5-small,Urdu,Q001838,39.741
+BM25F (app),Urdu,Q001838,61.04
+Language-routed fusion,Urdu,Q001366,158.427
+Three-way fusion,Urdu,Q001366,160.728
+BM25F+mE5-small,Urdu,Q001366,125.456
+mE5-small,Urdu,Q001366,33.863
+BM25F (app),Urdu,Q001366,91.37
+Language-routed fusion,Roman Urdu,Q000723,36.203
+Three-way fusion,Roman Urdu,Q000723,84.818
+BM25F+mE5-small,Roman Urdu,Q000723,50.913
+mE5-small,Roman Urdu,Q000723,32.552
+BM25F (app),Roman Urdu,Q000723,18.239
+Language-routed fusion,Roman Urdu,Q001753,41.482
+Three-way fusion,Roman Urdu,Q001753,138.936
+BM25F+mE5-small,Roman Urdu,Q001753,102.257
+mE5-small,Roman Urdu,Q001753,36.991
+BM25F (app),Roman Urdu,Q001753,65.128
+Language-routed fusion,English,Q000179,61.758
+Three-way fusion,English,Q000179,74.385
+BM25F+mE5-small,English,Q000179,43.312
+mE5-small,English,Q000179,32.318
+BM25F (app),English,Q000179,10.835
+Language-routed fusion,English,Q001537,65.083
+Three-way fusion,English,Q001537,173.427
+BM25F+mE5-small,English,Q001537,138.352
+mE5-small,English,Q001537,32.391
+BM25F (app),English,Q001537,105.796
+Language-routed fusion,Urdu,Q001019,92.104
+Three-way fusion,Urdu,Q001019,93.501
+BM25F+mE5-small,Urdu,Q001019,58.469
+mE5-small,Urdu,Q001019,50.223
+BM25F (app),Urdu,Q001019,7.997
+Language-routed fusion,English,Q000270,67.829
+Three-way fusion,English,Q000270,77.85
+BM25F+mE5-small,English,Q000270,43.066
+mE5-small,English,Q000270,35.243
+BM25F (app),English,Q000270,7.673
+Language-routed fusion,Urdu,Q001855,85.231
+Three-way fusion,Urdu,Q001855,87.644
+BM25F+mE5-small,Urdu,Q001855,53.31
+mE5-small,Urdu,Q001855,40.418
+BM25F (app),Urdu,Q001855,12.675
+Language-routed fusion,Roman Urdu,Q000908,37.542
+Three-way fusion,Roman Urdu,Q000908,79.405
+BM25F+mE5-small,Roman Urdu,Q000908,47.778
+mE5-small,Roman Urdu,Q000908,34.728
+BM25F (app),Roman Urdu,Q000908,12.897
+Language-routed fusion,Roman Urdu,Q000064,34.366
+Three-way fusion,Roman Urdu,Q000064,73.222
+BM25F+mE5-small,Roman Urdu,Q000064,43.209
+mE5-small,Roman Urdu,Q000064,31.022
+BM25F (app),Roman Urdu,Q000064,12.011
+Language-routed fusion,Roman Urdu,Q000452,37.184
+Three-way fusion,Roman Urdu,Q000452,138.432
+BM25F+mE5-small,Roman Urdu,Q000452,106.638
+mE5-small,Roman Urdu,Q000452,33.419
+BM25F (app),Roman Urdu,Q000452,73.069
+Language-routed fusion,English,Q002004,62.465
+Three-way fusion,English,Q002004,154.908
+BM25F+mE5-small,English,Q002004,123.692
+mE5-small,English,Q002004,33.321
+BM25F (app),English,Q002004,90.212
+Language-routed fusion,Urdu,Q000074,133.671
+Three-way fusion,Urdu,Q000074,135.371
+BM25F+mE5-small,Urdu,Q000074,101.202
+mE5-small,Urdu,Q000074,30.893
+BM25F (app),Urdu,Q000074,70.113
+Language-routed fusion,English,Q001694,61.129
+Three-way fusion,English,Q001694,110.317
+BM25F+mE5-small,English,Q001694,78.76
+mE5-small,English,Q001694,30.961
+BM25F (app),English,Q001694,47.673
+Language-routed fusion,Roman Urdu,Q000073,47.841
+Three-way fusion,Roman Urdu,Q000073,108.689
+BM25F+mE5-small,Roman Urdu,Q000073,72.842
+mE5-small,Roman Urdu,Q000073,44.449
+BM25F (app),Roman Urdu,Q000073,28.253
+Language-routed fusion,Urdu,Q001004,76.503
+Three-way fusion,Urdu,Q001004,77.893
+BM25F+mE5-small,Urdu,Q001004,46.55
+mE5-small,Urdu,Q001004,29.46
+BM25F (app),Urdu,Q001004,16.896
+Language-routed fusion,English,Q001896,69.162
+Three-way fusion,English,Q001896,74.458
+BM25F+mE5-small,English,Q001896,36.246
+mE5-small,English,Q001896,32.495
+BM25F (app),English,Q001896,3.604
+Language-routed fusion,Roman Urdu,Q001587,39.101
+Three-way fusion,Roman Urdu,Q001587,87.193
+BM25F+mE5-small,Roman Urdu,Q001587,51.916
+mE5-small,Roman Urdu,Q001587,35.937
+BM25F (app),Roman Urdu,Q001587,15.828
+Language-routed fusion,English,Q001836,65.672
+Three-way fusion,English,Q001836,123.885
+BM25F+mE5-small,English,Q001836,90.717
+mE5-small,English,Q001836,34.037
+BM25F (app),English,Q001836,56.557
+Language-routed fusion,Roman Urdu,Q001948,36.523
+Three-way fusion,Roman Urdu,Q001948,92.585
+BM25F+mE5-small,Roman Urdu,Q001948,55.926
+mE5-small,Roman Urdu,Q001948,33.28
+BM25F (app),Roman Urdu,Q001948,22.492
+Language-routed fusion,English,Q000430,60.989
+Three-way fusion,English,Q000430,74.468
+BM25F+mE5-small,English,Q000430,42.511
+mE5-small,English,Q000430,30.294
+BM25F (app),English,Q000430,12.098
+Language-routed fusion,Urdu,Q001306,158.052
+Three-way fusion,Urdu,Q001306,160.851
+BM25F+mE5-small,Urdu,Q001306,127.492
+mE5-small,Urdu,Q001306,30.573
+BM25F (app),Urdu,Q001306,96.722
+Language-routed fusion,Urdu,Q001094,89.542
+Three-way fusion,Urdu,Q001094,91.431
+BM25F+mE5-small,Urdu,Q001094,58.068
+mE5-small,Urdu,Q001094,31.809
+BM25F (app),Urdu,Q001094,26.102
+Language-routed fusion,English,Q001601,63.943
+Three-way fusion,English,Q001601,163.446
+BM25F+mE5-small,English,Q001601,129.19
+mE5-small,English,Q001601,32.448
+BM25F (app),English,Q001601,96.589
+Language-routed fusion,English,Q001400,76.724
+Three-way fusion,English,Q001400,86.626
+BM25F+mE5-small,English,Q001400,53.243
+mE5-small,English,Q001400,44.83
+BM25F (app),English,Q001400,8.262
+Language-routed fusion,Urdu,Q001705,102.034
+Three-way fusion,Urdu,Q001705,103.251
+BM25F+mE5-small,Urdu,Q001705,66.125
+mE5-small,Urdu,Q001705,37.826
+BM25F (app),Urdu,Q001705,28.055
+Language-routed fusion,English,Q001989,77.722
+Three-way fusion,English,Q001989,170.818
+BM25F+mE5-small,English,Q001989,130.33
+mE5-small,English,Q001989,39.587
+BM25F (app),English,Q001989,90.591
+Language-routed fusion,Roman Urdu,Q001602,38.861
+Three-way fusion,Roman Urdu,Q001602,92.849
+BM25F+mE5-small,Roman Urdu,Q001602,57.04
+mE5-small,Roman Urdu,Q001602,35.657
+BM25F (app),Roman Urdu,Q001602,21.244
+Language-routed fusion,English,Q001005,73.01
+Three-way fusion,English,Q001005,88.099
+BM25F+mE5-small,English,Q001005,49.284
+mE5-small,English,Q001005,36.057
+BM25F (app),English,Q001005,13.002
+Language-routed fusion,Roman Urdu,Q002028,41.426
+Three-way fusion,Roman Urdu,Q002028,90.037
+BM25F+mE5-small,Roman Urdu,Q002028,53.163
+mE5-small,Roman Urdu,Q002028,37.71
+BM25F (app),Roman Urdu,Q002028,15.235
+Language-routed fusion,Roman Urdu,Q001524,41.878
+Three-way fusion,Roman Urdu,Q001524,97.102
+BM25F+mE5-small,Roman Urdu,Q001524,51.366
+mE5-small,Roman Urdu,Q001524,37.657
+BM25F (app),Roman Urdu,Q001524,13.551
+Language-routed fusion,Roman Urdu,Q001999,39.626
+Three-way fusion,Roman Urdu,Q001999,109.021
+BM25F+mE5-small,Roman Urdu,Q001999,69.642
+mE5-small,Roman Urdu,Q001999,35.937
+BM25F (app),Roman Urdu,Q001999,33.451
+Language-routed fusion,Roman Urdu,Q000114,45.648
+Three-way fusion,Roman Urdu,Q000114,213.85
+BM25F+mE5-small,Roman Urdu,Q000114,180.999
+mE5-small,Roman Urdu,Q000114,41.21
+BM25F (app),Roman Urdu,Q000114,139.652
+Language-routed fusion,Urdu,Q001499,152.812
+Three-way fusion,Urdu,Q001499,155.057
+BM25F+mE5-small,Urdu,Q001499,113.24
+mE5-small,Urdu,Q001499,39.02
+BM25F (app),Urdu,Q001499,73.948
+Language-routed fusion,English,Q001023,55.489
+Three-way fusion,English,Q001023,61.134
+BM25F+mE5-small,English,Q001023,30.939
+mE5-small,English,Q001023,26.78
+BM25F (app),English,Q001023,4.007
+Language-routed fusion,Roman Urdu,Q000512,36.752
+Three-way fusion,Roman Urdu,Q000512,83.797
+BM25F+mE5-small,Roman Urdu,Q000512,49.07
+mE5-small,Roman Urdu,Q000512,33.395
+BM25F (app),Roman Urdu,Q000512,15.524
+Language-routed fusion,Roman Urdu,Q001623,35.172
+Three-way fusion,Roman Urdu,Q001623,90.038
+BM25F+mE5-small,Roman Urdu,Q001623,55.916
+mE5-small,Roman Urdu,Q001623,31.836
+BM25F (app),Roman Urdu,Q001623,23.887
+Language-routed fusion,English,Q001223,95.756
+Three-way fusion,English,Q001223,236.541
+BM25F+mE5-small,English,Q001223,197.362
+mE5-small,English,Q001223,59.364
+BM25F (app),English,Q001223,137.847
+Language-routed fusion,Roman Urdu,Q000515,54.715
+Three-way fusion,Roman Urdu,Q000515,98.002
+BM25F+mE5-small,Roman Urdu,Q000515,67.395
+mE5-small,Roman Urdu,Q000515,50.969
+BM25F (app),Roman Urdu,Q000515,16.272
+Language-routed fusion,English,Q001225,58.337
+Three-way fusion,English,Q001225,128.639
+BM25F+mE5-small,English,Q001225,97.507
+mE5-small,English,Q001225,29.741
+BM25F (app),English,Q001225,67.613
+Language-routed fusion,English,Q001554,66.306
+Three-way fusion,English,Q001554,80.119
+BM25F+mE5-small,English,Q001554,46.863
+mE5-small,English,Q001554,35.045
+BM25F (app),English,Q001554,11.667
+Language-routed fusion,Urdu,Q002032,77.951
+Three-way fusion,Urdu,Q002032,78.911
+BM25F+mE5-small,Urdu,Q002032,48.43
+mE5-small,Urdu,Q002032,35.071
+BM25F (app),Urdu,Q002032,13.153
+Language-routed fusion,Roman Urdu,Q000577,40.966
+Three-way fusion,Roman Urdu,Q000577,100.574
+BM25F+mE5-small,Roman Urdu,Q000577,59.652
+mE5-small,Roman Urdu,Q000577,36.617
+BM25F (app),Roman Urdu,Q000577,22.862
+Language-routed fusion,English,Q001923,66.681
+Three-way fusion,English,Q001923,124.01
+BM25F+mE5-small,English,Q001923,90.634
+mE5-small,English,Q001923,35.169
+BM25F (app),English,Q001923,55.31
+Language-routed fusion,Roman Urdu,Q000711,33.639
+Three-way fusion,Roman Urdu,Q000711,64.759
+BM25F+mE5-small,Roman Urdu,Q000711,37.503
+mE5-small,Roman Urdu,Q000711,31.498
+BM25F (app),Roman Urdu,Q000711,5.883
+Language-routed fusion,English,Q000218,56.936
+Three-way fusion,English,Q000218,61.054
+BM25F+mE5-small,English,Q000218,31.606
+mE5-small,English,Q000218,28.521
+BM25F (app),English,Q000218,2.963
+Language-routed fusion,Roman Urdu,Q001518,33.81
+Three-way fusion,Roman Urdu,Q001518,74.612
+BM25F+mE5-small,Roman Urdu,Q001518,43.807
+mE5-small,Roman Urdu,Q001518,31.457
+BM25F (app),Roman Urdu,Q001518,12.2
+Language-routed fusion,Roman Urdu,Q000879,36.142
+Three-way fusion,Roman Urdu,Q000879,128.379
+BM25F+mE5-small,Roman Urdu,Q000879,92.891
+mE5-small,Roman Urdu,Q000879,32.358
+BM25F (app),Roman Urdu,Q000879,60.382
+Language-routed fusion,Roman Urdu,Q000480,38.195
+Three-way fusion,Roman Urdu,Q000480,85.728
+BM25F+mE5-small,Roman Urdu,Q000480,52.313
+mE5-small,Roman Urdu,Q000480,34.913
+BM25F (app),Roman Urdu,Q000480,17.25
+Language-routed fusion,Urdu,Q001408,70.681
+Three-way fusion,Urdu,Q001408,71.84
+BM25F+mE5-small,Urdu,Q001408,44.57
+mE5-small,Urdu,Q001408,31.006
+BM25F (app),Urdu,Q001408,13.404
+Language-routed fusion,English,Q000276,58.094
+Three-way fusion,English,Q000276,68.067
+BM25F+mE5-small,English,Q000276,37.859
+mE5-small,English,Q000276,29.557
+BM25F (app),English,Q000276,8.141
+Language-routed fusion,Urdu,Q000130,67.944
+Three-way fusion,Urdu,Q000130,69.606
+BM25F+mE5-small,Urdu,Q000130,38.224
+mE5-small,Urdu,Q000130,30.422
+BM25F (app),Urdu,Q000130,7.608
+Language-routed fusion,Urdu,Q000313,90.373
+Three-way fusion,Urdu,Q000313,92.257
+BM25F+mE5-small,Urdu,Q000313,57.455
+mE5-small,Urdu,Q000313,30.99
+BM25F (app),Urdu,Q000313,26.274
+Language-routed fusion,Urdu,Q000196,81.3
+Three-way fusion,Urdu,Q000196,83.046
+BM25F+mE5-small,Urdu,Q000196,50.853
+mE5-small,Urdu,Q000196,31.31
+BM25F (app),Urdu,Q000196,19.353
+Language-routed fusion,Urdu,Q001345,82.191
+Three-way fusion,Urdu,Q001345,83.899
+BM25F+mE5-small,Urdu,Q001345,49.799
+mE5-small,Urdu,Q001345,32.703
+BM25F (app),Urdu,Q001345,16.903
+Language-routed fusion,English,Q000267,64.432
+Three-way fusion,English,Q000267,120.444
+BM25F+mE5-small,English,Q000267,85.308
+mE5-small,English,Q000267,32.704
+BM25F (app),English,Q000267,52.467
+Language-routed fusion,Urdu,Q000387,167.012
+Three-way fusion,Urdu,Q000387,169.51
+BM25F+mE5-small,Urdu,Q000387,133.74
+mE5-small,Urdu,Q000387,32.558
+BM25F (app),Urdu,Q000387,100.984
+Language-routed fusion,English,Q001289,64.072
+Three-way fusion,English,Q001289,176.443
+BM25F+mE5-small,English,Q001289,140.635
+mE5-small,English,Q001289,30.535
+BM25F (app),English,Q001289,109.934
+Language-routed fusion,Roman Urdu,Q000153,54.783
+Three-way fusion,Roman Urdu,Q000153,110.415
+BM25F+mE5-small,Roman Urdu,Q000153,68.197
+mE5-small,Roman Urdu,Q000153,51.081
+BM25F (app),Roman Urdu,Q000153,16.964
+Language-routed fusion,Urdu,Q002062,82.931
+Three-way fusion,Urdu,Q002062,84.634
+BM25F+mE5-small,Urdu,Q002062,52.14
+mE5-small,Urdu,Q002062,32.195
+BM25F (app),Urdu,Q002062,19.726
+Language-routed fusion,Urdu,Q000620,75.226
+Three-way fusion,Urdu,Q000620,76.414
+BM25F+mE5-small,Urdu,Q000620,44.521
+mE5-small,Urdu,Q000620,31.82
+BM25F (app),Urdu,Q000620,12.507
+Language-routed fusion,Roman Urdu,Q000518,36.544
+Three-way fusion,Roman Urdu,Q000518,87.49
+BM25F+mE5-small,Roman Urdu,Q000518,50.073
+mE5-small,Roman Urdu,Q000518,33.139
+BM25F (app),Roman Urdu,Q000518,16.797
+Language-routed fusion,English,Q001893,69.918
+Three-way fusion,English,Q001893,86.133
+BM25F+mE5-small,English,Q001893,50.643
+mE5-small,English,Q001893,36.486
+BM25F (app),English,Q001893,14.006
+Language-routed fusion,Roman Urdu,Q001812,37.142
+Three-way fusion,Roman Urdu,Q001812,88.326
+BM25F+mE5-small,Roman Urdu,Q001812,50.621
+mE5-small,Roman Urdu,Q001812,34.496
+BM25F (app),Roman Urdu,Q001812,16.002
+Language-routed fusion,Urdu,Q001528,119.094
+Three-way fusion,Urdu,Q001528,121.31
+BM25F+mE5-small,Urdu,Q001528,85.289
+mE5-small,Urdu,Q001528,56.362
+BM25F (app),Urdu,Q001528,28.719
+Language-routed fusion,Roman Urdu,Q002058,33.371
+Three-way fusion,Roman Urdu,Q002058,67.431
+BM25F+mE5-small,Roman Urdu,Q002058,35.442
+mE5-small,Roman Urdu,Q002058,31.263
+BM25F (app),Roman Urdu,Q002058,4.028
+Language-routed fusion,English,Q001231,60.473
+Three-way fusion,English,Q001231,68.626
+BM25F+mE5-small,English,Q001231,37.927
+mE5-small,English,Q001231,31.194
+BM25F (app),English,Q001231,6.578
+Language-routed fusion,Roman Urdu,Q000210,34.379
+Three-way fusion,Roman Urdu,Q000210,76.934
+BM25F+mE5-small,Roman Urdu,Q000210,44.52
+mE5-small,Roman Urdu,Q000210,31.126
+BM25F (app),Roman Urdu,Q000210,13.265
+Language-routed fusion,Roman Urdu,Q000312,35.872
+Three-way fusion,Roman Urdu,Q000312,88.062
+BM25F+mE5-small,Roman Urdu,Q000312,53.347
+mE5-small,Roman Urdu,Q000312,32.309
+BM25F (app),Roman Urdu,Q000312,20.889
+Language-routed fusion,Urdu,Q000825,90.05
+Three-way fusion,Urdu,Q000825,92.022
+BM25F+mE5-small,Urdu,Q000825,54.851
+mE5-small,Urdu,Q000825,37.519
+BM25F (app),Urdu,Q000825,17.136
+Language-routed fusion,Roman Urdu,Q002046,35.617
+Three-way fusion,Roman Urdu,Q002046,162.044
+BM25F+mE5-small,Roman Urdu,Q002046,127.655
+mE5-small,Roman Urdu,Q002046,33.015
+BM25F (app),Roman Urdu,Q002046,94.489
+Language-routed fusion,Roman Urdu,Q000720,57.651
+Three-way fusion,Roman Urdu,Q000720,106.765
+BM25F+mE5-small,Roman Urdu,Q000720,74.791
+mE5-small,Roman Urdu,Q000720,53.701
+BM25F (app),Roman Urdu,Q000720,20.94
+Language-routed fusion,Urdu,Q001056,92.371
+Three-way fusion,Urdu,Q001056,94.3
+BM25F+mE5-small,Urdu,Q001056,63.043
+mE5-small,Urdu,Q001056,33.12
+BM25F (app),Urdu,Q001056,29.731
+Language-routed fusion,English,Q000996,64.963
+Three-way fusion,English,Q000996,190.114
+BM25F+mE5-small,English,Q000996,157.076
+mE5-small,English,Q000996,34.22
+BM25F (app),English,Q000996,122.702
+Language-routed fusion,English,Q000654,59.388
+Three-way fusion,English,Q000654,74.489
+BM25F+mE5-small,English,Q000654,44.015
+mE5-small,English,Q000654,30.826
+BM25F (app),English,Q000654,13.035
+Language-routed fusion,Urdu,Q001961,86.838
+Three-way fusion,Urdu,Q001961,88.188
+BM25F+mE5-small,Urdu,Q001961,55.26
+mE5-small,Urdu,Q001961,34.662
+BM25F (app),Urdu,Q001961,20.396
+Language-routed fusion,Roman Urdu,Q001452,37.435
+Three-way fusion,Roman Urdu,Q001452,78.363
+BM25F+mE5-small,Roman Urdu,Q001452,46.63
+mE5-small,Roman Urdu,Q001452,33.047
+BM25F (app),Roman Urdu,Q001452,13.456
+Language-routed fusion,Urdu,Q001261,117.135
+Three-way fusion,Urdu,Q001261,118.871
+BM25F+mE5-small,Urdu,Q001261,87.049
+mE5-small,Urdu,Q001261,31.243
+BM25F (app),Urdu,Q001261,55.616
+Language-routed fusion,Urdu,Q001922,93.794
+Three-way fusion,Urdu,Q001922,95.252
+BM25F+mE5-small,Urdu,Q001922,59.535
+mE5-small,Urdu,Q001922,30.884
+BM25F (app),Urdu,Q001922,28.491
+Language-routed fusion,Urdu,Q001934,96.551
+Three-way fusion,Urdu,Q001934,98.593
+BM25F+mE5-small,Urdu,Q001934,62.203
+mE5-small,Urdu,Q001934,35.722
+BM25F (app),Urdu,Q001934,26.286
+Language-routed fusion,Urdu,Q000780,74.382
+Three-way fusion,Urdu,Q000780,75.993
+BM25F+mE5-small,Urdu,Q000780,42.446
+mE5-small,Urdu,Q000780,29.83
+BM25F (app),Urdu,Q000780,12.428
+Language-routed fusion,Roman Urdu,Q001550,38.537
+Three-way fusion,Roman Urdu,Q001550,90.396
+BM25F+mE5-small,Roman Urdu,Q001550,55.196
+mE5-small,Roman Urdu,Q001550,35.628
+BM25F (app),Roman Urdu,Q001550,19.417
+Language-routed fusion,Urdu,Q001558,202.426
+Three-way fusion,Urdu,Q001558,204.143
+BM25F+mE5-small,Urdu,Q001558,169.219
+mE5-small,Urdu,Q001558,37.086
+BM25F (app),Urdu,Q001558,131.933
+Language-routed fusion,Urdu,Q000163,71.262
+Three-way fusion,Urdu,Q000163,73.051
+BM25F+mE5-small,Urdu,Q000163,39.282
+mE5-small,Urdu,Q000163,28.951
+BM25F (app),Urdu,Q000163,10.138
+Language-routed fusion,English,Q000550,112.266
+Three-way fusion,English,Q000550,128.749
+BM25F+mE5-small,English,Q000550,72.401
+mE5-small,English,Q000550,57.864
+BM25F (app),English,Q000550,14.384
+Language-routed fusion,English,Q000706,79.535
+Three-way fusion,English,Q000706,102.051
+BM25F+mE5-small,English,Q000706,64.768
+mE5-small,English,Q000706,44.697
+BM25F (app),English,Q000706,19.921
+Language-routed fusion,Urdu,Q000928,195.523
+Three-way fusion,Urdu,Q000928,197.956
+BM25F+mE5-small,Urdu,Q000928,161.46
+mE5-small,Urdu,Q000928,41.947
+BM25F (app),Urdu,Q000928,119.139
+Language-routed fusion,Roman Urdu,Q001827,32.487
+Three-way fusion,Roman Urdu,Q001827,62.551
+BM25F+mE5-small,Roman Urdu,Q001827,33.85
+mE5-small,Roman Urdu,Q001827,30.073
+BM25F (app),Roman Urdu,Q001827,3.625
+Language-routed fusion,English,Q001861,60.802
+Three-way fusion,English,Q001861,70.467
+BM25F+mE5-small,English,Q001861,39.506
+mE5-small,English,Q001861,31.556
+BM25F (app),English,Q001861,7.816
+Language-routed fusion,Urdu,Q000154,74.148
+Three-way fusion,Urdu,Q000154,76.142
+BM25F+mE5-small,Urdu,Q000154,42.56
+mE5-small,Urdu,Q000154,27.643
+BM25F (app),Urdu,Q000154,14.725
+Language-routed fusion,English,Q000494,67.694
+Three-way fusion,English,Q000494,85.703
+BM25F+mE5-small,English,Q000494,50.132
+mE5-small,English,Q000494,34.136
+BM25F (app),English,Q000494,15.844
+Language-routed fusion,Roman Urdu,Q001492,39.104
+Three-way fusion,Roman Urdu,Q001492,84.044
+BM25F+mE5-small,Roman Urdu,Q001492,50.498
+mE5-small,Roman Urdu,Q001492,35.602
+BM25F (app),Roman Urdu,Q001492,14.744
+Language-routed fusion,Roman Urdu,Q002094,34.284
+Three-way fusion,Roman Urdu,Q002094,79.249
+BM25F+mE5-small,Roman Urdu,Q002094,45.395
+mE5-small,Roman Urdu,Q002094,31.242
+BM25F (app),Roman Urdu,Q002094,13.976
+Language-routed fusion,Roman Urdu,Q000407,33.621
+Three-way fusion,Roman Urdu,Q000407,66.624
+BM25F+mE5-small,Roman Urdu,Q000407,35.721
+mE5-small,Roman Urdu,Q000407,31.009
+BM25F (app),Roman Urdu,Q000407,4.587
+Language-routed fusion,Urdu,Q000214,73.706
+Three-way fusion,Urdu,Q000214,75.416
+BM25F+mE5-small,Urdu,Q000214,44.012
+mE5-small,Urdu,Q000214,29.138
+BM25F (app),Urdu,Q000214,14.682
+Language-routed fusion,Urdu,Q000266,99.89
+Three-way fusion,Urdu,Q000266,101.394
+BM25F+mE5-small,Urdu,Q000266,70.451
+mE5-small,Urdu,Q000266,31.695
+BM25F (app),Urdu,Q000266,38.598
+Language-routed fusion,Urdu,Q000906,86.908
+Three-way fusion,Urdu,Q000906,88.654
+BM25F+mE5-small,Urdu,Q000906,55.663
+mE5-small,Urdu,Q000906,32.365
+BM25F (app),Urdu,Q000906,23.075
+Language-routed fusion,Roman Urdu,Q001818,37.754
+Three-way fusion,Roman Urdu,Q001818,81.577
+BM25F+mE5-small,Roman Urdu,Q001818,49.403
+mE5-small,Roman Urdu,Q001818,35.315
+BM25F (app),Roman Urdu,Q001818,13.943
+Language-routed fusion,English,Q001992,61.213
+Three-way fusion,English,Q001992,79.205
+BM25F+mE5-small,English,Q001992,46.584
+mE5-small,English,Q001992,30.418
+BM25F (app),English,Q001992,16.015
+Language-routed fusion,Roman Urdu,Q002120,37.433
+Three-way fusion,Roman Urdu,Q002120,126.077
+BM25F+mE5-small,Roman Urdu,Q002120,95.909
+mE5-small,Roman Urdu,Q002120,34.041
+BM25F (app),Roman Urdu,Q002120,61.716
+Language-routed fusion,English,Q002177,63.428
+Three-way fusion,English,Q002177,79.928
+BM25F+mE5-small,English,Q002177,47.981
+mE5-small,English,Q002177,33.379
+BM25F (app),English,Q002177,14.444
+Language-routed fusion,English,Q001445,58.192
+Three-way fusion,English,Q001445,68.522
+BM25F+mE5-small,English,Q001445,38.666
+mE5-small,English,Q001445,29.977
+BM25F (app),English,Q001445,8.537
+Language-routed fusion,Roman Urdu,Q002123,35.421
+Three-way fusion,Roman Urdu,Q002123,207.398
+BM25F+mE5-small,Roman Urdu,Q002123,172.765
+mE5-small,Roman Urdu,Q002123,32.164
+BM25F (app),Roman Urdu,Q002123,140.45
+Language-routed fusion,English,Q000385,68.993
+Three-way fusion,English,Q000385,164.504
+BM25F+mE5-small,English,Q000385,129.726
+mE5-small,English,Q000385,36.094
+BM25F (app),English,Q000385,93.475
+Language-routed fusion,English,Q001667,64.606
+Three-way fusion,English,Q001667,73.169
+BM25F+mE5-small,English,Q001667,39.173
+mE5-small,English,Q001667,32.285
+BM25F (app),English,Q001667,6.732
+Language-routed fusion,Urdu,Q000052,95.953
+Three-way fusion,Urdu,Q000052,97.877
+BM25F+mE5-small,Urdu,Q000052,61.549
+mE5-small,Urdu,Q000052,37.241
+BM25F (app),Urdu,Q000052,24.113
+Language-routed fusion,English,Q001509,62.076
+Three-way fusion,English,Q001509,81.519
+BM25F+mE5-small,English,Q001509,49.384
+mE5-small,English,Q001509,31.761
+BM25F (app),English,Q001509,17.453
+Language-routed fusion,Urdu,Q001875,168.226
+Three-way fusion,Urdu,Q001875,170.083
+BM25F+mE5-small,Urdu,Q001875,136.378
+mE5-small,Urdu,Q001875,36.203
+BM25F (app),Urdu,Q001875,99.984
+Language-routed fusion,English,Q001173,63.289
+Three-way fusion,English,Q001173,79.788
+BM25F+mE5-small,English,Q001173,47.487
+mE5-small,English,Q001173,33.159
+BM25F (app),English,Q001173,14.163
+Language-routed fusion,Urdu,Q001309,94.105
+Three-way fusion,Urdu,Q001309,96.773
+BM25F+mE5-small,Urdu,Q001309,55.524
+mE5-small,Urdu,Q001309,33.431
+BM25F (app),Urdu,Q001309,21.935
+Language-routed fusion,Urdu,Q000973,83.911
+Three-way fusion,Urdu,Q000973,85.704
+BM25F+mE5-small,Urdu,Q000973,52.822
+mE5-small,Urdu,Q000973,30.748
+BM25F (app),Urdu,Q000973,21.915
+Language-routed fusion,English,Q000075,59.417
+Three-way fusion,English,Q000075,146.382
+BM25F+mE5-small,English,Q000075,114.881
+mE5-small,English,Q000075,29.953
+BM25F (app),English,Q000075,84.751
+Language-routed fusion,English,Q001256,61.812
+Three-way fusion,English,Q001256,71.225
+BM25F+mE5-small,English,Q001256,39.656
+mE5-small,English,Q001256,32.157
+BM25F (app),English,Q001256,7.324
+Language-routed fusion,Roman Urdu,Q000440,34.536
+Three-way fusion,Roman Urdu,Q000440,150.588
+BM25F+mE5-small,Roman Urdu,Q000440,119.281
+mE5-small,Roman Urdu,Q000440,32.124
+BM25F (app),Roman Urdu,Q000440,87.035
+Language-routed fusion,English,Q000678,61.086
+Three-way fusion,English,Q000678,70.17
+BM25F+mE5-small,English,Q000678,38.368
+mE5-small,English,Q000678,30.748
+BM25F (app),English,Q000678,7.475
+Language-routed fusion,Roman Urdu,Q001377,33.585
+Three-way fusion,Roman Urdu,Q001377,78.784
+BM25F+mE5-small,Roman Urdu,Q001377,46.5
+mE5-small,Roman Urdu,Q001377,29.77
+BM25F (app),Roman Urdu,Q001377,16.604
+Language-routed fusion,English,Q000037,62.244
+Three-way fusion,English,Q000037,73.403
+BM25F+mE5-small,English,Q000037,40.578
+mE5-small,English,Q000037,33.171
+BM25F (app),English,Q000037,7.235
+Language-routed fusion,English,Q001983,102.813
+Three-way fusion,English,Q001983,120.389
+BM25F+mE5-small,English,Q001983,79.146
+mE5-small,English,Q001983,63.956
+BM25F (app),English,Q001983,15.068
+Language-routed fusion,Roman Urdu,Q000551,34.921
+Three-way fusion,Roman Urdu,Q000551,83.078
+BM25F+mE5-small,Roman Urdu,Q000551,48.934
+mE5-small,Roman Urdu,Q000551,32.074
+BM25F (app),Roman Urdu,Q000551,16.738
+Language-routed fusion,Urdu,Q001763,91.518
+Three-way fusion,Urdu,Q001763,93.482
+BM25F+mE5-small,Urdu,Q001763,60.035
+mE5-small,Urdu,Q001763,32.978
+BM25F (app),Urdu,Q001763,26.899
+Language-routed fusion,Roman Urdu,Q002140,36.187
+Three-way fusion,Roman Urdu,Q002140,82.824
+BM25F+mE5-small,Roman Urdu,Q002140,49.662
+mE5-small,Roman Urdu,Q002140,32.549
+BM25F (app),Roman Urdu,Q002140,16.96
+Language-routed fusion,Urdu,Q000269,80.055
+Three-way fusion,Urdu,Q000269,81.308
+BM25F+mE5-small,Urdu,Q000269,48.3
+mE5-small,Urdu,Q000269,31.937
+BM25F (app),Urdu,Q000269,16.157
+Language-routed fusion,Urdu,Q000337,72.136
+Three-way fusion,Urdu,Q000337,73.552
+BM25F+mE5-small,Urdu,Q000337,44.705
+mE5-small,Urdu,Q000337,29.591
+BM25F (app),Urdu,Q000337,14.945
+Language-routed fusion,Roman Urdu,Q002022,40.089
+Three-way fusion,Roman Urdu,Q002022,132.395
+BM25F+mE5-small,Roman Urdu,Q002022,97.768
+mE5-small,Roman Urdu,Q002022,35.76
+BM25F (app),Roman Urdu,Q002022,61.84
+Language-routed fusion,Roman Urdu,Q001834,88.37
+Three-way fusion,Roman Urdu,Q001834,135.003
+BM25F+mE5-small,Roman Urdu,Q001834,100.619
+mE5-small,Roman Urdu,Q001834,83.875
+BM25F (app),Roman Urdu,Q001834,16.591
+Language-routed fusion,Urdu,Q001835,85.452
+Three-way fusion,Urdu,Q001835,87.076
+BM25F+mE5-small,Urdu,Q001835,53.181
+mE5-small,Urdu,Q001835,34.839
+BM25F (app),Urdu,Q001835,18.151
+Language-routed fusion,English,Q001505,65.409
+Three-way fusion,English,Q001505,79.196
+BM25F+mE5-small,English,Q001505,46.737
+mE5-small,English,Q001505,34.384
+BM25F (app),English,Q001505,12.226
+Language-routed fusion,English,Q001328,56.141
+Three-way fusion,English,Q001328,71.817
+BM25F+mE5-small,English,Q001328,43.719
+mE5-small,English,Q001328,29.531
+BM25F (app),English,Q001328,14.002
+Language-routed fusion,Urdu,Q000305,86.602
+Three-way fusion,Urdu,Q000305,87.983
+BM25F+mE5-small,Urdu,Q000305,55.564
+mE5-small,Urdu,Q000305,35.994
+BM25F (app),Urdu,Q000305,19.378
+Language-routed fusion,English,Q001002,59.478
+Three-way fusion,English,Q001002,76.115
+BM25F+mE5-small,English,Q001002,45.929
+mE5-small,English,Q001002,30.717
+BM25F (app),English,Q001002,15.088
+Language-routed fusion,Urdu,Q001276,85.769
+Three-way fusion,Urdu,Q001276,87.089
+BM25F+mE5-small,Urdu,Q001276,56.12
+mE5-small,Urdu,Q001276,39.688
+BM25F (app),Urdu,Q001276,16.251
+Language-routed fusion,Roman Urdu,Q000458,51.278
+Three-way fusion,Roman Urdu,Q000458,219.36
+BM25F+mE5-small,Roman Urdu,Q000458,184.458
+mE5-small,Roman Urdu,Q000458,47.112
+BM25F (app),Roman Urdu,Q000458,137.227
+Language-routed fusion,Roman Urdu,Q001151,40.993
+Three-way fusion,Roman Urdu,Q001151,82.656
+BM25F+mE5-small,Roman Urdu,Q001151,54.11
+mE5-small,Roman Urdu,Q001151,37.559
+BM25F (app),Roman Urdu,Q001151,16.399
+Language-routed fusion,Urdu,Q001846,168.139
+Three-way fusion,Urdu,Q001846,170.375
+BM25F+mE5-small,Urdu,Q001846,133.581
+mE5-small,Urdu,Q001846,34.712
+BM25F (app),Urdu,Q001846,98.71
+Language-routed fusion,English,Q001691,66.566
+Three-way fusion,English,Q001691,74.82
+BM25F+mE5-small,English,Q001691,40.504
+mE5-small,English,Q001691,33.774
+BM25F (app),English,Q001691,6.552
+Language-routed fusion,English,Q001387,65.303
+Three-way fusion,English,Q001387,85.897
+BM25F+mE5-small,English,Q001387,51.616
+mE5-small,English,Q001387,32.928
+BM25F (app),English,Q001387,18.536
+Language-routed fusion,English,Q001663,62.837
+Three-way fusion,English,Q001663,74.287
+BM25F+mE5-small,English,Q001663,43.061
+mE5-small,English,Q001663,32.668
+BM25F (app),English,Q001663,10.27
+Language-routed fusion,Urdu,Q001386,143.58
+Three-way fusion,Urdu,Q001386,146.703
+BM25F+mE5-small,Urdu,Q001386,110.952
+mE5-small,Urdu,Q001386,37.567
+BM25F (app),Urdu,Q001386,73.145
+Language-routed fusion,English,Q000815,60.136
+Three-way fusion,English,Q000815,67.218
+BM25F+mE5-small,English,Q000815,35.59
+mE5-small,English,Q000815,30.043
+BM25F (app),English,Q000815,5.392
+Language-routed fusion,English,Q001622,58.269
+Three-way fusion,English,Q001622,77.735
+BM25F+mE5-small,English,Q001622,48.752
+mE5-small,English,Q001622,30.716
+BM25F (app),English,Q001622,17.884
+Language-routed fusion,Urdu,Q000466,215.858
+Three-way fusion,Urdu,Q000466,217.95
+BM25F+mE5-small,Urdu,Q000466,183.04
+mE5-small,Urdu,Q000466,33.85
+BM25F (app),Urdu,Q000466,149.029
+Language-routed fusion,Urdu,Q000774,180.821
+Three-way fusion,Urdu,Q000774,182.578
+BM25F+mE5-small,Urdu,Q000774,151.975
+mE5-small,Urdu,Q000774,32.846
+BM25F (app),Urdu,Q000774,118.975
+Language-routed fusion,Urdu,Q000416,139.9
+Three-way fusion,Urdu,Q000416,142.45
+BM25F+mE5-small,Urdu,Q000416,109.32
+mE5-small,Urdu,Q000416,30.966
+BM25F (app),Urdu,Q000416,78.159
+Language-routed fusion,English,Q001883,61.9
+Three-way fusion,English,Q001883,79.035
+BM25F+mE5-small,English,Q001883,48.143
+mE5-small,English,Q001883,32.167
+BM25F (app),English,Q001883,15.851
+Language-routed fusion,Roman Urdu,Q000428,36.056
+Three-way fusion,Roman Urdu,Q000428,81.58
+BM25F+mE5-small,Roman Urdu,Q000428,49.072
+mE5-small,Roman Urdu,Q000428,33.307
+BM25F (app),Roman Urdu,Q000428,15.628
+Language-routed fusion,Roman Urdu,Q001608,32.912
+Three-way fusion,Roman Urdu,Q001608,83.415
+BM25F+mE5-small,Roman Urdu,Q001608,50.853
+mE5-small,Roman Urdu,Q001608,30.058
+BM25F (app),Roman Urdu,Q001608,20.672
+Language-routed fusion,English,Q001307,59.063
+Three-way fusion,English,Q001307,68.561
+BM25F+mE5-small,English,Q001307,38.69
+mE5-small,English,Q001307,31.672
+BM25F (app),English,Q001307,6.893
+Language-routed fusion,Roman Urdu,Q000589,46.795
+Three-way fusion,Roman Urdu,Q000589,116.033
+BM25F+mE5-small,Roman Urdu,Q000589,74.707
+mE5-small,Roman Urdu,Q000589,42.452
+BM25F (app),Roman Urdu,Q000589,32.135
+Language-routed fusion,Roman Urdu,Q002002,36.891
+Three-way fusion,Roman Urdu,Q002002,81.995
+BM25F+mE5-small,Roman Urdu,Q002002,47.591
+mE5-small,Roman Urdu,Q002002,33.516
+BM25F (app),Roman Urdu,Q002002,13.917
+Language-routed fusion,Roman Urdu,Q001987,34.962
+Three-way fusion,Roman Urdu,Q001987,77.83
+BM25F+mE5-small,Roman Urdu,Q001987,46.436
+mE5-small,Roman Urdu,Q001987,32.179
+BM25F (app),Roman Urdu,Q001987,14.133
+Language-routed fusion,Urdu,Q000782,66.408
+Three-way fusion,Urdu,Q000782,67.495
+BM25F+mE5-small,Urdu,Q000782,40.379
+mE5-small,Urdu,Q000782,30.559
+BM25F (app),Urdu,Q000782,9.533
+Language-routed fusion,Urdu,Q001475,86.417
+Three-way fusion,Urdu,Q001475,88.249
+BM25F+mE5-small,Urdu,Q001475,56.001
+mE5-small,Urdu,Q001475,32.606
+BM25F (app),Urdu,Q001475,23.205
+Language-routed fusion,Urdu,Q001745,78.3
+Three-way fusion,Urdu,Q001745,79.151
+BM25F+mE5-small,Urdu,Q001745,50.129
+mE5-small,Urdu,Q001745,31.698
+BM25F (app),Urdu,Q001745,18.275
+Language-routed fusion,Urdu,Q000917,158.136
+Three-way fusion,Urdu,Q000917,159.756
+BM25F+mE5-small,Urdu,Q000917,126.163
+mE5-small,Urdu,Q000917,33.487
+BM25F (app),Urdu,Q000917,92.483
+Language-routed fusion,Urdu,Q001447,64.986
+Three-way fusion,Urdu,Q001447,66.485
+BM25F+mE5-small,Urdu,Q001447,37.135
+mE5-small,Urdu,Q001447,27.814
+BM25F (app),Urdu,Q001447,9.164
+Language-routed fusion,Urdu,Q001103,211.522
+Three-way fusion,Urdu,Q001103,213.602
+BM25F+mE5-small,Urdu,Q001103,178.816
+mE5-small,Urdu,Q001103,33.489
+BM25F (app),Urdu,Q001103,145.127
+Language-routed fusion,Roman Urdu,Q001180,35.937
+Three-way fusion,Roman Urdu,Q001180,93.76
+BM25F+mE5-small,Roman Urdu,Q001180,57.419
+mE5-small,Roman Urdu,Q001180,32.584
+BM25F (app),Roman Urdu,Q001180,24.712
+Language-routed fusion,Urdu,Q001471,77.398
+Three-way fusion,Urdu,Q001471,78.732
+BM25F+mE5-small,Urdu,Q001471,48.013
+mE5-small,Urdu,Q001471,29.69
+BM25F (app),Urdu,Q001471,18.126
+Language-routed fusion,Roman Urdu,Q001111,33.578
+Three-way fusion,Roman Urdu,Q001111,79.528
+BM25F+mE5-small,Roman Urdu,Q001111,46.034
+mE5-small,Roman Urdu,Q001111,31.015
+BM25F (app),Roman Urdu,Q001111,14.841
+Language-routed fusion,Urdu,Q001121,75.253
+Three-way fusion,Urdu,Q001121,76.543
+BM25F+mE5-small,Urdu,Q001121,46.881
+mE5-small,Urdu,Q001121,31.368
+BM25F (app),Urdu,Q001121,15.354
+Language-routed fusion,Roman Urdu,Q001851,35.782
+Three-way fusion,Roman Urdu,Q001851,169.44
+BM25F+mE5-small,Roman Urdu,Q001851,137.333
+mE5-small,Roman Urdu,Q001851,33.098
+BM25F (app),Roman Urdu,Q001851,104.083
+Language-routed fusion,Roman Urdu,Q000333,35.565
+Three-way fusion,Roman Urdu,Q000333,83.044
+BM25F+mE5-small,Roman Urdu,Q000333,50.434
+mE5-small,Roman Urdu,Q000333,32.588
+BM25F (app),Roman Urdu,Q000333,17.699
+Language-routed fusion,English,Q000666,65.841
+Three-way fusion,English,Q000666,268.891
+BM25F+mE5-small,English,Q000666,234.255
+mE5-small,English,Q000666,33.447
+BM25F (app),English,Q000666,200.684
+Language-routed fusion,English,Q000373,59.926
+Three-way fusion,English,Q000373,71.862
+BM25F+mE5-small,English,Q000373,41.684
+mE5-small,English,Q000373,30.953
+BM25F (app),English,Q000373,10.604
+Language-routed fusion,English,Q001628,64.171
+Three-way fusion,English,Q001628,164.598
+BM25F+mE5-small,English,Q001628,128.857
+mE5-small,English,Q001628,30.585
+BM25F (app),English,Q001628,98.109
+Language-routed fusion,English,Q000347,58.905
+Three-way fusion,English,Q000347,75.083
+BM25F+mE5-small,English,Q000347,45.401
+mE5-small,English,Q000347,30.635
+BM25F (app),English,Q000347,14.641
+Language-routed fusion,Urdu,Q000853,66.583
+Three-way fusion,Urdu,Q000853,68.493
+BM25F+mE5-small,Urdu,Q000853,38.269
+mE5-small,Urdu,Q000853,29.682
+BM25F (app),Urdu,Q000853,8.429
+Language-routed fusion,English,Q001529,58.239
+Three-way fusion,English,Q001529,64.232
+BM25F+mE5-small,English,Q001529,34.667
+mE5-small,English,Q001529,30.508
+BM25F (app),English,Q001529,4.023
+Language-routed fusion,Roman Urdu,Q000545,34.407
+Three-way fusion,Roman Urdu,Q000545,75.594
+BM25F+mE5-small,Roman Urdu,Q000545,42.412
+mE5-small,Roman Urdu,Q000545,31.533
+BM25F (app),Roman Urdu,Q000545,10.722
+Language-routed fusion,Roman Urdu,Q001756,40.517
+Three-way fusion,Roman Urdu,Q001756,134.878
+BM25F+mE5-small,Roman Urdu,Q001756,99.47
+mE5-small,Roman Urdu,Q001756,36.939
+BM25F (app),Roman Urdu,Q001756,62.381
+Language-routed fusion,Urdu,Q000444,77.547
+Three-way fusion,Urdu,Q000444,79.098
+BM25F+mE5-small,Urdu,Q000444,47.896
+mE5-small,Urdu,Q000444,31.882
+BM25F (app),Urdu,Q000444,15.821
+Language-routed fusion,Urdu,Q000742,77.445
+Three-way fusion,Urdu,Q000742,78.916
+BM25F+mE5-small,Urdu,Q000742,47.525
+mE5-small,Urdu,Q000742,31.203
+BM25F (app),Urdu,Q000742,16.134
+Language-routed fusion,Roman Urdu,Q000486,34.777
+Three-way fusion,Roman Urdu,Q000486,76.057
+BM25F+mE5-small,Roman Urdu,Q000486,47.174
+mE5-small,Roman Urdu,Q000486,31.365
+BM25F (app),Roman Urdu,Q000486,15.657
+Language-routed fusion,Roman Urdu,Q000501,38.417
+Three-way fusion,Roman Urdu,Q000501,201.857
+BM25F+mE5-small,Roman Urdu,Q000501,165.621
+mE5-small,Roman Urdu,Q000501,34.822
+BM25F (app),Roman Urdu,Q000501,130.624
+Language-routed fusion,English,Q000143,64.328
+Three-way fusion,English,Q000143,79.676
+BM25F+mE5-small,English,Q000143,45.993
+mE5-small,English,Q000143,33.036
+BM25F (app),English,Q000143,12.806
+Language-routed fusion,Urdu,Q001775,72.314
+Three-way fusion,Urdu,Q001775,74.072
+BM25F+mE5-small,Urdu,Q001775,42.579
+mE5-small,Urdu,Q001775,33.297
+BM25F (app),Urdu,Q001775,9.091
+Language-routed fusion,Urdu,Q000639,69.79
+Three-way fusion,Urdu,Q000639,71.446
+BM25F+mE5-small,Urdu,Q000639,41.433
+mE5-small,Urdu,Q000639,31.037
+BM25F (app),Urdu,Q000639,10.226
+Language-routed fusion,English,Q002090,65.573
+Three-way fusion,English,Q002090,71.894
+BM25F+mE5-small,English,Q002090,38.34
+mE5-small,English,Q002090,33.452
+BM25F (app),English,Q002090,4.763
+Language-routed fusion,Urdu,Q000139,74.205
+Three-way fusion,Urdu,Q000139,76.046
+BM25F+mE5-small,Urdu,Q000139,42.775
+mE5-small,Urdu,Q000139,28.969
+BM25F (app),Urdu,Q000139,13.615
+Language-routed fusion,Roman Urdu,Q001512,33.605
+Three-way fusion,Roman Urdu,Q001512,208.071
+BM25F+mE5-small,Roman Urdu,Q001512,175.277
+mE5-small,Roman Urdu,Q001512,30.193
+BM25F (app),Roman Urdu,Q001512,144.934
+Language-routed fusion,English,Q002162,60.53
+Three-way fusion,English,Q002162,71.92
+BM25F+mE5-small,English,Q002162,40.903
+mE5-small,English,Q002162,31.248
+BM25F (app),English,Q002162,9.481
+Language-routed fusion,Urdu,Q001336,89.297
+Three-way fusion,Urdu,Q001336,90.607
+BM25F+mE5-small,Urdu,Q001336,51.821
+mE5-small,Urdu,Q001336,29.319
+BM25F (app),Urdu,Q001336,22.31
+Language-routed fusion,Roman Urdu,Q001204,35.589
+Three-way fusion,Roman Urdu,Q001204,88.472
+BM25F+mE5-small,Roman Urdu,Q001204,54.418
+mE5-small,Roman Urdu,Q001204,31.556
+BM25F (app),Roman Urdu,Q001204,22.74
+Language-routed fusion,Urdu,Q001892,90.909
+Three-way fusion,Urdu,Q001892,92.615
+BM25F+mE5-small,Urdu,Q001892,58.361
+mE5-small,Urdu,Q001892,33.182
+BM25F (app),Urdu,Q001892,24.983
+Language-routed fusion,Urdu,Q000254,156.716
+Three-way fusion,Urdu,Q000254,158.96
+BM25F+mE5-small,Urdu,Q000254,125.321
+mE5-small,Urdu,Q000254,34.558
+BM25F (app),Urdu,Q000254,90.522
+Language-routed fusion,Urdu,Q002026,110.132
+Three-way fusion,Urdu,Q002026,111.792
+BM25F+mE5-small,Urdu,Q002026,82.304
+mE5-small,Urdu,Q002026,28.269
+BM25F (app),Urdu,Q002026,53.847
+Language-routed fusion,Roman Urdu,Q001215,34.642
+Three-way fusion,Roman Urdu,Q001215,70.7
+BM25F+mE5-small,Roman Urdu,Q001215,37.313
+mE5-small,Roman Urdu,Q001215,32.409
+BM25F (app),Roman Urdu,Q001215,4.758
+Language-routed fusion,English,Q000760,62.873
+Three-way fusion,English,Q000760,75.075
+BM25F+mE5-small,English,Q000760,42.626
+mE5-small,English,Q000760,32.254
+BM25F (app),English,Q000760,10.221
+Language-routed fusion,English,Q000288,61.373
+Three-way fusion,English,Q000288,77.605
+BM25F+mE5-small,English,Q000288,45.92
+mE5-small,English,Q000288,31.747
+BM25F (app),English,Q000288,13.994
+Language-routed fusion,English,Q001779,70.355
+Three-way fusion,English,Q001779,100.854
+BM25F+mE5-small,English,Q001779,67.744
+mE5-small,English,Q001779,39.1
+BM25F (app),English,Q001779,28.471
+Language-routed fusion,Urdu,Q001342,72.063
+Three-way fusion,Urdu,Q001342,73.364
+BM25F+mE5-small,Urdu,Q001342,42.733
+mE5-small,Urdu,Q001342,29.194
+BM25F (app),Urdu,Q001342,13.362
+Language-routed fusion,English,Q000630,59.382
+Three-way fusion,English,Q000630,71.417
+BM25F+mE5-small,English,Q000630,39.649
+mE5-small,English,Q000630,29.531
+BM25F (app),English,Q000630,9.966
+Language-routed fusion,Urdu,Q000435,77.705
+Three-way fusion,Urdu,Q000435,79.667
+BM25F+mE5-small,Urdu,Q000435,44.615
+mE5-small,Urdu,Q000435,31.986
+BM25F (app),Urdu,Q000435,12.46
+Language-routed fusion,Roman Urdu,Q000014,39.323
+Three-way fusion,Roman Urdu,Q000014,170.248
+BM25F+mE5-small,Roman Urdu,Q000014,135.015
+mE5-small,Roman Urdu,Q000014,36.276
+BM25F (app),Roman Urdu,Q000014,98.589
+Language-routed fusion,Roman Urdu,Q000108,36.736
+Three-way fusion,Roman Urdu,Q000108,98.009
+BM25F+mE5-small,Roman Urdu,Q000108,61.245
+mE5-small,Roman Urdu,Q000108,32.233
+BM25F (app),Roman Urdu,Q000108,28.857
+Language-routed fusion,Urdu,Q000575,238.974
+Three-way fusion,Urdu,Q000575,243.104
+BM25F+mE5-small,Urdu,Q000575,170.074
+mE5-small,Urdu,Q000575,97.959
+BM25F (app),Urdu,Q000575,71.882
+Language-routed fusion,Roman Urdu,Q000554,97.453
+Three-way fusion,Roman Urdu,Q000554,160.077
+BM25F+mE5-small,Roman Urdu,Q000554,104.919
+mE5-small,Roman Urdu,Q000554,93.224
+BM25F (app),Roman Urdu,Q000554,11.485
+Language-routed fusion,Roman Urdu,Q000244,46.133
+Three-way fusion,Roman Urdu,Q000244,161.36
+BM25F+mE5-small,Roman Urdu,Q000244,123.438
+mE5-small,Roman Urdu,Q000244,41.89
+BM25F (app),Roman Urdu,Q000244,81.395
+Language-routed fusion,Urdu,Q000050,79.949
+Three-way fusion,Urdu,Q000050,81.7
+BM25F+mE5-small,Urdu,Q000050,50.308
+mE5-small,Urdu,Q000050,30.651
+BM25F (app),Urdu,Q000050,19.461
+Language-routed fusion,English,Q001713,61.546
+Three-way fusion,English,Q001713,68.035
+BM25F+mE5-small,English,Q001713,35.973
+mE5-small,English,Q001713,30.57
+BM25F (app),English,Q001713,5.259
+Language-routed fusion,Urdu,Q000145,157.093
+Three-way fusion,Urdu,Q000145,158.813
+BM25F+mE5-small,Urdu,Q000145,124.928
+mE5-small,Urdu,Q000145,31.737
+BM25F (app),Urdu,Q000145,93.002
+Language-routed fusion,English,Q000935,54.427
+Three-way fusion,English,Q000935,60.619
+BM25F+mE5-small,English,Q000935,33.99
+mE5-small,English,Q000935,28.697
+BM25F (app),English,Q000935,5.174
+Language-routed fusion,Roman Urdu,Q001996,34.988
+Three-way fusion,Roman Urdu,Q001996,92.832
+BM25F+mE5-small,Roman Urdu,Q001996,54.976
+mE5-small,Roman Urdu,Q001996,31.442
+BM25F (app),Roman Urdu,Q001996,23.38
+Language-routed fusion,Roman Urdu,Q001341,33.9
+Three-way fusion,Roman Urdu,Q001341,73.898
+BM25F+mE5-small,Roman Urdu,Q001341,44.855
+mE5-small,Roman Urdu,Q001341,30.941
+BM25F (app),Roman Urdu,Q001341,13.766
+Language-routed fusion,Roman Urdu,Q001296,34.104
+Three-way fusion,Roman Urdu,Q001296,71.162
+BM25F+mE5-small,Roman Urdu,Q001296,40.196
+mE5-small,Roman Urdu,Q001296,31.788
+BM25F (app),Roman Urdu,Q001296,8.259
+Language-routed fusion,English,Q001598,64.829
+Three-way fusion,English,Q001598,79.827
+BM25F+mE5-small,English,Q001598,45.392
+mE5-small,English,Q001598,32.275
+BM25F (app),English,Q001598,12.969
+Language-routed fusion,Urdu,Q001937,84.433
+Three-way fusion,Urdu,Q001937,86.27
+BM25F+mE5-small,Urdu,Q001937,53.591
+mE5-small,Urdu,Q001937,32.538
+BM25F (app),Urdu,Q001937,20.861
+Language-routed fusion,Roman Urdu,Q002010,35.236
+Three-way fusion,Roman Urdu,Q002010,148.992
+BM25F+mE5-small,Roman Urdu,Q002010,115.261
+mE5-small,Roman Urdu,Q002010,32.875
+BM25F (app),Roman Urdu,Q002010,82.235
+Language-routed fusion,Urdu,Q000889,79.402
+Three-way fusion,Urdu,Q000889,81.21
+BM25F+mE5-small,Urdu,Q000889,50.197
+mE5-small,Urdu,Q000889,30.172
+BM25F (app),Urdu,Q000889,19.829
+Language-routed fusion,English,Q000818,63.057
+Three-way fusion,English,Q000818,117.214
+BM25F+mE5-small,English,Q000818,84.278
+mE5-small,English,Q000818,31.625
+BM25F (app),English,Q000818,52.498
+Language-routed fusion,English,Q000001,64.302
+Three-way fusion,English,Q000001,80.198
+BM25F+mE5-small,English,Q000001,46.745
+mE5-small,English,Q000001,32.447
+BM25F (app),English,Q000001,14.144
+Language-routed fusion,Urdu,Q000045,125.239
+Three-way fusion,Urdu,Q000045,126.9
+BM25F+mE5-small,Urdu,Q000045,92.522
+mE5-small,Urdu,Q000045,31.263
+BM25F (app),Urdu,Q000045,61.069
+Language-routed fusion,Roman Urdu,Q000198,32.6
+Three-way fusion,Roman Urdu,Q000198,62.342
+BM25F+mE5-small,Roman Urdu,Q000198,33.78
+mE5-small,Roman Urdu,Q000198,29.996
+BM25F (app),Roman Urdu,Q000198,3.63
+Language-routed fusion,Urdu,Q000862,63.945
+Three-way fusion,Urdu,Q000862,65.627
+BM25F+mE5-small,Urdu,Q000862,34.862
+mE5-small,Urdu,Q000862,31.152
+BM25F (app),Urdu,Q000862,3.514
+Language-routed fusion,Roman Urdu,Q000295,38.144
+Three-way fusion,Roman Urdu,Q000295,82.257
+BM25F+mE5-small,Roman Urdu,Q000295,49.761
+mE5-small,Roman Urdu,Q000295,34.74
+BM25F (app),Roman Urdu,Q000295,14.865
+Language-routed fusion,Urdu,Q001388,142.379
+Three-way fusion,Urdu,Q001388,144.384
+BM25F+mE5-small,Urdu,Q001388,110.001
+mE5-small,Urdu,Q001388,35.883
+BM25F (app),Urdu,Q001388,73.961
+Language-routed fusion,English,Q001728,73.466
+Three-way fusion,English,Q001728,89.46
+BM25F+mE5-small,English,Q001728,49.861
+mE5-small,English,Q001728,35.823
+BM25F (app),English,Q001728,13.789
+Language-routed fusion,Urdu,Q001548,129.629
+Three-way fusion,Urdu,Q001548,132.013
+BM25F+mE5-small,Urdu,Q001548,80.902
+mE5-small,Urdu,Q001548,53.666
+BM25F (app),Urdu,Q001548,27.012
+Language-routed fusion,English,Q001703,72.458
+Three-way fusion,English,Q001703,91.203
+BM25F+mE5-small,English,Q001703,54.657
+mE5-small,English,Q001703,37.883
+BM25F (app),English,Q001703,16.613
+Language-routed fusion,Urdu,Q000414,78.36
+Three-way fusion,Urdu,Q000414,79.924
+BM25F+mE5-small,Urdu,Q000414,45.96
+mE5-small,Urdu,Q000414,32.358
+BM25F (app),Urdu,Q000414,13.385
+Language-routed fusion,Roman Urdu,Q000870,33.942
+Three-way fusion,Roman Urdu,Q000870,74.639
+BM25F+mE5-small,Roman Urdu,Q000870,42.971
+mE5-small,Roman Urdu,Q000870,31.122
+BM25F (app),Roman Urdu,Q000870,11.686
+Language-routed fusion,Urdu,Q001940,99.427
+Three-way fusion,Urdu,Q001940,101.309
+BM25F+mE5-small,Urdu,Q001940,65.544
+mE5-small,Urdu,Q001940,43.476
+BM25F (app),Urdu,Q001940,21.9
+Language-routed fusion,English,Q001439,72.327
+Three-way fusion,English,Q001439,81.487
+BM25F+mE5-small,English,Q001439,45.824
+mE5-small,English,Q001439,38.424
+BM25F (app),English,Q001439,7.237
+Language-routed fusion,English,Q000209,73.499
+Three-way fusion,English,Q000209,86.234
+BM25F+mE5-small,English,Q000209,45.276
+mE5-small,English,Q000209,34.186
+BM25F (app),English,Q000209,10.932
+Language-routed fusion,English,Q000609,81.183
+Three-way fusion,English,Q000609,148.199
+BM25F+mE5-small,English,Q000609,105.426
+mE5-small,English,Q000609,40.608
+BM25F (app),English,Q000609,64.669
+Language-routed fusion,Urdu,Q001010,496.521
+Three-way fusion,Urdu,Q001010,499.682
+BM25F+mE5-small,Urdu,Q001010,369.667
+mE5-small,Urdu,Q001010,144.171
+BM25F (app),Urdu,Q001010,224.882
+Language-routed fusion,English,Q002063,148.616
+Three-way fusion,English,Q002063,246.979
+BM25F+mE5-small,English,Q002063,180.678
+mE5-small,English,Q002063,84.485
+BM25F (app),English,Q002063,96.041
+Language-routed fusion,Urdu,Q000850,97.232
+Three-way fusion,Urdu,Q000850,99.373
+BM25F+mE5-small,Urdu,Q000850,58.807
+mE5-small,Urdu,Q000850,40.611
+BM25F (app),Urdu,Q000850,17.988
+Language-routed fusion,Roman Urdu,Q001762,53.349
+Three-way fusion,Roman Urdu,Q001762,122.478
+BM25F+mE5-small,Roman Urdu,Q001762,78.065
+mE5-small,Roman Urdu,Q001762,48.509
+BM25F (app),Roman Urdu,Q001762,29.393
+Language-routed fusion,Urdu,Q000952,135.982
+Three-way fusion,Urdu,Q000952,139.556
+BM25F+mE5-small,Urdu,Q000952,81.111
+mE5-small,Urdu,Q000952,55.573
+BM25F (app),Urdu,Q000952,25.28
+Language-routed fusion,Urdu,Q000584,141.85
+Three-way fusion,Urdu,Q000584,144.731
+BM25F+mE5-small,Urdu,Q000584,96.761
+mE5-small,Urdu,Q000584,43.407
+BM25F (app),Urdu,Q000584,53.141
+Language-routed fusion,Urdu,Q000730,91.106
+Three-way fusion,Urdu,Q000730,92.995
+BM25F+mE5-small,Urdu,Q000730,59.461
+mE5-small,Urdu,Q000730,34.53
+BM25F (app),Urdu,Q000730,24.74
+Language-routed fusion,Urdu,Q001255,93.005
+Three-way fusion,Urdu,Q001255,94.976
+BM25F+mE5-small,Urdu,Q001255,55.793
+mE5-small,Urdu,Q001255,37.113
+BM25F (app),Urdu,Q001255,18.488
+Language-routed fusion,English,Q001268,99.904
+Three-way fusion,English,Q001268,114.12
+BM25F+mE5-small,English,Q001268,65.093
+mE5-small,English,Q001268,52.677
+BM25F (app),English,Q001268,12.208
+Language-routed fusion,English,Q001381,106.81
+Three-way fusion,English,Q001381,220.291
+BM25F+mE5-small,English,Q001381,167.221
+mE5-small,English,Q001381,56.684
+BM25F (app),English,Q001381,110.247
+Language-routed fusion,Urdu,Q000680,80.392
+Three-way fusion,Urdu,Q000680,82.437
+BM25F+mE5-small,Urdu,Q000680,44.66
+mE5-small,Urdu,Q000680,33.447
+BM25F (app),Urdu,Q000680,11.022
+Language-routed fusion,Urdu,Q001134,108.693
+Three-way fusion,Urdu,Q001134,110.658
+BM25F+mE5-small,Urdu,Q001134,69.839
+mE5-small,Urdu,Q001134,45.244
+BM25F (app),Urdu,Q001134,24.405
+Language-routed fusion,English,Q001755,75.713
+Three-way fusion,English,Q001755,109.375
+BM25F+mE5-small,English,Q001755,70.296
+mE5-small,English,Q001755,38.741
+BM25F (app),English,Q001755,31.42
+Language-routed fusion,Urdu,Q001321,99.515
+Three-way fusion,Urdu,Q001321,101.656
+BM25F+mE5-small,Urdu,Q001321,62.245
+mE5-small,Urdu,Q001321,41.537
+BM25F (app),Urdu,Q001321,20.515
+Language-routed fusion,Urdu,Q000395,124.509
+Three-way fusion,Urdu,Q000395,126.628
+BM25F+mE5-small,Urdu,Q000395,63.455
+mE5-small,Urdu,Q000395,42.4
+BM25F (app),Urdu,Q000395,20.85
+Language-routed fusion,Roman Urdu,Q001969,73.247
+Three-way fusion,Roman Urdu,Q001969,166.28
+BM25F+mE5-small,Roman Urdu,Q001969,128.874
+mE5-small,Roman Urdu,Q001969,69.751
+BM25F (app),Roman Urdu,Q001969,58.932
+Language-routed fusion,Roman Urdu,Q001614,39.882
+Three-way fusion,Roman Urdu,Q001614,248.964
+BM25F+mE5-small,Roman Urdu,Q001614,140.957
+mE5-small,Roman Urdu,Q001614,36.496
+BM25F (app),Roman Urdu,Q001614,104.273
+Language-routed fusion,English,Q000344,142.992
+Three-way fusion,English,Q000344,159.195
+BM25F+mE5-small,English,Q000344,115.891
+mE5-small,English,Q000344,101.894
+BM25F (app),English,Q000344,13.774
+Language-routed fusion,Urdu,Q002115,91.792
+Three-way fusion,Urdu,Q002115,93.337
+BM25F+mE5-small,Urdu,Q002115,57.403
+mE5-small,Urdu,Q002115,36.596
+BM25F (app),Urdu,Q002115,20.604
+Language-routed fusion,Urdu,Q001653,112.775
+Three-way fusion,Urdu,Q001653,114.959
+BM25F+mE5-small,Urdu,Q001653,73.217
+mE5-small,Urdu,Q001653,43.919
+BM25F (app),Urdu,Q001653,29.004
+Language-routed fusion,English,Q000448,75.952
+Three-way fusion,English,Q000448,86.147
+BM25F+mE5-small,English,Q000448,45.647
+mE5-small,English,Q000448,37.483
+BM25F (app),English,Q000448,7.89
+Language-routed fusion,Urdu,Q000733,84.845
+Three-way fusion,Urdu,Q000733,86.268
+BM25F+mE5-small,Urdu,Q000733,46.939
+mE5-small,Urdu,Q000733,36.891
+BM25F (app),Urdu,Q000733,9.749
+Language-routed fusion,Roman Urdu,Q000437,53.869
+Three-way fusion,Roman Urdu,Q000437,282.843
+BM25F+mE5-small,Roman Urdu,Q000437,204.511
+mE5-small,Roman Urdu,Q000437,49.003
+BM25F (app),Roman Urdu,Q000437,155.258
+Language-routed fusion,Roman Urdu,Q000404,60.811
+Three-way fusion,Roman Urdu,Q000404,124.802
+BM25F+mE5-small,Roman Urdu,Q000404,70.378
+mE5-small,Roman Urdu,Q000404,58.113
+BM25F (app),Roman Urdu,Q000404,12.067
+Language-routed fusion,Roman Urdu,Q001483,57.649
+Three-way fusion,Roman Urdu,Q001483,120.238
+BM25F+mE5-small,Roman Urdu,Q001483,72.813
+mE5-small,Roman Urdu,Q001483,53.888
+BM25F (app),Roman Urdu,Q001483,18.683
+Language-routed fusion,Urdu,Q001887,120.031
+Three-way fusion,Urdu,Q001887,121.856
+BM25F+mE5-small,Urdu,Q001887,74.537
+mE5-small,Urdu,Q001887,45.957
+BM25F (app),Urdu,Q001887,28.372
+Language-routed fusion,English,Q000725,77.121
+Three-way fusion,English,Q000725,97.534
+BM25F+mE5-small,English,Q000725,58.856
+mE5-small,English,Q000725,40.658
+BM25F (app),English,Q000725,18.034
+Language-routed fusion,Urdu,Q001952,242.188
+Three-way fusion,Urdu,Q001952,244.885
+BM25F+mE5-small,Urdu,Q001952,192.876
+mE5-small,Urdu,Q001952,44.503
+BM25F (app),Urdu,Q001952,148.158
+Language-routed fusion,Roman Urdu,Q001803,44.849
+Three-way fusion,Roman Urdu,Q001803,101.723
+BM25F+mE5-small,Roman Urdu,Q001803,60.427
+mE5-small,Roman Urdu,Q001803,40.614
+BM25F (app),Roman Urdu,Q001803,19.66
+Language-routed fusion,Urdu,Q000441,154.851
+Three-way fusion,Urdu,Q000441,156.901
+BM25F+mE5-small,Urdu,Q000441,117.42
+mE5-small,Urdu,Q000441,39.102
+BM25F (app),Urdu,Q000441,78.124
+Language-routed fusion,Roman Urdu,Q001198,48.349
+Three-way fusion,Roman Urdu,Q001198,99.901
+BM25F+mE5-small,Roman Urdu,Q001198,62.896
+mE5-small,Roman Urdu,Q001198,44.662
+BM25F (app),Roman Urdu,Q001198,18.067
+Language-routed fusion,English,Q001313,78.844
+Three-way fusion,English,Q001313,92.429
+BM25F+mE5-small,English,Q001313,53.487
+mE5-small,English,Q001313,42.375
+BM25F (app),English,Q001313,10.907
+Language-routed fusion,English,Q001156,82.31
+Three-way fusion,English,Q001156,98.499
+BM25F+mE5-small,English,Q001156,54.765
+mE5-small,English,Q001156,40.62
+BM25F (app),English,Q001156,13.984
+Language-routed fusion,Urdu,Q000538,88.315
+Three-way fusion,Urdu,Q000538,89.957
+BM25F+mE5-small,Urdu,Q000538,50.322
+mE5-small,Urdu,Q000538,35.933
+BM25F (app),Urdu,Q000538,14.163
+Language-routed fusion,English,Q001406,124.069
+Three-way fusion,English,Q001406,146.171
+BM25F+mE5-small,English,Q001406,81.119
+mE5-small,English,Q001406,61.938
+BM25F (app),English,Q001406,18.982
+Language-routed fusion,Roman Urdu,Q000026,85.438
+Three-way fusion,Roman Urdu,Q000026,261.409
+BM25F+mE5-small,Roman Urdu,Q000026,215.858
+mE5-small,Roman Urdu,Q000026,79.72
+BM25F (app),Roman Urdu,Q000026,135.931
+Language-routed fusion,Roman Urdu,Q000649,40.645
+Three-way fusion,Roman Urdu,Q000649,90.554
+BM25F+mE5-small,Roman Urdu,Q000649,53.564
+mE5-small,Roman Urdu,Q000649,37.199
+BM25F (app),Roman Urdu,Q000649,16.163
+Language-routed fusion,Roman Urdu,Q000744,42.184
+Three-way fusion,Roman Urdu,Q000744,100.21
+BM25F+mE5-small,Roman Urdu,Q000744,56.327
+mE5-small,Roman Urdu,Q000744,38.423
+BM25F (app),Roman Urdu,Q000744,17.745
+Language-routed fusion,Roman Urdu,Q000761,46.956
+Three-way fusion,Roman Urdu,Q000761,120.08
+BM25F+mE5-small,Roman Urdu,Q000761,72.537
+mE5-small,Roman Urdu,Q000761,42.61
+BM25F (app),Roman Urdu,Q000761,29.744
+Language-routed fusion,Urdu,Q001469,116.839
+Three-way fusion,Urdu,Q001469,119.255
+BM25F+mE5-small,Urdu,Q001469,74.768
+mE5-small,Urdu,Q001469,41.396
+BM25F (app),Urdu,Q001469,33.15
+Language-routed fusion,English,Q001161,73.973
+Three-way fusion,English,Q001161,86.882
+BM25F+mE5-small,English,Q001161,47.49
+mE5-small,English,Q001161,36.63
+BM25F (app),English,Q001161,10.725
+Language-routed fusion,Roman Urdu,Q000268,43.163
+Three-way fusion,Roman Urdu,Q000268,90.133
+BM25F+mE5-small,Roman Urdu,Q000268,52.864
+mE5-small,Roman Urdu,Q000268,39.811
+BM25F (app),Roman Urdu,Q000268,12.901
+Language-routed fusion,Urdu,Q000397,129.153
+Three-way fusion,Urdu,Q000397,131.797
+BM25F+mE5-small,Urdu,Q000397,65.175
+mE5-small,Urdu,Q000397,44.598
+BM25F (app),Urdu,Q000397,20.373
+Language-routed fusion,English,Q001063,95.637
+Three-way fusion,English,Q001063,115.203
+BM25F+mE5-small,English,Q001063,63.748
+mE5-small,English,Q001063,47.628
+BM25F (app),English,Q001063,15.815
+Language-routed fusion,English,Q000740,79.37
+Three-way fusion,English,Q000740,89.644
+BM25F+mE5-small,English,Q000740,50.534
+mE5-small,English,Q000740,42.599
+BM25F (app),English,Q000740,7.74
+Language-routed fusion,Roman Urdu,Q000186,43.601
+Three-way fusion,Roman Urdu,Q000186,89.594
+BM25F+mE5-small,Roman Urdu,Q000186,51.168
+mE5-small,Roman Urdu,Q000186,40.489
+BM25F (app),Roman Urdu,Q000186,10.539
+Language-routed fusion,English,Q001814,78.914
+Three-way fusion,English,Q001814,94.298
+BM25F+mE5-small,English,Q001814,52.482
+mE5-small,English,Q001814,39.536
+BM25F (app),English,Q001814,12.774
+Language-routed fusion,English,Q000843,81.979
+Three-way fusion,English,Q000843,102.312
+BM25F+mE5-small,English,Q000843,60.232
+mE5-small,English,Q000843,42.532
+BM25F (app),English,Q000843,17.538
+Language-routed fusion,English,Q000066,86.935
+Three-way fusion,English,Q000066,187.651
+BM25F+mE5-small,English,Q000066,147.796
+mE5-small,English,Q000066,49.774
+BM25F (app),English,Q000066,97.868
+Language-routed fusion,Roman Urdu,Q000067,40.536
+Three-way fusion,Roman Urdu,Q000067,92.121
+BM25F+mE5-small,Roman Urdu,Q000067,55.05
+mE5-small,Roman Urdu,Q000067,37.65
+BM25F (app),Roman Urdu,Q000067,17.246
+Language-routed fusion,Urdu,Q001068,89.418
+Three-way fusion,Urdu,Q001068,91.459
+BM25F+mE5-small,Urdu,Q001068,53.592
+mE5-small,Urdu,Q001068,37.939
+BM25F (app),Urdu,Q001068,15.466
+Language-routed fusion,Urdu,Q000964,233.375
+Three-way fusion,Urdu,Q000964,235.635
+BM25F+mE5-small,Urdu,Q000964,178.095
+mE5-small,Urdu,Q000964,45.645
+BM25F (app),Urdu,Q000964,132.229
+Language-routed fusion,English,Q000300,113.229
+Three-way fusion,English,Q000300,144.156
+BM25F+mE5-small,English,Q000300,93.887
+mE5-small,English,Q000300,65.711
+BM25F (app),English,Q000300,28.011
+Language-routed fusion,English,Q001451,79.405
+Three-way fusion,English,Q001451,93.971
+BM25F+mE5-small,English,Q001451,52.901
+mE5-small,English,Q001451,40.154
+BM25F (app),English,Q001451,12.595
+Language-routed fusion,English,Q001089,68.767
+Three-way fusion,English,Q001089,83.396
+BM25F+mE5-small,English,Q001089,48.157
+mE5-small,English,Q001089,35.202
+BM25F (app),English,Q001089,12.784
+Language-routed fusion,Roman Urdu,Q000298,41.275
+Three-way fusion,Roman Urdu,Q000298,105.411
+BM25F+mE5-small,Roman Urdu,Q000298,62.143
+mE5-small,Roman Urdu,Q000298,37.645
+BM25F (app),Roman Urdu,Q000298,24.337
+Language-routed fusion,English,Q000243,66.644
+Three-way fusion,English,Q000243,84.535
+BM25F+mE5-small,English,Q000243,50.767
+mE5-small,English,Q000243,34.746
+BM25F (app),English,Q000243,15.867
+Language-routed fusion,English,Q000367,70.574
+Three-way fusion,English,Q000367,83.423
+BM25F+mE5-small,English,Q000367,46.799
+mE5-small,English,Q000367,36.232
+BM25F (app),English,Q000367,10.421
+Language-routed fusion,English,Q000433,70.462
+Three-way fusion,English,Q000433,78.876
+BM25F+mE5-small,English,Q000433,44.036
+mE5-small,English,Q000433,37.342
+BM25F (app),English,Q000433,6.52
+Language-routed fusion,English,Q001592,67.0
+Three-way fusion,English,Q001592,81.954
+BM25F+mE5-small,English,Q001592,47.895
+mE5-small,English,Q001592,34.406
+BM25F (app),English,Q001592,13.358
+Language-routed fusion,Roman Urdu,Q000776,38.061
+Three-way fusion,Roman Urdu,Q000776,85.514
+BM25F+mE5-small,Roman Urdu,Q000776,48.769
+mE5-small,Roman Urdu,Q000776,34.324
+BM25F (app),Roman Urdu,Q000776,14.28
+Language-routed fusion,English,Q000684,75.115
+Three-way fusion,English,Q000684,219.954
+BM25F+mE5-small,English,Q000684,180.607
+mE5-small,English,Q000684,38.267
+BM25F (app),English,Q000684,142.178
+Language-routed fusion,English,Q001642,66.806
+Three-way fusion,English,Q001642,75.962
+BM25F+mE5-small,English,Q001642,41.069
+mE5-small,English,Q001642,33.745
+BM25F (app),English,Q001642,7.166
+Language-routed fusion,Roman Urdu,Q001290,33.365
+Three-way fusion,Roman Urdu,Q001290,169.947
+BM25F+mE5-small,Roman Urdu,Q001290,136.18
+mE5-small,Roman Urdu,Q001290,30.661
+BM25F (app),Roman Urdu,Q001290,105.368
+Language-routed fusion,Roman Urdu,Q001680,40.508
+Three-way fusion,Roman Urdu,Q001680,89.199
+BM25F+mE5-small,Roman Urdu,Q001680,52.924
+mE5-small,Roman Urdu,Q001680,37.154
+BM25F (app),Roman Urdu,Q001680,15.61
+Language-routed fusion,Urdu,Q001702,108.985
+Three-way fusion,Urdu,Q001702,110.88
+BM25F+mE5-small,Urdu,Q001702,69.853
+mE5-small,Urdu,Q001702,37.873
+BM25F (app),Urdu,Q001702,31.783
+Language-routed fusion,English,Q000212,71.646
+Three-way fusion,English,Q000212,85.263
+BM25F+mE5-small,English,Q000212,46.238
+mE5-small,English,Q000212,34.679
+BM25F (app),English,Q000212,11.34
+Language-routed fusion,Urdu,Q000590,124.393
+Three-way fusion,Urdu,Q000590,126.343
+BM25F+mE5-small,Urdu,Q000590,83.591
+mE5-small,Urdu,Q000590,42.591
+BM25F (app),Urdu,Q000590,40.807
+Language-routed fusion,Urdu,Q000199,77.257
+Three-way fusion,Urdu,Q000199,78.797
+BM25F+mE5-small,Urdu,Q000199,46.913
+mE5-small,Urdu,Q000199,35.543
+BM25F (app),Urdu,Q000199,11.167
+Language-routed fusion,Roman Urdu,Q000997,46.117
+Three-way fusion,Roman Urdu,Q000997,227.925
+BM25F+mE5-small,Roman Urdu,Q000997,185.384
+mE5-small,Roman Urdu,Q000997,41.599
+BM25F (app),Roman Urdu,Q000997,143.635
+Language-routed fusion,Roman Urdu,Q000286,41.835
+Three-way fusion,Roman Urdu,Q000286,80.516
+BM25F+mE5-small,Roman Urdu,Q000286,45.305
+mE5-small,Roman Urdu,Q000286,39.206
+BM25F (app),Roman Urdu,Q000286,5.95
+Language-routed fusion,English,Q000491,66.906
+Three-way fusion,English,Q000491,74.827
+BM25F+mE5-small,English,Q000491,41.57
+mE5-small,English,Q000491,34.984
+BM25F (app),English,Q000491,6.464
+Language-routed fusion,Roman Urdu,Q002137,33.675
+Three-way fusion,Roman Urdu,Q002137,81.481
+BM25F+mE5-small,Roman Urdu,Q002137,46.585
+mE5-small,Roman Urdu,Q002137,31.354
+BM25F (app),Roman Urdu,Q002137,15.074
+Language-routed fusion,English,Q000585,64.922
+Three-way fusion,English,Q000585,83.074
+BM25F+mE5-small,English,Q000585,48.582
+mE5-small,English,Q000585,32.249
+BM25F (app),English,Q000585,16.183
+Language-routed fusion,Urdu,Q001736,79.94
+Three-way fusion,Urdu,Q001736,81.382
+BM25F+mE5-small,Urdu,Q001736,44.89
+mE5-small,Urdu,Q001736,35.278
+BM25F (app),Urdu,Q001736,9.417
+Language-routed fusion,Urdu,Q001187,89.117
+Three-way fusion,Urdu,Q001187,91.537
+BM25F+mE5-small,Urdu,Q001187,52.919
+mE5-small,Urdu,Q001187,36.752
+BM25F (app),Urdu,Q001187,15.982
+Language-routed fusion,English,Q000915,75.269
+Three-way fusion,English,Q000915,89.729
+BM25F+mE5-small,English,Q000915,54.0
+mE5-small,English,Q000915,41.609
+BM25F (app),English,Q000915,12.194
+Language-routed fusion,Urdu,Q000721,107.698
+Three-way fusion,Urdu,Q000721,110.0
+BM25F+mE5-small,Urdu,Q000721,70.74
+mE5-small,Urdu,Q000721,40.482
+BM25F (app),Urdu,Q000721,30.05
+Language-routed fusion,English,Q000778,65.683
+Three-way fusion,English,Q000778,80.907
+BM25F+mE5-small,English,Q000778,46.401
+mE5-small,English,Q000778,32.938
+BM25F (app),English,Q000778,13.307
+Language-routed fusion,English,Q001057,118.119
+Three-way fusion,English,Q001057,237.303
+BM25F+mE5-small,English,Q001057,187.642
+mE5-small,English,Q001057,70.939
+BM25F (app),English,Q001057,116.545
+Language-routed fusion,Urdu,Q001152,85.057
+Three-way fusion,Urdu,Q001152,87.036
+BM25F+mE5-small,Urdu,Q001152,55.019
+mE5-small,Urdu,Q001152,35.873
+BM25F (app),Urdu,Q001152,18.987
+Language-routed fusion,Roman Urdu,Q002088,41.993
+Three-way fusion,Roman Urdu,Q002088,230.962
+BM25F+mE5-small,Roman Urdu,Q002088,192.933
+mE5-small,Roman Urdu,Q002088,36.91
+BM25F (app),Roman Urdu,Q002088,155.873
+Language-routed fusion,English,Q001557,72.622
+Three-way fusion,English,Q001557,134.384
+BM25F+mE5-small,English,Q001557,95.338
+mE5-small,English,Q001557,35.965
+BM25F (app),English,Q001557,59.224
+Language-routed fusion,English,Q001364,73.843
+Three-way fusion,English,Q001364,82.935
+BM25F+mE5-small,English,Q001364,44.9
+mE5-small,English,Q001364,38.051
+BM25F (app),English,Q001364,6.676
+Language-routed fusion,Roman Urdu,Q001698,37.951
+Three-way fusion,Roman Urdu,Q001698,209.504
+BM25F+mE5-small,Roman Urdu,Q001698,175.387
+mE5-small,Roman Urdu,Q001698,34.541
+BM25F (app),Roman Urdu,Q001698,140.683
+Language-routed fusion,Roman Urdu,Q001466,54.314
+Three-way fusion,Roman Urdu,Q001466,119.409
+BM25F+mE5-small,Roman Urdu,Q001466,73.683
+mE5-small,Roman Urdu,Q001466,49.186
+BM25F (app),Roman Urdu,Q001466,24.347
+Language-routed fusion,Urdu,Q001540,132.577
+Three-way fusion,Urdu,Q001540,134.346
+BM25F+mE5-small,Urdu,Q001540,77.73
+mE5-small,Urdu,Q001540,52.807
+BM25F (app),Urdu,Q001540,24.707
+Language-routed fusion,Urdu,Q001600,93.65
+Three-way fusion,Urdu,Q001600,95.804
+BM25F+mE5-small,Urdu,Q001600,59.503
+mE5-small,Urdu,Q001600,34.487
+BM25F (app),Urdu,Q001600,24.843
+Language-routed fusion,English,Q000648,65.152
+Three-way fusion,English,Q000648,86.667
+BM25F+mE5-small,English,Q000648,52.055
+mE5-small,English,Q000648,32.553
+BM25F (app),English,Q000648,19.324
+Language-routed fusion,Urdu,Q000558,81.082
+Three-way fusion,Urdu,Q000558,82.731
+BM25F+mE5-small,Urdu,Q000558,51.062
+mE5-small,Urdu,Q000558,35.106
+BM25F (app),Urdu,Q000558,15.737
+Language-routed fusion,English,Q000570,72.643
+Three-way fusion,English,Q000570,237.305
+BM25F+mE5-small,English,Q000570,200.118
+mE5-small,English,Q000570,38.479
+BM25F (app),English,Q000570,161.485
+Language-routed fusion,Roman Urdu,Q000861,35.367
+Three-way fusion,Roman Urdu,Q000861,67.54
+BM25F+mE5-small,Roman Urdu,Q000861,37.162
+mE5-small,Roman Urdu,Q000861,32.914
+BM25F (app),Roman Urdu,Q000861,4.096
+Language-routed fusion,Roman Urdu,Q001596,34.31
+Three-way fusion,Roman Urdu,Q001596,69.136
+BM25F+mE5-small,Roman Urdu,Q001596,39.218
+mE5-small,Roman Urdu,Q001596,31.674
+BM25F (app),Roman Urdu,Q001596,7.39
+Language-routed fusion,English,Q000704,72.266
+Three-way fusion,English,Q000704,146.864
+BM25F+mE5-small,English,Q000704,108.141
+mE5-small,English,Q000704,36.14
+BM25F (app),English,Q000704,71.852
+Language-routed fusion,Roman Urdu,Q000280,48.62
+Three-way fusion,Roman Urdu,Q000280,115.678
+BM25F+mE5-small,Roman Urdu,Q000280,72.32
+mE5-small,Roman Urdu,Q000280,44.073
+BM25F (app),Roman Urdu,Q000280,28.061
+Language-routed fusion,English,Q002165,72.972
+Three-way fusion,English,Q002165,86.191
+BM25F+mE5-small,English,Q002165,47.939
+mE5-small,English,Q002165,36.667
+BM25F (app),English,Q002165,11.118
+Language-routed fusion,Roman Urdu,Q002025,39.063
+Three-way fusion,Roman Urdu,Q002025,204.102
+BM25F+mE5-small,Roman Urdu,Q002025,168.321
+mE5-small,Roman Urdu,Q002025,36.067
+BM25F (app),Roman Urdu,Q002025,132.063
+Language-routed fusion,Urdu,Q001681,80.688
+Three-way fusion,Urdu,Q001681,82.162
+BM25F+mE5-small,Urdu,Q001681,49.259
+mE5-small,Urdu,Q001681,33.713
+BM25F (app),Urdu,Q001681,15.351
+Language-routed fusion,English,Q001873,73.878
+Three-way fusion,English,Q001873,90.245
+BM25F+mE5-small,English,Q001873,50.962
+mE5-small,English,Q001873,36.94
+BM25F (app),English,Q001873,13.869
+Language-routed fusion,Urdu,Q000748,76.272
+Three-way fusion,Urdu,Q000748,77.84
+BM25F+mE5-small,Urdu,Q000748,44.691
+mE5-small,Urdu,Q000748,29.52
+BM25F (app),Urdu,Q000748,15.012
+Language-routed fusion,English,Q000188,63.713
+Three-way fusion,English,Q000188,77.553
+BM25F+mE5-small,English,Q000188,44.021
+mE5-small,English,Q000188,31.936
+BM25F (app),English,Q000188,11.934
+Language-routed fusion,Roman Urdu,Q001440,38.671
+Three-way fusion,Roman Urdu,Q001440,142.181
+BM25F+mE5-small,Roman Urdu,Q001440,106.337
+mE5-small,Roman Urdu,Q001440,35.324
+BM25F (app),Roman Urdu,Q001440,70.877
+Language-routed fusion,Roman Urdu,Q000455,40.276
+Three-way fusion,Roman Urdu,Q000455,104.274
+BM25F+mE5-small,Roman Urdu,Q000455,58.076
+mE5-small,Roman Urdu,Q000455,36.914
+BM25F (app),Roman Urdu,Q000455,21.002
+Language-routed fusion,Urdu,Q001508,199.169
+Three-way fusion,Urdu,Q001508,201.799
+BM25F+mE5-small,Urdu,Q001508,155.875
+mE5-small,Urdu,Q001508,40.169
+BM25F (app),Urdu,Q001508,115.503
+Language-routed fusion,Roman Urdu,Q000770,50.207
+Three-way fusion,Roman Urdu,Q000770,103.42
+BM25F+mE5-small,Roman Urdu,Q000770,61.187
+mE5-small,Roman Urdu,Q000770,47.084
+BM25F (app),Roman Urdu,Q000770,13.904
+Language-routed fusion,Urdu,Q001484,85.403
+Three-way fusion,Urdu,Q001484,87.014
+BM25F+mE5-small,Urdu,Q001484,52.026
+mE5-small,Urdu,Q001484,35.319
+BM25F (app),Urdu,Q001484,16.528
+Language-routed fusion,English,Q000081,71.727
+Three-way fusion,English,Q000081,85.868
+BM25F+mE5-small,English,Q000081,50.265
+mE5-small,English,Q000081,37.133
+BM25F (app),English,Q000081,12.975
+Language-routed fusion,Urdu,Q000251,85.198
+Three-way fusion,Urdu,Q000251,87.084
+BM25F+mE5-small,Urdu,Q000251,52.025
+mE5-small,Urdu,Q000251,33.797
+BM25F (app),Urdu,Q000251,18.037
+Language-routed fusion,Roman Urdu,Q000897,39.067
+Three-way fusion,Roman Urdu,Q000897,83.859
+BM25F+mE5-small,Roman Urdu,Q000897,51.218
+mE5-small,Roman Urdu,Q000897,35.249
+BM25F (app),Roman Urdu,Q000897,15.818
+Language-routed fusion,English,Q001066,61.053
+Three-way fusion,English,Q001066,78.672
+BM25F+mE5-small,English,Q001066,48.181
+mE5-small,English,Q001066,32.424
+BM25F (app),English,Q001066,15.606
+Language-routed fusion,Roman Urdu,Q000619,37.412
+Three-way fusion,Roman Urdu,Q000619,75.708
+BM25F+mE5-small,Roman Urdu,Q000619,41.344
+mE5-small,Roman Urdu,Q000619,34.329
+BM25F (app),Roman Urdu,Q000619,6.791
+Language-routed fusion,Roman Urdu,Q001637,33.794
+Three-way fusion,Roman Urdu,Q001637,73.021
+BM25F+mE5-small,Roman Urdu,Q001637,38.405
+mE5-small,Roman Urdu,Q001637,30.784
+BM25F (app),Roman Urdu,Q001637,7.473
+Language-routed fusion,Roman Urdu,Q001064,38.299
+Three-way fusion,Roman Urdu,Q001064,90.741
+BM25F+mE5-small,Roman Urdu,Q001064,51.181
+mE5-small,Roman Urdu,Q001064,35.469
+BM25F (app),Roman Urdu,Q001064,15.482
+Language-routed fusion,Urdu,Q000361,106.183
+Three-way fusion,Urdu,Q000361,107.709
+BM25F+mE5-small,Urdu,Q000361,59.711
+mE5-small,Urdu,Q000361,48.429
+BM25F (app),Urdu,Q000361,11.046
+Language-routed fusion,Urdu,Q000543,177.468
+Three-way fusion,Urdu,Q000543,179.178
+BM25F+mE5-small,Urdu,Q000543,143.827
+mE5-small,Urdu,Q000543,39.962
+BM25F (app),Urdu,Q000543,103.588
+Language-routed fusion,English,Q000173,70.93
+Three-way fusion,English,Q000173,84.85
+BM25F+mE5-small,English,Q000173,48.174
+mE5-small,English,Q000173,36.044
+BM25F (app),English,Q000173,11.964
+Language-routed fusion,Urdu,Q000211,84.775
+Three-way fusion,Urdu,Q000211,86.29
+BM25F+mE5-small,Urdu,Q000211,51.734
+mE5-small,Urdu,Q000211,34.593
+BM25F (app),Urdu,Q000211,16.94
+Language-routed fusion,English,Q002107,70.429
+Three-way fusion,English,Q002107,158.189
+BM25F+mE5-small,English,Q002107,122.332
+mE5-small,English,Q002107,36.438
+BM25F (app),English,Q002107,85.716
+Language-routed fusion,Roman Urdu,Q001649,38.709
+Three-way fusion,Roman Urdu,Q001649,85.837
+BM25F+mE5-small,Roman Urdu,Q001649,50.756
+mE5-small,Roman Urdu,Q001649,35.09
+BM25F (app),Roman Urdu,Q001649,15.542
+Language-routed fusion,Roman Urdu,Q001237,37.133
+Three-way fusion,Roman Urdu,Q001237,82.131
+BM25F+mE5-small,Roman Urdu,Q001237,46.833
+mE5-small,Roman Urdu,Q001237,34.066
+BM25F (app),Roman Urdu,Q001237,12.647
+Language-routed fusion,English,Q001850,66.585
+Three-way fusion,English,Q001850,164.831
+BM25F+mE5-small,English,Q001850,129.297
+mE5-small,English,Q001850,33.205
+BM25F (app),English,Q001850,95.939
+Language-routed fusion,Urdu,Q001140,109.486
+Three-way fusion,Urdu,Q001140,111.08
+BM25F+mE5-small,Urdu,Q001140,57.189
+mE5-small,Urdu,Q001140,37.684
+BM25F (app),Urdu,Q001140,19.134
+Language-routed fusion,Urdu,Q000166,133.842
+Three-way fusion,Urdu,Q000166,135.779
+BM25F+mE5-small,Urdu,Q000166,96.301
+mE5-small,Urdu,Q000166,64.89
+BM25F (app),Urdu,Q000166,31.224
+Language-routed fusion,Roman Urdu,Q001877,41.217
+Three-way fusion,Roman Urdu,Q001877,92.525
+BM25F+mE5-small,Roman Urdu,Q001877,56.751
+mE5-small,Roman Urdu,Q001877,37.461
+BM25F (app),Roman Urdu,Q001877,19.171
+Language-routed fusion,English,Q000528,66.176
+Three-way fusion,English,Q000528,83.511
+BM25F+mE5-small,English,Q000528,48.049
+mE5-small,English,Q000528,32.458
+BM25F (app),English,Q000528,15.428
+Language-routed fusion,English,Q001685,75.193
+Three-way fusion,English,Q001685,88.217
+BM25F+mE5-small,English,Q001685,52.17
+mE5-small,English,Q001685,41.024
+BM25F (app),English,Q001685,10.87
+Language-routed fusion,English,Q001017,82.175
+Three-way fusion,English,Q001017,93.352
+BM25F+mE5-small,English,Q001017,49.536
+mE5-small,English,Q001017,40.757
+BM25F (app),English,Q001017,8.56
+Language-routed fusion,Roman Urdu,Q001365,49.341
+Three-way fusion,Roman Urdu,Q001365,182.783
+BM25F+mE5-small,Roman Urdu,Q001365,145.208
+mE5-small,Roman Urdu,Q001365,45.3
+BM25F (app),Roman Urdu,Q001365,99.755
+Language-routed fusion,Urdu,Q001444,79.378
+Three-way fusion,Urdu,Q001444,80.731
+BM25F+mE5-small,Urdu,Q001444,47.42
+mE5-small,Urdu,Q001444,31.95
+BM25F (app),Urdu,Q001444,15.281
+Language-routed fusion,Roman Urdu,Q001672,41.077
+Three-way fusion,Roman Urdu,Q001672,97.165
+BM25F+mE5-small,Roman Urdu,Q001672,61.654
+mE5-small,Roman Urdu,Q001672,36.961
+BM25F (app),Roman Urdu,Q001672,24.537
+Language-routed fusion,English,Q000488,68.105
+Three-way fusion,English,Q000488,80.519
+BM25F+mE5-small,English,Q000488,43.989
+mE5-small,English,Q000488,33.679
+BM25F (app),English,Q000488,10.154
+Language-routed fusion,Roman Urdu,Q001212,60.795
+Three-way fusion,Roman Urdu,Q001212,128.197
+BM25F+mE5-small,Roman Urdu,Q001212,74.099
+mE5-small,Roman Urdu,Q001212,57.032
+BM25F (app),Roman Urdu,Q001212,16.81
+Language-routed fusion,English,Q000848,115.352
+Three-way fusion,English,Q000848,132.004
+BM25F+mE5-small,English,Q000848,72.567
+mE5-small,English,Q000848,59.27
+BM25F (app),English,Q000848,13.084
+Language-routed fusion,Urdu,Q001318,189.001
+Three-way fusion,Urdu,Q001318,191.454
+BM25F+mE5-small,Urdu,Q001318,153.136
+mE5-small,Urdu,Q001318,46.449
+BM25F (app),Urdu,Q001318,106.473
+Language-routed fusion,English,Q001956,90.324
+Three-way fusion,English,Q001956,305.678
+BM25F+mE5-small,English,Q001956,252.923
+mE5-small,English,Q001956,41.66
+BM25F (app),English,Q001956,211.093
+Language-routed fusion,Urdu,Q001506,88.181
+Three-way fusion,Urdu,Q001506,89.838
+BM25F+mE5-small,Urdu,Q001506,53.718
+mE5-small,Urdu,Q001506,37.026
+BM25F (app),Urdu,Q001506,16.493
+Language-routed fusion,English,Q000445,73.919
+Three-way fusion,English,Q000445,138.372
+BM25F+mE5-small,English,Q000445,98.851
+mE5-small,English,Q000445,36.836
+BM25F (app),English,Q000445,61.853
+Language-routed fusion,English,Q000424,101.072
+Three-way fusion,English,Q000424,113.429
+BM25F+mE5-small,English,Q000424,69.219
+mE5-small,English,Q000424,58.951
+BM25F (app),English,Q000424,10.09
+Language-routed fusion,Urdu,Q001047,86.723
+Three-way fusion,Urdu,Q001047,88.854
+BM25F+mE5-small,Urdu,Q001047,56.614
+mE5-small,Urdu,Q001047,39.995
+BM25F (app),Urdu,Q001047,16.43
+Language-routed fusion,English,Q000482,72.534
+Three-way fusion,English,Q000482,92.21
+BM25F+mE5-small,English,Q000482,57.367
+mE5-small,English,Q000482,39.665
+BM25F (app),English,Q000482,17.549
+Language-routed fusion,Roman Urdu,Q001692,35.574
+Three-way fusion,Roman Urdu,Q001692,83.379
+BM25F+mE5-small,Roman Urdu,Q001692,49.829
+mE5-small,Roman Urdu,Q001692,32.016
+BM25F (app),Roman Urdu,Q001692,17.688
+Language-routed fusion,Urdu,Q000692,87.256
+Three-way fusion,Urdu,Q000692,88.978
+BM25F+mE5-small,Urdu,Q000692,52.8
+mE5-small,Urdu,Q000692,34.647
+BM25F (app),Urdu,Q000692,17.965
+Language-routed fusion,Urdu,Q000751,94.06
+Three-way fusion,Urdu,Q000751,96.018
+BM25F+mE5-small,Urdu,Q000751,55.825
+mE5-small,Urdu,Q000751,38.845
+BM25F (app),Urdu,Q000751,16.791
+Language-routed fusion,English,Q000826,72.014
+Three-way fusion,English,Q000826,87.516
+BM25F+mE5-small,English,Q000826,49.768
+mE5-small,English,Q000826,36.579
+BM25F (app),English,Q000826,13.031
+Language-routed fusion,English,Q002066,65.578
+Three-way fusion,English,Q002066,77.158
+BM25F+mE5-small,English,Q002066,43.601
+mE5-small,English,Q002066,33.839
+BM25F (app),English,Q002066,9.607
+Language-routed fusion,English,Q001468,76.708
+Three-way fusion,English,Q001468,138.591
+BM25F+mE5-small,English,Q001468,99.446
+mE5-small,English,Q001468,39.042
+BM25F (app),English,Q001468,60.28
+Language-routed fusion,English,Q001304,71.833
+Three-way fusion,English,Q001304,90.337
+BM25F+mE5-small,English,Q001304,50.659
+mE5-small,English,Q001304,34.27
+BM25F (app),English,Q001304,16.234
+Language-routed fusion,Urdu,Q000184,80.35
+Three-way fusion,Urdu,Q000184,81.817
+BM25F+mE5-small,Urdu,Q000184,50.678
+mE5-small,Urdu,Q000184,33.091
+BM25F (app),Urdu,Q000184,17.396
+Language-routed fusion,Roman Urdu,Q001033,45.039
+Three-way fusion,Roman Urdu,Q001033,104.091
+BM25F+mE5-small,Roman Urdu,Q001033,61.76
+mE5-small,Roman Urdu,Q001033,40.786
+BM25F (app),Roman Urdu,Q001033,20.822
+Language-routed fusion,Roman Urdu,Q001990,52.435
+Three-way fusion,Roman Urdu,Q001990,122.483
+BM25F+mE5-small,Roman Urdu,Q001990,81.84
+mE5-small,Roman Urdu,Q001990,48.388
+BM25F (app),Roman Urdu,Q001990,33.299
+Language-routed fusion,Urdu,Q001118,102.837
+Three-way fusion,Urdu,Q001118,104.772
+BM25F+mE5-small,Urdu,Q001118,64.702
+mE5-small,Urdu,Q001118,36.39
+BM25F (app),Urdu,Q001118,28.148
+Language-routed fusion,Roman Urdu,Q001726,44.336
+Three-way fusion,Roman Urdu,Q001726,181.979
+BM25F+mE5-small,Roman Urdu,Q001726,140.885
+mE5-small,Roman Urdu,Q001726,41.283
+BM25F (app),Roman Urdu,Q001726,99.449
+Language-routed fusion,English,Q000240,70.319
+Three-way fusion,English,Q000240,89.893
+BM25F+mE5-small,English,Q000240,54.043
+mE5-small,English,Q000240,37.117
+BM25F (app),English,Q000240,16.775
+Language-routed fusion,English,Q000947,70.15
+Three-way fusion,English,Q000947,85.679
+BM25F+mE5-small,English,Q000947,49.529
+mE5-small,English,Q000947,36.108
+BM25F (app),English,Q000947,13.271
+Language-routed fusion,Urdu,Q002141,87.883
+Three-way fusion,Urdu,Q002141,89.921
+BM25F+mE5-small,Urdu,Q002141,51.44
+mE5-small,Urdu,Q002141,32.973
+BM25F (app),Urdu,Q002141,18.245
+Language-routed fusion,Urdu,Q001804,98.651
+Three-way fusion,Urdu,Q001804,101.119
+BM25F+mE5-small,Urdu,Q001804,52.578
+mE5-small,Urdu,Q001804,33.842
+BM25F (app),Urdu,Q001804,18.572
+Language-routed fusion,Roman Urdu,Q001073,37.168
+Three-way fusion,Roman Urdu,Q001073,85.782
+BM25F+mE5-small,Roman Urdu,Q001073,49.23
+mE5-small,Roman Urdu,Q001073,34.401
+BM25F (app),Roman Urdu,Q001073,14.607
+Language-routed fusion,Roman Urdu,Q000434,41.874
+Three-way fusion,Roman Urdu,Q000434,206.943
+BM25F+mE5-small,Roman Urdu,Q000434,159.198
+mE5-small,Roman Urdu,Q000434,38.266
+BM25F (app),Roman Urdu,Q000434,120.723
+Language-routed fusion,English,Q000146,88.29
+Three-way fusion,English,Q000146,155.265
+BM25F+mE5-small,English,Q000146,108.704
+mE5-small,English,Q000146,44.021
+BM25F (app),English,Q000146,64.496
+Language-routed fusion,Urdu,Q002135,383.934
+Three-way fusion,Urdu,Q002135,386.853
+BM25F+mE5-small,Urdu,Q002135,340.862
+mE5-small,Urdu,Q002135,42.866
+BM25F (app),Urdu,Q002135,297.75
+Language-routed fusion,English,Q000176,98.226
+Three-way fusion,English,Q000176,109.439
+BM25F+mE5-small,English,Q000176,61.636
+mE5-small,English,Q000176,52.155
+BM25F (app),English,Q000176,9.297
+Language-routed fusion,Roman Urdu,Q001806,44.575
+Three-way fusion,Roman Urdu,Q001806,101.921
+BM25F+mE5-small,Roman Urdu,Q001806,58.626
+mE5-small,Roman Urdu,Q001806,40.749
+BM25F (app),Roman Urdu,Q001806,17.686
+Language-routed fusion,Roman Urdu,Q002067,48.896
+Three-way fusion,Roman Urdu,Q002067,136.553
+BM25F+mE5-small,Roman Urdu,Q002067,93.681
+mE5-small,Roman Urdu,Q002067,45.432
+BM25F (app),Roman Urdu,Q002067,48.015
+Language-routed fusion,Roman Urdu,Q001368,46.655
+Three-way fusion,Roman Urdu,Q001368,195.893
+BM25F+mE5-small,Roman Urdu,Q001368,151.874
+mE5-small,Roman Urdu,Q001368,43.137
+BM25F (app),Roman Urdu,Q001368,108.575
+Language-routed fusion,Urdu,Q002170,94.006
+Three-way fusion,Urdu,Q002170,95.646
+BM25F+mE5-small,Urdu,Q002170,60.121
+mE5-small,Urdu,Q002170,40.088
+BM25F (app),Urdu,Q002170,19.748
+Language-routed fusion,Roman Urdu,Q001891,41.194
+Three-way fusion,Roman Urdu,Q001891,94.394
+BM25F+mE5-small,Roman Urdu,Q001891,56.535
+mE5-small,Roman Urdu,Q001891,37.107
+BM25F (app),Roman Urdu,Q001891,19.24
+Language-routed fusion,Roman Urdu,Q000667,42.268
+Three-way fusion,Roman Urdu,Q000667,231.732
+BM25F+mE5-small,Roman Urdu,Q000667,193.294
+mE5-small,Roman Urdu,Q000667,38.525
+BM25F (app),Roman Urdu,Q000667,154.575
+Language-routed fusion,Roman Urdu,Q000580,46.414
+Three-way fusion,Roman Urdu,Q000580,179.633
+BM25F+mE5-small,Roman Urdu,Q000580,143.937
+mE5-small,Roman Urdu,Q000580,40.864
+BM25F (app),Roman Urdu,Q000580,102.923
+Language-routed fusion,English,Q001625,66.524
+Three-way fusion,English,Q001625,89.433
+BM25F+mE5-small,English,Q001625,52.852
+mE5-small,English,Q001625,32.502
+BM25F (app),English,Q001625,20.171
+Language-routed fusion,English,Q000875,73.45
+Three-way fusion,English,Q000875,155.448
+BM25F+mE5-small,English,Q000875,116.43
+mE5-small,English,Q000875,36.673
+BM25F (app),English,Q000875,79.603
+Language-routed fusion,Urdu,Q000605,77.103
+Three-way fusion,Urdu,Q000605,78.368
+BM25F+mE5-small,Urdu,Q000605,42.235
+mE5-small,Urdu,Q000605,34.55
+BM25F (app),Urdu,Q000605,7.498
+Language-routed fusion,Urdu,Q002133,80.981
+Three-way fusion,Urdu,Q002133,82.457
+BM25F+mE5-small,Urdu,Q002133,51.011
+mE5-small,Urdu,Q002133,32.526
+BM25F (app),Urdu,Q002133,18.293
+Language-routed fusion,Urdu,Q001591,99.403
+Three-way fusion,Urdu,Q001591,101.365
+BM25F+mE5-small,Urdu,Q001591,67.046
+mE5-small,Urdu,Q001591,38.425
+BM25F (app),Urdu,Q001591,28.448
+Language-routed fusion,English,Q001144,62.366
+Three-way fusion,English,Q001144,77.723
+BM25F+mE5-small,English,Q001144,44.754
+mE5-small,English,Q001144,31.065
+BM25F (app),English,Q001144,13.524
+Language-routed fusion,Roman Urdu,Q001079,38.304
+Three-way fusion,Roman Urdu,Q001079,85.88
+BM25F+mE5-small,Roman Urdu,Q001079,49.681
+mE5-small,Roman Urdu,Q001079,35.069
+BM25F (app),Roman Urdu,Q001079,14.423
+Language-routed fusion,Urdu,Q000895,91.54
+Three-way fusion,Urdu,Q000895,93.354
+BM25F+mE5-small,Urdu,Q000895,51.774
+mE5-small,Urdu,Q000895,33.5
+BM25F (app),Urdu,Q000895,18.021
+Language-routed fusion,Roman Urdu,Q002052,36.992
+Three-way fusion,Roman Urdu,Q002052,158.66
+BM25F+mE5-small,Roman Urdu,Q002052,123.55
+mE5-small,Roman Urdu,Q002052,33.695
+BM25F (app),Roman Urdu,Q002052,89.703
+Language-routed fusion,Urdu,Q001919,189.046
+Three-way fusion,Urdu,Q001919,191.82
+BM25F+mE5-small,Urdu,Q001919,146.431
+mE5-small,Urdu,Q001919,36.781
+BM25F (app),Urdu,Q001919,109.472
+Language-routed fusion,English,Q001546,84.431
+Three-way fusion,English,Q001546,105.513
+BM25F+mE5-small,English,Q001546,53.909
+mE5-small,English,Q001546,35.313
+BM25F (app),English,Q001546,18.454
+Language-routed fusion,Roman Urdu,Q000204,48.743
+Three-way fusion,Roman Urdu,Q000204,102.815
+BM25F+mE5-small,Roman Urdu,Q000204,62.972
+mE5-small,Roman Urdu,Q000204,45.282
+BM25F (app),Roman Urdu,Q000204,17.56
+Language-routed fusion,Roman Urdu,Q000540,43.987
+Three-way fusion,Roman Urdu,Q000540,177.754
+BM25F+mE5-small,Roman Urdu,Q000540,142.827
+mE5-small,Roman Urdu,Q000540,40.557
+BM25F (app),Roman Urdu,Q000540,102.115
+Language-routed fusion,Roman Urdu,Q001686,40.138
+Three-way fusion,Roman Urdu,Q001686,81.523
+BM25F+mE5-small,Roman Urdu,Q001686,45.167
+mE5-small,Roman Urdu,Q001686,37.013
+BM25F (app),Roman Urdu,Q001686,8.031
+Language-routed fusion,English,Q002007,66.179
+Three-way fusion,English,Q002007,84.302
+BM25F+mE5-small,English,Q002007,49.85
+mE5-small,English,Q002007,33.114
+BM25F (app),English,Q002007,16.58
+Language-routed fusion,Urdu,Q000481,102.642
+Three-way fusion,Urdu,Q000481,104.696
+BM25F+mE5-small,Urdu,Q000481,64.265
+mE5-small,Urdu,Q000481,38.052
+BM25F (app),Urdu,Q000481,25.965
+Language-routed fusion,Roman Urdu,Q001848,42.892
+Three-way fusion,Roman Urdu,Q001848,104.74
+BM25F+mE5-small,Roman Urdu,Q001848,62.0
+mE5-small,Roman Urdu,Q001848,39.199
+BM25F (app),Roman Urdu,Q001848,22.619
+Language-routed fusion,Roman Urdu,Q000717,44.584
+Three-way fusion,Roman Urdu,Q000717,89.621
+BM25F+mE5-small,Roman Urdu,Q000717,51.481
+mE5-small,Roman Urdu,Q000717,41.12
+BM25F (app),Roman Urdu,Q000717,10.184
+Language-routed fusion,Roman Urdu,Q000070,42.414
+Three-way fusion,Roman Urdu,Q000070,83.637
+BM25F+mE5-small,Roman Urdu,Q000070,48.671
+mE5-small,Roman Urdu,Q000070,39.242
+BM25F (app),Roman Urdu,Q000070,9.276
+Language-routed fusion,English,Q001604,66.95
+Three-way fusion,English,Q001604,85.0
+BM25F+mE5-small,English,Q001604,50.014
+mE5-small,English,Q001604,33.788
+BM25F (app),English,Q001604,16.076
+Language-routed fusion,English,Q000252,69.671
+Three-way fusion,English,Q000252,116.251
+BM25F+mE5-small,English,Q000252,81.059
+mE5-small,English,Q000252,37.02
+BM25F (app),English,Q000252,43.887
+Language-routed fusion,Urdu,Q001708,91.665
+Three-way fusion,Urdu,Q001708,93.356
+BM25F+mE5-small,Urdu,Q001708,56.85
+mE5-small,Urdu,Q001708,36.674
+BM25F (app),Urdu,Q001708,19.959
+Language-routed fusion,Roman Urdu,Q000392,62.845
+Three-way fusion,Roman Urdu,Q000392,221.592
+BM25F+mE5-small,Roman Urdu,Q000392,155.277
+mE5-small,Roman Urdu,Q000392,57.633
+BM25F (app),Roman Urdu,Q000392,97.458
+Language-routed fusion,Roman Urdu,Q001254,52.699
+Three-way fusion,Roman Urdu,Q001254,101.116
+BM25F+mE5-small,Roman Urdu,Q001254,66.229
+mE5-small,Roman Urdu,Q001254,48.822
+BM25F (app),Roman Urdu,Q001254,17.257
+Language-routed fusion,Urdu,Q001730,99.56
+Three-way fusion,Urdu,Q001730,101.266
+BM25F+mE5-small,Urdu,Q001730,63.436
+mE5-small,Urdu,Q001730,33.726
+BM25F (app),Urdu,Q001730,29.466
+Language-routed fusion,Roman Urdu,Q000586,40.419
+Three-way fusion,Roman Urdu,Q000586,88.187
+BM25F+mE5-small,Roman Urdu,Q000586,53.337
+mE5-small,Roman Urdu,Q000586,36.674
+BM25F (app),Roman Urdu,Q000586,16.506
+Language-routed fusion,English,Q000229,73.291
+Three-way fusion,English,Q000229,81.423
+BM25F+mE5-small,English,Q000229,46.244
+mE5-small,English,Q000229,39.48
+BM25F (app),English,Q000229,6.62
+Language-routed fusion,Urdu,Q000248,149.097
+Three-way fusion,Urdu,Q000248,151.305
+BM25F+mE5-small,Urdu,Q000248,114.163
+mE5-small,Urdu,Q000248,39.699
+BM25F (app),Urdu,Q000248,74.247
+Language-routed fusion,Roman Urdu,Q001768,80.753
+Three-way fusion,Roman Urdu,Q001768,136.068
+BM25F+mE5-small,Roman Urdu,Q001768,94.833
+mE5-small,Roman Urdu,Q001768,77.379
+BM25F (app),Roman Urdu,Q001768,17.294
+Language-routed fusion,English,Q000612,102.231
+Three-way fusion,English,Q000612,175.461
+BM25F+mE5-small,English,Q000612,125.041
+mE5-small,English,Q000612,53.849
+BM25F (app),English,Q000612,71.034
+Language-routed fusion,English,Q000116,82.661
+Three-way fusion,English,Q000116,109.686
+BM25F+mE5-small,English,Q000116,66.117
+mE5-small,English,Q000116,40.717
+BM25F (app),English,Q000116,25.221
+Language-routed fusion,English,Q001805,64.594
+Three-way fusion,English,Q001805,79.083
+BM25F+mE5-small,English,Q001805,46.686
+mE5-small,English,Q001805,34.182
+BM25F (app),English,Q001805,12.348
+Language-routed fusion,English,Q001636,64.024
+Three-way fusion,English,Q001636,68.929
+BM25F+mE5-small,English,Q001636,35.497
+mE5-small,English,Q001636,32.16
+BM25F (app),English,Q001636,3.144
+Language-routed fusion,Urdu,Q000718,69.581
+Three-way fusion,Urdu,Q000718,71.865
+BM25F+mE5-small,Urdu,Q000718,41.008
+mE5-small,Urdu,Q000718,31.779
+BM25F (app),Urdu,Q000718,9.081
+Language-routed fusion,English,Q001113,59.611
+Three-way fusion,English,Q001113,72.467
+BM25F+mE5-small,English,Q001113,42.397
+mE5-small,English,Q001113,31.582
+BM25F (app),English,Q001113,10.597
+Language-routed fusion,Roman Urdu,Q000250,35.871
+Three-way fusion,Roman Urdu,Q000250,87.766
+BM25F+mE5-small,Roman Urdu,Q000250,50.627
+mE5-small,Roman Urdu,Q000250,32.818
+BM25F (app),Roman Urdu,Q000250,17.651
+Language-routed fusion,Roman Urdu,Q001918,40.297
+Three-way fusion,Roman Urdu,Q001918,170.566
+BM25F+mE5-small,Roman Urdu,Q001918,132.375
+mE5-small,Roman Urdu,Q001918,36.322
+BM25F (app),Roman Urdu,Q001918,95.928
+Language-routed fusion,Roman Urdu,Q000945,36.467
+Three-way fusion,Roman Urdu,Q000945,156.75
+BM25F+mE5-small,Roman Urdu,Q000945,119.789
+mE5-small,Roman Urdu,Q000945,31.451
+BM25F (app),Roman Urdu,Q000945,88.161
+Language-routed fusion,Roman Urdu,Q002172,38.363
+Three-way fusion,Roman Urdu,Q002172,78.072
+BM25F+mE5-small,Roman Urdu,Q002172,41.948
+mE5-small,Roman Urdu,Q002172,35.86
+BM25F (app),Roman Urdu,Q002172,5.936
+Language-routed fusion,English,Q001072,79.646
+Three-way fusion,English,Q001072,88.885
+BM25F+mE5-small,English,Q001072,48.019
+mE5-small,English,Q001072,40.955
+BM25F (app),English,Q001072,6.908
+Language-routed fusion,Urdu,Q001143,105.066
+Three-way fusion,Urdu,Q001143,106.847
+BM25F+mE5-small,Urdu,Q001143,67.731
+mE5-small,Urdu,Q001143,42.008
+BM25F (app),Urdu,Q001143,25.478
+Language-routed fusion,Urdu,Q000316,118.725
+Three-way fusion,Urdu,Q000316,121.106
+BM25F+mE5-small,Urdu,Q000316,76.46
+mE5-small,Urdu,Q000316,42.425
+BM25F (app),Urdu,Q000316,33.846
+Language-routed fusion,Urdu,Q001264,83.321
+Three-way fusion,Urdu,Q001264,84.715
+BM25F+mE5-small,Urdu,Q001264,49.918
+mE5-small,Urdu,Q001264,36.229
+BM25F (app),Urdu,Q001264,13.481
+Language-routed fusion,English,Q000474,63.727
+Three-way fusion,English,Q000474,72.66
+BM25F+mE5-small,English,Q000474,40.718
+mE5-small,English,Q000474,33.467
+BM25F (app),English,Q000474,7.097
+Language-routed fusion,English,Q000881,63.178
+Three-way fusion,English,Q000881,77.34
+BM25F+mE5-small,English,Q000881,45.241
+mE5-small,English,Q000881,33.166
+BM25F (app),English,Q000881,11.926
+Language-routed fusion,English,Q000161,63.739
+Three-way fusion,English,Q000161,80.536
+BM25F+mE5-small,English,Q000161,48.098
+mE5-small,English,Q000161,33.166
+BM25F (app),English,Q000161,14.728
+Language-routed fusion,Urdu,Q001925,141.985
+Three-way fusion,Urdu,Q001925,143.96
+BM25F+mE5-small,Urdu,Q001925,107.422
+mE5-small,Urdu,Q001925,35.389
+BM25F (app),Urdu,Q001925,71.876
+Language-routed fusion,English,Q001153,64.285
+Three-way fusion,English,Q001153,93.627
+BM25F+mE5-small,English,Q001153,58.688
+mE5-small,English,Q001153,32.007
+BM25F (app),English,Q001153,26.524
+Language-routed fusion,English,Q002116,70.877
+Three-way fusion,English,Q002116,84.993
+BM25F+mE5-small,English,Q002116,45.426
+mE5-small,English,Q002116,33.056
+BM25F (app),English,Q002116,12.211
+Language-routed fusion,Roman Urdu,Q002181,36.002
+Three-way fusion,Roman Urdu,Q002181,82.904
+BM25F+mE5-small,Roman Urdu,Q002181,48.266
+mE5-small,Roman Urdu,Q002181,33.187
+BM25F (app),Roman Urdu,Q002181,14.888
+Language-routed fusion,Urdu,Q001751,75.596
+Three-way fusion,Urdu,Q001751,77.369
+BM25F+mE5-small,Urdu,Q001751,43.826
+mE5-small,Urdu,Q001751,34.086
+BM25F (app),Urdu,Q001751,9.568
+Language-routed fusion,Urdu,Q002164,76.748
+Three-way fusion,Urdu,Q002164,78.326
+BM25F+mE5-small,Urdu,Q002164,47.55
+mE5-small,Urdu,Q002164,33.735
+BM25F (app),Urdu,Q002164,13.588
+Language-routed fusion,Roman Urdu,Q001605,36.735
+Three-way fusion,Roman Urdu,Q001605,86.022
+BM25F+mE5-small,Roman Urdu,Q001605,50.565
+mE5-small,Roman Urdu,Q001605,33.665
+BM25F (app),Roman Urdu,Q001605,16.69
+Language-routed fusion,Roman Urdu,Q001437,42.947
+Three-way fusion,Roman Urdu,Q001437,172.869
+BM25F+mE5-small,Roman Urdu,Q001437,62.124
+mE5-small,Roman Urdu,Q001437,39.52
+BM25F (app),Roman Urdu,Q001437,22.446
+Language-routed fusion,English,Q000568,75.619
+Three-way fusion,English,Q000568,91.097
+BM25F+mE5-small,English,Q000568,57.945
+mE5-small,English,Q000568,44.163
+BM25F (app),English,Q000568,13.631
+Language-routed fusion,Urdu,Q000839,88.874
+Three-way fusion,Urdu,Q000839,92.294
+BM25F+mE5-small,Urdu,Q000839,53.815
+mE5-small,Urdu,Q000839,36.759
+BM25F (app),Urdu,Q000839,16.825
+Language-routed fusion,Roman Urdu,Q001347,35.95
+Three-way fusion,Roman Urdu,Q001347,82.196
+BM25F+mE5-small,Roman Urdu,Q001347,48.494
+mE5-small,Roman Urdu,Q001347,32.362
+BM25F (app),Roman Urdu,Q001347,15.958
+Language-routed fusion,Roman Urdu,Q000676,39.426
+Three-way fusion,Roman Urdu,Q000676,89.467
+BM25F+mE5-small,Roman Urdu,Q000676,51.516
+mE5-small,Roman Urdu,Q000676,36.194
+BM25F (app),Roman Urdu,Q000676,15.17
+Language-routed fusion,Urdu,Q001810,81.255
+Three-way fusion,Urdu,Q001810,83.029
+BM25F+mE5-small,Urdu,Q001810,51.771
+mE5-small,Urdu,Q001810,36.541
+BM25F (app),Urdu,Q001810,15.006
+Language-routed fusion,Roman Urdu,Q001652,40.688
+Three-way fusion,Roman Urdu,Q001652,100.412
+BM25F+mE5-small,Roman Urdu,Q001652,60.577
+mE5-small,Roman Urdu,Q001652,37.108
+BM25F (app),Roman Urdu,Q001652,23.28
+Language-routed fusion,Roman Urdu,Q000816,40.786
+Three-way fusion,Roman Urdu,Q000816,99.203
+BM25F+mE5-small,Roman Urdu,Q000816,59.011
+mE5-small,Roman Urdu,Q000816,36.52
+BM25F (app),Roman Urdu,Q000816,22.313
+Language-routed fusion,Roman Urdu,Q001897,87.568
+Three-way fusion,Roman Urdu,Q001897,134.311
+BM25F+mE5-small,Roman Urdu,Q001897,98.202
+mE5-small,Roman Urdu,Q001897,84.435
+BM25F (app),Roman Urdu,Q001897,13.638
+Language-routed fusion,Roman Urdu,Q002129,48.853
+Three-way fusion,Roman Urdu,Q002129,184.821
+BM25F+mE5-small,Roman Urdu,Q002129,150.228
+mE5-small,Roman Urdu,Q002129,45.316
+BM25F (app),Roman Urdu,Q002129,104.707
+Language-routed fusion,Roman Urdu,Q001326,40.961
+Three-way fusion,Roman Urdu,Q001326,96.354
+BM25F+mE5-small,Roman Urdu,Q001326,57.626
+mE5-small,Roman Urdu,Q001326,36.676
+BM25F (app),Roman Urdu,Q001326,20.8
+Language-routed fusion,Roman Urdu,Q002064,36.478
+Three-way fusion,Roman Urdu,Q002064,143.035
+BM25F+mE5-small,Roman Urdu,Q002064,109.505
+mE5-small,Roman Urdu,Q002064,33.661
+BM25F (app),Roman Urdu,Q002064,75.676
+Language-routed fusion,English,Q001170,67.878
+Three-way fusion,English,Q001170,121.509
+BM25F+mE5-small,English,Q001170,85.567
+mE5-small,English,Q001170,34.214
+BM25F (app),English,Q001170,51.201
+Language-routed fusion,English,Q000238,62.993
+Three-way fusion,English,Q000238,72.286
+BM25F+mE5-small,English,Q000238,40.841
+mE5-small,English,Q000238,33.698
+BM25F (app),English,Q000238,6.979
+Language-routed fusion,Urdu,Q000641,102.893
+Three-way fusion,Urdu,Q000641,104.949
+BM25F+mE5-small,Urdu,Q000641,62.026
+mE5-small,Urdu,Q000641,41.101
+BM25F (app),Urdu,Q000641,20.648
+Language-routed fusion,Urdu,Q001687,87.279
+Three-way fusion,Urdu,Q001687,88.374
+BM25F+mE5-small,Urdu,Q001687,50.679
+mE5-small,Urdu,Q001687,38.904
+BM25F (app),Urdu,Q001687,11.527
+Language-routed fusion,Roman Urdu,Q000422,49.615
+Three-way fusion,Roman Urdu,Q000422,119.688
+BM25F+mE5-small,Roman Urdu,Q000422,69.592
+mE5-small,Roman Urdu,Q000422,45.805
+BM25F (app),Roman Urdu,Q000422,23.562
+Language-routed fusion,Roman Urdu,Q000339,54.974
+Three-way fusion,Roman Urdu,Q000339,122.882
+BM25F+mE5-small,Roman Urdu,Q000339,71.564
+mE5-small,Roman Urdu,Q000339,49.856
+BM25F (app),Roman Urdu,Q000339,21.528
+Language-routed fusion,Urdu,Q001656,104.67
+Three-way fusion,Urdu,Q001656,106.209
+BM25F+mE5-small,Urdu,Q001656,53.009
+mE5-small,Urdu,Q001656,40.725
+BM25F (app),Urdu,Q001656,12.057
+Language-routed fusion,English,Q001050,189.025
+Three-way fusion,English,Q001050,208.538
+BM25F+mE5-small,English,Q001050,134.817
+mE5-small,English,Q001050,117.769
+BM25F (app),English,Q001050,16.821
+Language-routed fusion,Urdu,Q001432,182.5
+Three-way fusion,Urdu,Q001432,185.241
+BM25F+mE5-small,Urdu,Q001432,81.763
+mE5-small,Urdu,Q001432,41.116
+BM25F (app),Urdu,Q001432,40.443
+Language-routed fusion,Roman Urdu,Q000363,71.025
+Three-way fusion,Roman Urdu,Q000363,151.598
+BM25F+mE5-small,Roman Urdu,Q000363,89.145
+mE5-small,Roman Urdu,Q000363,67.024
+BM25F (app),Roman Urdu,Q000363,21.712
+Language-routed fusion,Roman Urdu,Q000443,52.962
+Three-way fusion,Roman Urdu,Q000443,125.347
+BM25F+mE5-small,Roman Urdu,Q000443,67.394
+mE5-small,Roman Urdu,Q000443,48.971
+BM25F (app),Roman Urdu,Q000443,18.216
+Language-routed fusion,English,Q002054,83.896
+Three-way fusion,English,Q002054,90.666
+BM25F+mE5-small,English,Q002054,45.291
+mE5-small,English,Q002054,40.668
+BM25F (app),English,Q002054,4.45
+Language-routed fusion,English,Q001773,87.704
+Three-way fusion,English,Q001773,98.321
+BM25F+mE5-small,English,Q001773,53.718
+mE5-small,English,Q001773,44.851
+BM25F (app),English,Q001773,8.162
+Language-routed fusion,Urdu,Q000808,105.12
+Three-way fusion,Urdu,Q000808,106.827
+BM25F+mE5-small,Urdu,Q000808,62.14
+mE5-small,Urdu,Q000808,47.162
+BM25F (app),Urdu,Q000808,14.777
+Language-routed fusion,English,Q001651,85.419
+Three-way fusion,English,Q001651,102.701
+BM25F+mE5-small,English,Q001651,60.105
+mE5-small,English,Q001651,44.744
+BM25F (app),English,Q001651,15.119
+Language-routed fusion,Urdu,Q000909,95.658
+Three-way fusion,Urdu,Q000909,97.203
+BM25F+mE5-small,Urdu,Q000909,55.539
+mE5-small,Urdu,Q000909,40.977
+BM25F (app),Urdu,Q000909,14.352
+Language-routed fusion,Urdu,Q000985,84.249
+Three-way fusion,Urdu,Q000985,85.974
+BM25F+mE5-small,Urdu,Q000985,50.34
+mE5-small,Urdu,Q000985,37.166
+BM25F (app),Urdu,Q000985,12.967
+Language-routed fusion,Roman Urdu,Q001067,43.252
+Three-way fusion,Roman Urdu,Q001067,94.113
+BM25F+mE5-small,Roman Urdu,Q001067,55.933
+mE5-small,Roman Urdu,Q001067,39.775
+BM25F (app),Roman Urdu,Q001067,15.992
+Language-routed fusion,Urdu,Q001348,87.964
+Three-way fusion,Urdu,Q001348,90.024
+BM25F+mE5-small,Urdu,Q001348,52.977
+mE5-small,Urdu,Q001348,37.95
+BM25F (app),Urdu,Q001348,14.815
+Language-routed fusion,English,Q000185,91.134
+Three-way fusion,English,Q000185,101.53
+BM25F+mE5-small,English,Q000185,57.305
+mE5-small,English,Q000185,48.927
+BM25F (app),English,Q000185,8.223

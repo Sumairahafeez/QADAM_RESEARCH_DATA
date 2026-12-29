@@ -1,0 +1,69 @@
+   1074034 ok (51/360) coach: Race Day Preparation
+   1615648 ok (52/360) coach: Swimming Progress Check
+  qwen/qwen3.8-27b is out of quota for now; next model
+  openai/gpt-oss-120b is out of quota for now; next model
+   3299609 rejected: bad Urdu or Roman Urdu: Sure, that would be great!
+   4652923 ok (53/360) friend: Visit a Friend
+     72646 rejected: bad Urdu or Roman Urdu: Sure, let’s review them.
+   5558267 ok (54/360) friend: New Job Move
+   2888718 ok (55/360) friend: School project talk
+   1466244 rejected: uses the SODA participant's name
+   1041906 ok (56/360) friend: Solve a Problem
+   4806169 rejected: uses the SODA participant's name
+   5270031 ok (57/360) boss: Morning Meeting
+      8756 ok (58/360) boss: Job Change Talk
+   1657719 ok (59/360) boss: New Project Idea
+   4040823 ok (60/360) friend: Food at a Friend's House
+   5586983 ok (61/360) friend: Catching Up
+   5760237 ok (62/360) friend: Saying Goodbye
+   5820905 rejected: bad Urdu or Roman Urdu: It was refreshing and cool.
+   3462003 ok (63/360) shop assistant: Buying a Car
+   1888932 ok (64/360) boss: Ask for a raise
+   3416805 ok (65/360) boss: New Project Email
+    786310 rejected: unsafe content
+   2350005 ok (66/360) boss: Taking a Day Alone
+   4421844 ok (67/360) boss: Print and Review Report
+    363785 ok (68/360) friend: Catching Up
+   2789456 ok (69/360) friend: Getting Dressed
+    320581 ok (70/360) friend: Eating Out
+   4509017 ok (71/360) friend: Staying with a Friend
+   5551114 rejected: unsafe content
+   4532276 ok (72/360) friend: Jog Around the Block
+   5240206 rejected: uses the SODA participant's name
+   4516437 error: ValueError: expected a {en, roman_ur, ur} object
+   5766171 ok (73/360) shop assistant: Buying Printer Paper
+   5118896 rejected: bad Urdu or Roman Urdu: Could you tell me which car you want to drive first?
+   2056737 ok (74/360) shop assistant: Shopping for Clothes
+   3709222 ok (75/360) shop assistant: Buying Shoes on Sale
+   4083378 rejected: needs 2-5 steps
+     96102 rejected: bad Urdu or Roman Urdu: Yes, I came early.
+   2376046 rejected: needs 2-5 steps
+   6110295 ok (76/360) boss: Ask for a Raise
+   6022876 rejected: bad Urdu or Roman Urdu: Sure, I will fill them out.
+    736997 error: ValueError: zip() argument 2 is shorter than argument 1
+   1324158 rejected: bad Urdu or Roman Urdu: Lunch Break
+   4198412 ok (77/360) coworker: Making a Good Impression
+   5796926 ok (78/360) customer: Selling a Shirt
+   3941389 rejected: bad Urdu or Roman Urdu: Could you tell me why you are selling?
+   1454519 ok (79/360) driver: Bus Trip to Work
+   4291432 ok (80/360) father: College Acceptance
+   2597112 ok (81/360) friend: Gift for a Friend
+   3106655 ok (82/360) friend: Chess Club
+    326317 ok (83/360) friend: Plan New Exams
+   2892854 ok (84/360) friend: Gift for a Friend
+   2624543 ok (85/360) friend: Running in the City
+   3702655 ok (86/360) friend: Missing Birthday Invite
+   1546377 error: UnicodeEncodeError: 'charmap' codec can't encode character '\u2011' in position 42: character maps to <undefined>
+   3913706 error: HTTPStatusError: Client error '400 Bad Request' for url 'https://api.groq.com/openai/v1/chat/completions'
+For more information check: htt
+   2299829 rejected: needs 2-5 steps
+   5768959 ok (88/360) mother: Vase Accident
+   5484215 ok (89/360) mother: Gift for Mom
+   5218559 rejected: unsafe content
+    185832 error: ValueError: zip() argument 2 is shorter than argument 1
+    616992 rejected: bad Urdu or Roman Urdu: Can you tell me more about your work?
+    815382 error: ValueError: zip() argument 2 is shorter than argument 1
+   5513777 ok (90/360) neighbour: Borrow a Drill
+   2245695 ok (91/360) shop assistant: Buy a Party Blouse
+  openai/gpt-oss-20b is out of quota for now; next model
+91 scenarios generated

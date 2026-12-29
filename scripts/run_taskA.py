@@ -185,6 +185,7 @@ def per_query(ranked, rel):
         "Hit@5": float(first <= 5),
         "MRR@10": 1 / first if first <= 10 else 0.0,
         "R@10": ES.recall_at(ranked, rel, 10),
+        "P@10": len(set(ranked[:10]) & relevant) / 10,
         "nDCG@10": ES.ndcg_at(ranked, rel, 10),
     }
 

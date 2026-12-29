@@ -55,6 +55,10 @@ only read.
 | `results/taskA_reproduction_check.md` | the repo's numbers re-computed with its own code: max difference 0.000 |
 | `results/taskA_summary.{md,csv}`, `taskA_bootstrap.csv`, `taskA_per_query.csv` | Task A (human queries) for all methods, by query type: Hit@1, Hit@5, MRR@10, R@10, nDCG@10 + bootstrap vs the app |
 | `results/taskB_headline.md` | Task B R@1 / MRR, all methods × all cells (primary setting) |
+| `results/taskB_clean_summary.{md,csv}` | Task B after dropping 64 English + 13 invalid-gold queries; bootstrap vs BM25F |
+| `results/gpt20b_label_check.md`, `gpt20b_suspect_labels.csv` | screening of gpt-oss-20b gold labels (rule validated on the Gemini 200; weak) |
+| `results/intent_types.csv`, `taskB_by_intent_type.md` | 386 steps grouped into 40 intent types; R@1 and type accuracy per type |
+| `results/prf_summary.{md,csv}`, `figures/prf_by_method.png` | **Accuracy, precision, recall, F1** (+MRR) for all 24 methods incl. the FYP's 14 classical IR models (`[classical]`), Task A and every Task B cell |
 | `results/taskB_summary.{md,csv}` | Task B full tables: R@1, R@5, R@10, MRR, within-scenario R@1; both settings; all and Roman-clean subsets |
 | `results/taskB_roman_manual_clean.md` | Roman cells without the 64 manually confirmed English queries |
 | `results/taskB_bootstrap.{md,csv}` | paired bootstrap (1000 resamples) on R@1 and MRR: each method vs BM25, best vs runner-up |
@@ -76,6 +80,18 @@ only read.
 | `scripts/manual_audit.py` | records the manual English audit and the clean subset |
 | `scripts/download_models.sh` | fetches the two embedding models (pinned commits) into `models/` |
 | (local only) `.venv/` 221 MB, `models/` 933 MB, `cache/` 40 MB | isolated Python env, model weights, cached vectors; safe to delete and rebuild |
+
+### Scaled set: 228 scenarios (113 selection + 115 held out)
+
+| File | What it is |
+|---|---|
+| `scenarios_228/`, `scenarios_new115/`, `results/scale/split_ids.csv` | scenarios and the split of each scenario id |
+| `results/scale/fusion_config.json` | frozen pool and language routes, selected on the 113 scenarios |
+| `results/scale/<set>_per_query.csv`, `<set>_best.md` | run files and summary for `s113`, `new115`, `s228` (`scripts/eval_3lang.py`) |
+| `results/scale/new115_significance.{csv,md}` | paired bootstrap by scenario, merged model against simpler systems (`scripts/scale_significance.py`) |
+| `results/scale/s228_latency.{csv,md}` | median and p95 latency against the 3 s budget (`scripts/scale_latency.py`) |
+| `results/scale/new115_overlap.md` | held-out replies that also occur in the 113 scenarios (`scripts/scale_overlap.py`) |
+| `human_study/` | protocol, consent text and blank sheets; **no human replies collected yet** |
 
 ## Reproduce
 
@@ -100,6 +116,8 @@ export PYTHONIOENCODING=utf-8 PYTHONDONTWRITEBYTECODE=1   # no __pycache__ insid
 .venv/Scripts/python -B scripts/summarize.py
 # 5. error analysis and manual-audit subset
 .venv/Scripts/python -B scripts/analyze.py
+.venv/Scripts/python -B scripts/cleanup_and_types.py           # clean-up, 20b label check, 40 intent types
+.venv/Scripts/python -B scripts/prf.py                          # accuracy / precision / recall / F1 + figure
 .venv/Scripts/python -B scripts/manual_audit.py
 ```
 

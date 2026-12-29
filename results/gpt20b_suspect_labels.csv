@@ -1,0 +1,84 @@
+query_id,script,text,gold,top1_mE5,top1_BM25F
+B00145,roman,Hum bazaar tak chal kar ja sakte hain,soda_1417467::plan_route,soda_883437::express_concern,soda_4694001::confirm_completion
+B00189,roman,"Mujhe roti, doodh, anda, aur phal chahiye.",soda_1662305::list_items,soda_499461::buy_and_pay,soda_3905449::buy
+B00191,roman,"Mujhe roti, doodh, anda, aur phal chahiye.",soda_1662305::list_items,soda_499461::buy_and_pay,soda_3905449::buy
+B00195,roman,"Do roti aur barah anda, please.",soda_1662305::confirm_items,soda_2557598::order_food,soda_5368152::show_option
+B00277,roman,"Sirf saara, barah-e-karam.",soda_1936875::confirm_shave,soda_3692675::close_conversation,soda_2322221::ask_type
+B00285,roman,"Hello, main aap hoon.",soda_1940559::introduce_yourself,soda_1012191::greet,soda_4694001::report_introduction
+B00287,roman,Yahan aap kya karte hain?,soda_1940559::ask_job,soda_499461::ask_for_help,soda_537909::ask_for_recommendation
+B00293,roman,Mujhe kanoon pasand hai.,soda_1940559::share_interest,reception::give_details,soda_3905449::buy
+B00295,roman,"Shukriya, boss.",soda_1940559::say_goodbye,soda_3816495::polite_closing,soda_3816495::polite_closing
+B00297,roman,"Shukriya, boss.",soda_1940559::say_goodbye,soda_3816495::polite_closing,soda_3816495::polite_closing
+B00343,roman,"Yahan 50 rupees hain, shukriya.",soda_2146390::pay_and_receive,soda_178126::accept_price,soda_537909::ask_for_recommendation
+B00345,roman,"Shukriya, yahan 50 rupees hain.",soda_2146390::pay_and_receive,soda_5249101::close_conversation,soda_537909::ask_for_recommendation
+B00389,roman,Mujhe zyada khelna hai.,soda_224613::express_future,soda_499461::greet_and_look,soda_1630487::decline_extra
+B00521,roman,Sirf aam kaam.,soda_2942579::ask_day,soda_3955250::suggest_icecream,soda_1940559::ask_job
+B00527,roman,"Shukriya, mujhe yeh pasand aaye!",soda_3055896::offer_flowers,soda_3955250::close_conversation,soda_2360745::ask_about_neighbour
+B00529,roman,"Yeh khoobsurat hain, shukriya!",soda_3055896::offer_flowers,soda_5249101::close_conversation,soda_3905449::greet
+B00531,roman,"Mujhe theek hai, shukriya.",soda_3055896::ask_how_are_you,soda_5249101::close_conversation,soda_1904649::confirm_fix
+B00533,roman,"Sab theek hai, shukriya!",soda_3055896::ask_how_are_you,soda_5249101::close_conversation,soda_1904649::confirm_fix
+B00689,roman,Yeh 12 hai.,soda_3835946::explain_step,soda_3905449::buy,
+B00717,roman,Chawal kahan hai?,soda_3905449::ask_help,soda_3821573::ask_for_notes,soda_2360745::ask_about_neighbour
+B00799,roman,Mujhe ek winter coat chahiye,soda_4279058::greet_and_ask,soda_4279058::show_and_ask_price,soda_4279058::show_and_ask_price
+B00801,roman,Mujhe ek garam coat chahiye,soda_4279058::greet_and_ask,soda_4279058::show_and_ask_price,soda_4279058::show_and_ask_price
+B00805,roman,"Yeh 12,000 rupaye hai",soda_4279058::show_and_ask_price,soda_1227377::agree_play,
+B00831,roman,Mujhe padhna aur apne kutte se khelna pasand hai.,soda_4399330::talk_about_hobbies,soda_499461::buy_and_pay,soda_3905449::buy
+B00843,roman,Mujhe garden mein ek khargosh dikh raha hai.,soda_4540116::share_sight,soda_499461::buy_and_pay,soda_4279058::show_and_ask_price
+B00845,roman,Mujhe ek panchi ped par dikh raha hai.,soda_4540116::share_sight,soda_1281651::ask_about_project,soda_4279058::show_and_ask_price
+B00849,roman,Chalein playground jaate hain.,soda_4540116::plan_next,soda_2360745::ask_about_neighbour,soda_2039031::show_items
+B00871,roman,Mujhe aap se is stack of paperwork ka khayal rakhwana hai,soda_4694001::receive_task,soda_3816495::confirm_decision,soda_3905449::buy
+B00873,roman,Main aap ke liye paperwork sambhaal lunga,soda_4694001::receive_task,soda_3835946::explain_step,soda_4694001::confirm_completion
+B00969,roman,Maine nayi kitab padh li,soda_5181630::talk_about_reading,soda_1289457::pay_and_leave,soda_3816495::explain_new_job
+B00973,roman,"Shukriya, phir milenge",soda_5181630::close_conversation,soda_5249101::close_conversation,soda_5249101::close_conversation
+B00979,roman,Mujhe jagah badalni hai.,soda_5186067::explain_reason,soda_5266040::ask_for_feedback,soda_3905449::buy
+B01053,roman,"90,000 rupees ka kya khayal hai?",soda_53542::negotiate_price,soda_5368152::show_option,soda_5277441::promotion
+B01057,roman,"Abhi 90,000, baad mein 10,000.",soda_53542::final_agreement,soda_3692675::share_update,soda_462584::after_school_plan
+B01111,roman,Mujhe samajh nahi aa raha.,soda_5741593::ask_problem,soda_3835946::explain_step,soda_3835946::confirm_understanding
+B01119,roman,X 6 ke barabar hai.,soda_5741593::solve_step,soda_1281651::ask_about_project,soda_haircut::answer_length
+B01231,roman,"Main theek hoon, shukriya!",soda_663923::greet_and_ask,soda_5249101::close_conversation,soda_4694001::report_introduction
+B01233,roman,"Main theek hoon, shukriya!",soda_663923::greet_and_ask,soda_5249101::close_conversation,soda_4694001::report_introduction
+B01235,roman,"Maine school gaya, kaam kiya, aur doston se mila.",soda_663923::share_daily_life,soda_2794636::share_play_role,soda_1904649::confirm_fix
+B01241,roman,"Shukriya, dad. Baad mein milte hain!",soda_663923::close_conversation,soda_5249101::close_conversation,soda_5249101::close_conversation
+B01271,roman,Yeh 350 rupay ka hoga.,soda_780164::confirm_price,reception::give_details,soda_6001878::ask_wait_time
+B01273,roman,"Theek hai, 350 rupay, shukriya.",soda_780164::confirm_price,soda_5249101::close_conversation,soda_1904649::confirm_fix
+B01333,roman,Shukriya. Aapka din acha ho!,soda_853441::close_conversation,soda_5249101::close_conversation,soda_5249101::chat_day
+B00146,urdu,ہم بازار تک چل کر جا سکتے ہیں,soda_1417467::plan_route,soda_directions::ask_way,soda_4694001::confirm_completion
+B00190,urdu,مجھے روٹی، دودھ، انڈے، اور پھل چاہیے۔,soda_1662305::list_items,soda_499461::greet_and_look,soda_3905449::buy
+B00192,urdu,مجھے روٹی، دودھ، انڈے، اور پھل چاہیے۔,soda_1662305::list_items,soda_499461::greet_and_look,soda_3905449::buy
+B00194,urdu,دو روٹی اور بارہ انڈے، پلیز۔,soda_1662305::confirm_items,soda_2557598::order_food,soda_1316257::state_intention
+B00196,urdu,دو روٹی اور بارہ انڈے، پلیز۔,soda_1662305::confirm_items,soda_2557598::order_food,soda_1316257::state_intention
+B00278,urdu,صرف سارا، براہ کرم۔,soda_1936875::confirm_shave,soda_4260429::close_conversation,soda_1669400::pick_up_clothes
+B00296,urdu,شکریہ، باس۔,soda_1940559::say_goodbye,soda_1316257::close_conversation,soda_3816495::polite_closing
+B00298,urdu,شکریہ، باس۔,soda_1940559::say_goodbye,soda_1316257::close_conversation,soda_3816495::polite_closing
+B00520,urdu,مجھے لگتا ہے ٹھیک تھا۔,soda_2942579::ask_day,soda_3905449::buy,soda_1904649::confirm_fix
+B00528,urdu,شکریہ، مجھے یہ پسند آئے!,soda_3055896::offer_flowers,soda_3905449::greet,soda_2360745::ask_about_neighbour
+B00616,urdu,مجھے سیریل چاہیے۔,soda_3556217::choose_breakfast,soda_3905449::ask_help,soda_3905449::buy
+B00618,urdu,سیریل، براہ کرم۔,soda_3556217::choose_breakfast,soda_4260429::close_conversation,soda_1669400::pick_up_clothes
+B00690,urdu,یہ 12 ہے۔,soda_3835946::explain_step,soda_return_item::explain_problem,
+B00718,urdu,چاول کہاں ہے؟,soda_3905449::ask_help,soda_2360745::ask_about_neighbour,soda_2360745::ask_about_neighbour
+B00726,urdu,شکریہ، بعد میں ملتے ہیں!,soda_3905449::close,soda_5249101::close_conversation,soda_5249101::close_conversation
+B00800,urdu,مجھے ایک وِنٹر کوٹ چاہیے,soda_4279058::greet_and_ask,soda_849511::order_drink,soda_3905449::buy
+B00802,urdu,مجھے ایک گرم کوٹ چاہیے,soda_4279058::greet_and_ask,soda_499461::greet_and_look,soda_3905449::buy
+B00808,urdu,مجھے ٹرائی کرنا ہے,soda_4279058::try_on_and_size,soda_3905449::ask_help,soda_3108865::talk_motivation
+B00810,urdu,مجھے ٹرائی کرنا ہے,soda_4279058::try_on_and_size,soda_3905449::ask_help,soda_3108865::talk_motivation
+B00844,urdu,مجھے گارڈن میں ایک خرگوش دکھ رہا ہے۔,soda_4540116::share_sight,soda_directions::ask_way,soda_4279058::show_and_ask_price
+B00846,urdu,مجھے ایک پرندہ درخت پر دکھ رہا ہے۔,soda_4540116::share_sight,soda_directions::ask_way,soda_4279058::show_and_ask_price
+B00848,urdu,چلیں لیک کے پاس چل کر۔,soda_4540116::plan_next,soda_directions::ask_way,soda_5181068::state_budget
+B00850,urdu,چلیں پلی گراونڈ جاتے ہیں۔,soda_4540116::plan_next,soda_1630487::pay_and_goodbye,soda_1417467::ask_to_join
+B00874,urdu,میں آپ کے لیے پیپر ورک سنبھال لوں گا,soda_4694001::receive_task,soda_2417202::request_feedback,soda_4694001::confirm_completion
+B00982,urdu,مجھے کسی اور جگہ جانا ہے۔,soda_5186067::explain_reason,soda_directions::ask_way,soda_directions::ask_way
+B01024,urdu,شکریہ، کوچ۔ ملتے ہیں جلد!,soda_5266040::close_conversation,soda_224613::close_conversation,soda_5249101::close_conversation
+B01028,urdu,ہیلو، دادی۔ میں ٹھیک ہوں، شکریہ۔,soda_5277441::greet,soda_5854693::close_conversation,soda_5277441::goodbye
+B01030,urdu,ہیائے دادی، میں اچھا ہوں، شکریہ۔,soda_5277441::greet,soda_2794636::close_conversation,soda_4102287::share_feeling
+B01054,urdu,۹۰،۰۰۰ روپے کا کیا خیال ہے؟,soda_53542::negotiate_price,kiryana_shop::check_price,soda_1904649::confirm_fix
+B01056,urdu,ابھی ۹۰،۰۰۰ اور بعد میں ۱۰،۰۰۰ دینے کا ارادہ ہے۔,soda_53542::final_agreement,soda_178126::accept_price,soda_462584::after_school_plan
+B01058,urdu,ابھی ۹۰،۰۰۰، بعد میں ۱۰،۰۰۰۔,soda_53542::final_agreement,soda_market::ask_item,soda_462584::after_school_plan
+B01094,urdu,میں اپنی بیٹی کے لیے ڈریس ڈھونڈ رہا ہوں۔,soda_5656082::ask_for_dress,soda_5656082::choose_dress,soda_1281651::express_excitement
+B01112,urdu,مجھے سمجھ نہیں آ رہا۔,soda_5741593::ask_problem,soda_3835946::confirm_understanding,soda_3835946::confirm_understanding
+B01120,urdu,ایکس 6 کے برابر ہے۔,soda_5741593::solve_step,soda_clothes_shop::give_size,soda_2004982::express_excitement
+B01234,urdu,میں ٹھیک ہوں، شکریہ!,soda_663923::greet_and_ask,soda_3905449::greet,soda_1904649::confirm_fix
+B01236,urdu,میں نے اسکول گیا، کام کیا، اور دوستوں سے ملا۔,soda_663923::share_daily_life,soda_462584::after_school_plan,soda_2417202::inform_completion
+B01274,urdu,ٹھیک ہے، 350 روپے، شکریہ۔,soda_780164::confirm_price,soda_178126::accept_price,soda_1904649::confirm_fix
+B01330,urdu,میں ایک لا فِرم میں انٹرن ہوں۔ میں نے ابھی کلاس ختم کی اور اب کام جا رہا ہوں۔,soda_853441::chat_about_day,soda_4694001::confirm_completion,soda_883437::express_concern
+B01332,urdu,میں ایک لا فِرم میں انٹرن ہوں۔ کلاس ختم کی اور اب کام جا رہا ہوں۔,soda_853441::chat_about_day,soda_4694001::confirm_completion,soda_883437::express_concern
+B01336,urdu,شکریہ۔ آپ کا دن شاندار ہو!,soda_853441::close_conversation,soda_663923::share_daily_life,soda_3692675::share_update

@@ -1,0 +1,387 @@
+intent_id,type,step_id,canonical_en
+kiryana_shop::greet_and_ask_item,T00_greet_and_ask_item,greet_and_ask_item,Ask for an item you want to buy
+kiryana_shop::handle_out_of_stock,T00_greet_and_ask_item,handle_out_of_stock,Respond when something is not available
+soda_1281651::suggest_idea,T00_greet_and_ask_item,suggest_idea,Offer a simple idea for the campaign
+soda_1316257::ask_for_support,T00_greet_and_ask_item,ask_for_support,Ask the boss if they can offer any advice.
+soda_1630487::decline_extra,T00_greet_and_ask_item,decline_extra,Politely decline extra accessories
+soda_1662305::confirm_items,T00_greet_and_ask_item,confirm_items,Confirm the items you will take.
+soda_178126::ask_discount,T00_greet_and_ask_item,ask_discount,Politely ask for a small discount.
+soda_2039031::show_items,T00_greet_and_ask_item,show_items,Show what you have for sale
+soda_2874948::ask_borrow_card,T00_greet_and_ask_item,ask_borrow_card,Ask to borrow the card
+soda_3694672::ask_pencil,T00_greet_and_ask_item,ask_pencil,Ask for a pencil
+soda_3905449::ask_help,T00_greet_and_ask_item,ask_help,Ask for help finding items
+soda_4399330::ask_for_toy,T00_greet_and_ask_item,ask_for_toy,Ask for the toy
+soda_520485::ask_feedback,T00_greet_and_ask_item,ask_feedback,Ask for specific feedback
+soda_53542::negotiate_price,T00_greet_and_ask_item,negotiate_price,Offer a lower price
+soda_5849931::request_card,T00_greet_and_ask_item,request_card,Say you want a library card.
+soda_6041105::state_promotion_request,T00_greet_and_ask_item,state_promotion_request,Ask politely if a promotion might be possible.
+soda_library::give_card,T00_greet_and_ask_item,give_card,Give your library card
+soda_library::ask_return_date,T00_greet_and_ask_item,ask_return_date,Ask when to return it
+soda_neighbour::ask_borrow,T00_greet_and_ask_item,ask_borrow,Ask to borrow something
+soda_neighbour::say_when,T00_greet_and_ask_item,say_when,Say when you will return it
+soda_restaurant::ask_bill,T00_greet_and_ask_item,ask_bill,Ask for the bill
+soda_return_item::say_return,T00_greet_and_ask_item,say_return,Say you want to return something
+soda_return_item::choose_option,T00_greet_and_ask_item,choose_option,Choose an exchange or refund
+soda_1227377::suggest_game,T01_suggest_game,suggest_game,Ask the friend for a game idea
+soda_133915::greet_and_ask,T01_suggest_game,greet_and_ask,Ask how the friend is doing
+soda_1581018::greet_and_compliment,T01_suggest_game,greet_and_compliment,Reply to the cousin’s compliment and ask how he is doing
+soda_1581018::invite_to_stay,T01_suggest_game,invite_to_stay,Invite the cousin to make himself at home
+soda_2243333::talk_about_tickets,T01_suggest_game,talk_about_tickets,Tell your friend you bought tickets
+soda_2243333::share_first_time,T01_suggest_game,share_first_time,Tell your friend it's your first concert
+soda_4170415::invite_to_house,T01_suggest_game,invite_to_house,Invite the friend to your house
+soda_4260429::share_game_status,T01_suggest_game,share_game_status,Tell the friend you are playing the new game too.
+soda_4260429::offer_help,T01_suggest_game,offer_help,Offer to show the friend how to play better.
+soda_462584::confirm_time,T01_suggest_game,confirm_time,Tell the friend when you will arrive.
+soda_5136271::greet_and_explain,T01_suggest_game,greet_and_explain,Tell the friend why you called
+soda_5702086::tell_farewell,T01_suggest_game,tell_farewell,Tell the friend you have to go now.
+soda_76001::share_changes,T01_suggest_game,share_changes,Tell the friend you’ve started going to the gym and eating more vegetables.
+reception::give_details,T02_ask_day,give_details,Give your name for the parchi
+soda_1417467::list_items,T02_ask_day,list_items,Ask what the neighbour needs
+soda_2162131::ask_about_day,T02_ask_day,ask_about_day,Ask how the driver's day is going.
+soda_2360745::ask_about_neighbour,T02_ask_day,ask_about_neighbour,Ask the neighbour where they moved from.
+soda_2942579::ask_day,T02_ask_day,ask_day,Ask about the day
+soda_3423044::ask_day,T02_ask_day,ask_day,Ask what the neighbour has been doing today
+soda_3423044::share_activity,T02_ask_day,share_activity,Tell the neighbour about your morning run
+soda_3692675::share_update,T02_ask_day,share_update,Tell your brother what you have been up to.
+soda_5249101::offer_help,T02_ask_day,offer_help,Ask if the neighbour needs help with the tire
+soda_5249101::chat_day,T02_ask_day,chat_day,Ask how the neighbour's day is going
+soda_5849931::provide_address,T02_ask_day,provide_address,Give your street address.
+soda_5854693::ask_mothers_day,T02_ask_day,ask_mothers_day,Ask your mother about her day.
+soda_5854693::share_own_day,T02_ask_day,share_own_day,Tell your mother what you did today.
+soda_663923::share_daily_life,T02_ask_day,share_daily_life,Tell about your day
+soda_1630487::ask_size,T03_ask_size,ask_size,Ask if the shoes are in your size
+soda_1630487::confirm_fit,T03_ask_size,confirm_fit,Tell the assistant the shoes fit well
+soda_1667305::ask_for_recommendations,T03_ask_size,ask_for_recommendations,Ask the assistant for dress recommendations
+soda_1667305::express_interest,T03_ask_size,express_interest,Show interest in a specific dress
+soda_2243333::ask_about_seats,T03_ask_size,ask_about_seats,Ask if the seats are good
+soda_4279058::try_on_and_size,T03_ask_size,try_on_and_size,Offer fitting room and check size
+soda_53542::greet_and_show_interest,T03_ask_size,greet_and_show_interest,Show interest in the dresser
+soda_5656082::ask_for_dress,T03_ask_size,ask_for_dress,Ask if they need a dress
+soda_clothes_shop::give_size,T03_ask_size,give_size,Give your size
+soda_2162131::thank_driver,T04_thank_coach,thank_driver,Thank the driver for letting you on.
+soda_224613::thank_coach,T04_thank_coach,thank_coach,Thank the coach for the opportunity
+soda_224613::acknowledge_teammates,T04_thank_coach,acknowledge_teammates,Mention teammates deserve credit
+soda_2557598::give_thanks,T04_thank_coach,give_thanks,Thank the waiter
+soda_3246856::thank_coach,T04_thank_coach,thank_coach,Thank the coach
+soda_3694672::thank_friend,T04_thank_coach,thank_friend,Thank the friend
+soda_3905449::greet,T04_thank_coach,greet,Greet the shop assistant
+soda_4279058::close_and_give_card,T04_thank_coach,close_and_give_card,Thank the customer and give card
+soda_4399330::thank_and_give_up,T04_thank_coach,thank_and_give_up,Thank the shop assistant
+soda_5181630::thank_friend,T04_thank_coach,thank_friend,Thank the friend
+soda_5266040::greet_and_celebrate,T04_thank_coach,greet_and_celebrate,Thank the coach for coming
+soda_73280::close,T04_thank_coach,close,Thank the worker
+soda_1012191::close,T05_close_conversation,close,Thank coach and say goodbye
+soda_1281651::close_conversation,T05_close_conversation,close_conversation,Thank the boss and say goodbye
+soda_1289457::pay_and_leave,T05_close_conversation,pay_and_leave,Pay for the book and say goodbye
+soda_1662305::close_conversation,T05_close_conversation,close_conversation,Thank the assistant and say goodbye.
+soda_1904649::thank_and_leave,T05_close_conversation,thank_and_leave,Thank the mechanic and say goodbye.
+soda_1936875::final_thank,T05_close_conversation,final_thank,Thank the hairdresser and say goodbye
+soda_2142436::thank_goodbye,T05_close_conversation,thank_goodbye,Thank the coach and say goodbye.
+soda_2146390::close_conversation,T05_close_conversation,close_conversation,Thank the cashier and say goodbye
+soda_224613::close_conversation,T05_close_conversation,close_conversation,Thank the coach and say goodbye
+soda_2490105::close_conversation,T05_close_conversation,close_conversation,Thank the cashier and say goodbye
+soda_2587543::close_conversation,T05_close_conversation,close_conversation,Thank the boss and say goodbye
+soda_3816495::polite_closing,T05_close_conversation,polite_closing,Thank the boss and say goodbye.
+soda_3871543::close_conversation,T05_close_conversation,close_conversation,Thank the shop assistant and say goodbye.
+soda_3905449::close,T05_close_conversation,close,Thank the shop assistant and say goodbye
+soda_4102287::close_conversation,T05_close_conversation,close_conversation,Thank the hairdresser and say goodbye
+soda_4227407::close_conversation,T05_close_conversation,close_conversation,Thank the teacher and say goodbye
+soda_4299074::thank_coach,T05_close_conversation,thank_coach,Thank the coach for their help and say goodbye.
+soda_499461::thank_and_leave,T05_close_conversation,thank_and_leave,Thank the shopkeeper and say goodbye
+soda_5266040::close_conversation,T05_close_conversation,close_conversation,Thank the coach and say goodbye
+soda_5849931::close_conversation,T05_close_conversation,close_conversation,Thank the librarian and say goodbye.
+soda_6211195::express_gratitude,T05_close_conversation,express_gratitude,Thank the boss for the promotion
+soda_6321361::close_conversation,T05_close_conversation,close_conversation,Thank the boss and say goodbye
+soda_841239::express_gratitude,T05_close_conversation,express_gratitude,Thank the boss for understanding and offering early leave.
+soda_849511::thank_and_goodbye,T05_close_conversation,thank_and_goodbye,Thank the shop assistant and say goodbye
+soda_1316257::give_reason,T06_mention_tiredness,give_reason,Explain briefly why you are leaving.
+soda_1936875::confirm_shave,T06_mention_tiredness,confirm_shave,Confirm you want no hair left
+soda_2004982::mention_tiredness,T06_mention_tiredness,mention_tiredness,Tell the coach you feel tired.
+soda_2490105::decline_bag,T06_mention_tiredness,decline_bag,Say you don't need a bag
+soda_5136271::express_feelings,T06_mention_tiredness,express_feelings,Share how you feel about being busy
+soda_5181068::state_budget,T06_mention_tiredness,state_budget,Explain you have no money
+soda_5186067::state_intention,T06_mention_tiredness,state_intention,State you are leaving
+soda_5186067::explain_reason,T06_mention_tiredness,explain_reason,Explain why you are leaving
+soda_841239::mention_tiredness,T06_mention_tiredness,mention_tiredness,Explain that you are very tired and stayed up late.
+soda_883437::express_concern,T06_mention_tiredness,express_concern,State that you are not happy with the boss's work
+soda_3871543::ask_for_apples,T07_ask_for_apples,ask_for_apples,Ask if the shop has apples.
+soda_3871543::choose_apple_type,T07_ask_for_apples,choose_apple_type,Specify the type of apple you want.
+soda_4723166::recall_last_place,T07_ask_for_apples,recall_last_place,Tell the mother where you think you had the toy last.
+soda_4723166::describe_last_action,T07_ask_for_apples,describe_last_action,Explain what you were doing with the toy before it disappeared.
+soda_1940559::introduce_yourself,T08_introduce_yourself,introduce_yourself,Introduce yourself
+soda_1940559::share_interest,T08_introduce_yourself,share_interest,Share your interest
+soda_3246856::share_feeling,T08_introduce_yourself,share_feeling,Share how you felt
+soda_3556217::talk_dream,T08_introduce_yourself,talk_dream,Share your dream
+soda_4540116::share_sight,T08_introduce_yourself,share_sight,Mention something you see
+soda_5849931::provide_name,T08_introduce_yourself,provide_name,State your name.
+soda_853441::chat_about_day,T08_introduce_yourself,chat_about_day,Share what you are doing
+soda_directions::check_understanding,T08_introduce_yourself,check_understanding,Check you understood
+soda_introductions::say_name,T08_introduce_yourself,say_name,Say your name
+soda_introductions::share_about,T08_introduce_yourself,share_about,Say something about yourself
+soda_job_interview::introduce,T08_introduce_yourself,introduce,Introduce yourself
+soda_178126::accept_price,T09_accept_price,accept_price,Accept the final price and say thank you.
+soda_2490105::pay_money,T09_accept_price,pay_money,Give the money to the cashier
+soda_4694001::report_introduction,T09_accept_price,report_introduction,Say you are here to report and get paid
+soda_499461::buy_and_pay,T09_accept_price,buy_and_pay,State you want to buy food and pay
+soda_4994667::ask_for_milk,T09_accept_price,ask_for_milk,Ask to buy a gallon of milk
+soda_4994667::pay_for_milk,T09_accept_price,pay_for_milk,Pay for the milk
+soda_5368152::confirm_purchase,T09_accept_price,confirm_purchase,Confirm the purchase and say thank you
+soda_853441::pay_and_greet,T09_accept_price,pay_and_greet,Pay and say thanks
+soda_market::pay,T09_accept_price,pay,Agree and pay
+soda_2360745::introduce_and_offer_help,T10_introduce_and_offer_help,introduce_and_offer_help,Introduce yourself and say you will clean the windows.
+soda_3692675::talk_future_plans,T10_introduce_and_offer_help,talk_future_plans,Mention that you are thinking about going back to school.
+soda_3816495::explain_new_job,T10_introduce_and_offer_help,explain_new_job,Say you found a cleaner job at the local school.
+soda_4227407::greet_teacher,T10_introduce_and_offer_help,greet_teacher,Greet the teacher and confirm you are ready for the lesson
+soda_4227407::seatbelt_check,T10_introduce_and_offer_help,seatbelt_check,Tell the teacher you will buckle your seatbelt
+soda_462584::offer_ride,T10_introduce_and_offer_help,offer_ride,Agree to give the friend a ride to school.
+soda_462584::after_school_plan,T10_introduce_and_offer_help,after_school_plan,Invite the friend to hang out after school.
+soda_1667305::thank_and_goodbye,T11_close_conversation,thank_and_goodbye,Thank the assistant and end the conversation
+soda_2039031::accept_payment,T11_close_conversation,accept_payment,Thank the customer and close politely
+soda_2322221::close_conversation,T11_close_conversation,close_conversation,Thank the assistant and leave
+soda_2337112::close_conversation,T11_close_conversation,close_conversation,"Close the talk politely, thanking the boss"
+soda_2874948::thank_and_close,T11_close_conversation,thank_and_close,Thank and close conversation
+soda_4723166::close_conversation,T11_close_conversation,close_conversation,Thank the mother and end the chat politely.
+soda_4994667::thank_and_leave,T11_close_conversation,thank_and_leave,Thank the shop assistant and leave
+soda_5153261::close_conversation,T11_close_conversation,close_conversation,Thank the waiter and leave
+soda_6001878::close_conversation,T11_close_conversation,close_conversation,Thank the waiter and leave politely
+soda_6041105::close_polite_thanks,T11_close_conversation,close_polite_thanks,Thank the boss and end the conversation politely.
+soda_1316257::close_conversation,T12_close_conversation,close_conversation,Thank the boss and say goodbye politely.
+soda_1581018::close_conversation,T12_close_conversation,close_conversation,Thank the cousin and say goodbye politely
+soda_1630487::pay_and_goodbye,T12_close_conversation,pay_and_goodbye,Pay and say goodbye politely
+soda_2794636::close_conversation,T12_close_conversation,close_conversation,Thank your grandmother and say goodbye
+soda_3556217::greet_mother,T12_close_conversation,greet_mother,Say hello to the mother
+soda_3955250::greet_father,T12_close_conversation,greet_father,Say hello and show happiness to your dad
+soda_4260429::close_conversation,T12_close_conversation,close_conversation,Say goodbye politely.
+soda_5277441::goodbye,T12_close_conversation,goodbye,Thank grandma and say goodbye
+soda_5854693::close_conversation,T12_close_conversation,close_conversation,Thank your mother and say goodnight.
+soda_663923::close_conversation,T12_close_conversation,close_conversation,Say goodbye politely
+soda_76001::close_conversation,T12_close_conversation,close_conversation,Thank the friend and say goodbye politely.
+soda_781533::close_conversation,T12_close_conversation,close_conversation,Thank your grandmother and say goodbye politely.
+soda_2557598::order_food,T13_order_food,order_food,Ask for a meal
+soda_4279058::greet_and_ask,T13_order_food,greet_and_ask,Ask what the customer wants
+soda_5368152::ask_budget,T13_order_food,ask_budget,Ask the customer’s budget
+soda_6001878::ask_wait_time,T13_order_food,ask_wait_time,Ask when the food will be ready
+soda_6001878::request_update,T13_order_food,request_update,Ask for an update on the kitchen status
+soda_60293::ask_main_details,T13_order_food,ask_main_details,Ask what the main dish includes
+soda_60293::confirm_main_order,T13_order_food,confirm_main_order,Confirm you want the main dish
+soda_60293::ask_appetizer,T13_order_food,ask_appetizer,Ask for an appetizer recommendation
+soda_6321361::customer_service,T13_order_food,customer_service,Mention the customer service issue
+soda_780164::ask_order,T13_order_food,ask_order,Ask what the customer wants
+soda_984858::give_feedback,T13_order_food,give_feedback,Tell the waiter you like the food
+office::ask_for_information,T14_ask_for_information,ask_for_information,Ask for the information you need
+reception::understand_next_step,T14_ask_for_information,understand_next_step,Ask what to do next
+soda_1281651::ask_about_project,T14_ask_for_information,ask_about_project,Ask what the first project is
+soda_1417467::ask_to_join,T14_ask_for_information,ask_to_join,Ask to join
+soda_3055896::ask_how_are_you,T14_ask_for_information,ask_how_are_you,Ask how you are doing
+soda_3821573::ask_for_notes,T14_ask_for_information,ask_for_notes,Ask what to note down
+soda_3835946::explain_step,T14_ask_for_information,explain_step,Explain the first step to find the common denominator
+soda_3955250::ask_activity,T14_ask_for_information,ask_activity,Ask what to do together
+soda_4540116::plan_next,T14_ask_for_information,plan_next,Decide what to do next
+soda_4694001::receive_task,T14_ask_for_information,receive_task,Ask what work you need to do
+soda_4723166::suggest_search_spot,T14_ask_for_information,suggest_search_spot,Suggest a place to check next.
+soda_499461::ask_for_help,T14_ask_for_information,ask_for_help,Ask if you need help
+soda_5181068::offer_help,T14_ask_for_information,offer_help,Ask for help
+soda_5181630::talk_about_reading,T14_ask_for_information,talk_about_reading,Ask about recent reading
+soda_520485::ask_next_steps,T14_ask_for_information,ask_next_steps,Ask about next steps
+soda_5266040::ask_for_feedback,T14_ask_for_information,ask_for_feedback,Ask what to improve
+soda_537909::ask_for_recommendation,T14_ask_for_information,ask_for_recommendation,Ask what is good here
+soda_6321361::check_reports,T14_ask_for_information,check_reports,Ask about last week's reports
+soda_654857::family_update,T14_ask_for_information,family_update,Ask about family
+soda_663923::greet_and_ask,T14_ask_for_information,greet_and_ask,Ask how the father is doing
+soda_introductions::ask_back,T14_ask_for_information,ask_back,Ask them a question
+soda_job_interview::ask_question,T14_ask_for_information,ask_question,Ask the interviewer a question
+soda_plans::suggest,T14_ask_for_information,suggest,Suggest something to do
+soda_3835946::ask_for_problem,T15_ask_for_problem,ask_for_problem,Ask which problem she needs help with
+soda_3835946::confirm_understanding,T15_ask_for_problem,confirm_understanding,Confirm she understands the solution
+soda_5741593::ask_problem,T15_ask_for_problem,ask_problem,Ask what the problem is
+soda_5741593::identify_variable,T15_ask_for_problem,identify_variable,Identify the variable to solve
+soda_5741593::solve_step,T15_ask_for_problem,solve_step,Explain how to solve
+soda_return_item::explain_problem,T15_ask_for_problem,explain_problem,Explain the problem
+soda_1724169::close_conversation,T16_close_conversation,close_conversation,Thank and say goodbye
+soda_1730001::goodbye,T16_close_conversation,goodbye,Thank the mother and say goodbye
+soda_2162131::close_conversation,T16_close_conversation,close_conversation,Say goodbye and end the chat.
+soda_2243333::goodbye,T16_close_conversation,goodbye,Thank your friend and say goodbye
+soda_3055896::say_goodbye,T16_close_conversation,say_goodbye,Say goodbye
+soda_3108865::close_conversation,T16_close_conversation,close_conversation,Thank the friend and say goodbye.
+soda_362929::close_conversation,T16_close_conversation,close_conversation,Thank the friend and say goodbye
+soda_3692675::close_conversation,T16_close_conversation,close_conversation,Thank your brother and say goodbye.
+soda_3955250::close_conversation,T16_close_conversation,close_conversation,Thank dad and say goodbye
+soda_4170415::close_conversation,T16_close_conversation,close_conversation,Say goodbye and confirm the plan
+soda_5136271::close_conversation,T16_close_conversation,close_conversation,Thank the friend and say goodbye
+soda_537909::close_conversation,T16_close_conversation,close_conversation,Thank and end the order
+soda_5702086::thank_and_goodbye,T16_close_conversation,thank_and_goodbye,Thank the friend and say goodbye.
+soda_654857::closing,T16_close_conversation,closing,Thank and say goodbye
+soda_853441::close_conversation,T16_close_conversation,close_conversation,Say goodbye
+soda_984858::close_conversation,T16_close_conversation,close_conversation,Thank and say goodbye
+office::clarify,T17_clarify,clarify,Ask a follow-up to understand clearly
+office::request_followup,T17_clarify,request_followup,Ask them to follow up with you
+soda_1227377::agree_play,T17_clarify,agree_play,Agree to start the game
+soda_2004982::express_excitement,T17_clarify,express_excitement,Show excitement about finishing.
+soda_2587543::talk_about_weekend_plans,T17_clarify,talk_about_weekend_plans,Mention looking forward to the weekend
+soda_2942579::plan_tomorrow,T17_clarify,plan_tomorrow,Suggest hanging out tomorrow
+soda_3114782::admit_lie,T17_clarify,admit_lie,Tell the truth about the cake
+soda_3114782::promise_truth,T17_clarify,promise_truth,Promise to be truthful
+soda_4170415::suggest_activity,T17_clarify,suggest_activity,Suggest playing video games
+soda_53542::final_agreement,T17_clarify,final_agreement,Agree to the payment plan
+soda_plans::set_time,T17_clarify,set_time,Agree on a time
+soda_133915::talk_family,T18_talk_family,talk_family,Mention your family is doing well
+soda_1904649::confirm_fix,T18_talk_family,confirm_fix,Confirm what was fixed.
+soda_266322::confirm_ready,T18_talk_family,confirm_ready,Confirm you are ready for the cut
+soda_362929::talk_about_comfort,T18_talk_family,talk_about_comfort,Mention how the new clothes feel comfortable
+soda_3816495::confirm_decision,T18_talk_family,confirm_decision,Confirm that you are sure about this choice.
+soda_3821573::acknowledge_request,T18_talk_family,acknowledge_request,Confirm you will review the report
+soda_3821573::confirm_changes,T18_talk_family,confirm_changes,Confirm you will make changes
+soda_5702086::confirm_packing,T18_talk_family,confirm_packing,Confirm you are packed and ready.
+soda_76001::express_feeling,T18_talk_family,express_feeling,Share that you feel better after these changes.
+kiryana_shop::check_price,T19_ask_price,check_price,Ask how much it costs
+soda_1724169::inquire_price,T19_ask_price,inquire_price,Ask about the price
+soda_178126::ask_price,T19_ask_price,ask_price,Ask the price of the tomatoes.
+soda_2039031::ask_price,T19_ask_price,ask_price,Tell the price of the shirt
+soda_3245159::ask_price,T19_ask_price,ask_price,Ask how much the shirt costs.
+soda_4279058::show_and_ask_price,T19_ask_price,show_and_ask_price,Show a coat and ask its price
+soda_5181068::ask_price,T19_ask_price,ask_price,Ask the price
+soda_53542::ask_price,T19_ask_price,ask_price,Ask for the price
+soda_780164::confirm_price,T19_ask_price,confirm_price,Confirm the price
+soda_bus_ticket::ask_fare,T19_ask_price,ask_fare,Ask the fare
+soda_clothes_shop::ask_price,T19_ask_price,ask_price,Ask the price
+soda_haircut::pay,T19_ask_price,pay,Ask the price and pay
+soda_market::ask_price,T19_ask_price,ask_price,Ask the price
+soda_3055896::offer_flowers,T20_offer_flowers,offer_flowers,Offer the flowers
+soda_3556217::choose_breakfast,T20_offer_flowers,choose_breakfast,Choose breakfast
+soda_537909::place_food_order,T20_offer_flowers,place_food_order,Order the recommended dish
+soda_5656082::choose_dress,T20_offer_flowers,choose_dress,Select a dress
+soda_73280::order_coffee,T20_offer_flowers,order_coffee,Order a coffee
+soda_984858::order_starter,T20_offer_flowers,order_starter,Order a starter
+soda_restaurant::order_food,T20_offer_flowers,order_food,Order something to eat
+soda_restaurant::choose_drink,T20_offer_flowers,choose_drink,Choose a drink
+soda_1669400::pick_up_clothes,T21_pick_up_clothes,pick_up_clothes,Pick up all clothes from the floor and put them in the hamper.
+soda_1669400::dust_surfaces,T21_pick_up_clothes,dust_surfaces,Dust all surfaces in the room.
+soda_1669400::vacuum_floor,T21_pick_up_clothes,vacuum_floor,Vacuum the floor.
+soda_1730001::ask_like,T22_ask_like,ask_like,Ask if the mother likes the haircut
+soda_1730001::compliments,T22_ask_like,compliments,Ask if friends complimented the haircut
+soda_1936875::ask_shave,T22_ask_like,ask_shave,Ask to shave all your hair
+soda_266322::explain_reason,T22_ask_like,explain_reason,Explain why you wanted a haircut now
+soda_4102287::express_satisfaction,T22_ask_like,express_satisfaction,Tell the hairdresser you like the haircut
+soda_4102287::share_feeling,T22_ask_like,share_feeling,Say the haircut makes you feel good
+soda_4102287::mention_job,T22_ask_like,mention_job,Tell the hairdresser you are a musician
+soda_haircut::ask_haircut,T22_ask_like,ask_haircut,Say what haircut you want
+soda_haircut::answer_length,T22_ask_like,answer_length,Answer the barber's question
+soda_1662305::list_items,T23_list_items,list_items,Tell the assistant what you need to buy.
+soda_3245159::ask_for_recommendation,T23_list_items,ask_for_recommendation,Ask the shop assistant for a shirt recommendation.
+soda_3245159::express_preference,T23_list_items,express_preference,Tell the assistant which shirt you like.
+soda_3245159::close_purchase,T23_list_items,close_purchase,Tell the assistant you want to buy and thank them.
+soda_3871543::greet_and_state_need,T23_list_items,greet_and_state_need,Tell the shop assistant you are looking for groceries.
+soda_3905449::buy,T23_list_items,buy,Tell the assistant you are buying the items
+soda_1417467::close_conversation,T24_close_conversation,close_conversation,Thank the neighbour
+soda_2360745::close_conversation,T24_close_conversation,close_conversation,Thank the neighbour and say goodbye.
+soda_3423044::greet_back,T24_close_conversation,greet_back,Reply to the neighbour’s greeting
+soda_5249101::close_conversation,T24_close_conversation,close_conversation,Thank the neighbour and say goodbye
+soda_neighbour::greet,T24_close_conversation,greet,Greet your neighbour
+soda_1281651::express_excitement,T25_express_excitement,express_excitement,Show your enthusiasm for the new job
+soda_133915::mention_new_baby,T25_express_excitement,mention_new_baby,Talk about a new baby in the family
+soda_1581018::congratulate_job,T25_express_excitement,congratulate_job,Congratulate the cousin on his new job
+soda_224613::express_future,T25_express_excitement,express_future,Talk about future in football
+soda_3246856::talk_time,T25_express_excitement,talk_time,Talk about your time
+soda_362929::share_job_thoughts,T25_express_excitement,share_job_thoughts,Talk about thinking of changing jobs
+soda_4399330::talk_about_hobbies,T25_express_excitement,talk_about_hobbies,Talk about hobbies
+soda_6041105::greet_and_introduce_request,T25_express_excitement,greet_and_introduce_request,Start the conversation and mention you have something to discuss.
+soda_6211195::confirm_responsibilities,T25_express_excitement,confirm_responsibilities,Ask about your new duties
+soda_job_interview::skills,T25_express_excitement,skills,Talk about what you can do
+soda_1289457::ask_books,T26_choose_book,ask_books,Ask if there are any books
+soda_1289457::choose_book,T26_choose_book,choose_book,Choose a book to buy
+soda_2490105::ask_price,T26_choose_book,ask_price,Ask the price of the books
+soda_2874948::choose_book,T26_choose_book,choose_book,Ask which book to buy
+soda_5181630::offer_book,T26_choose_book,offer_book,Offer the book
+soda_library::ask_book,T26_choose_book,ask_book,Ask for a book
+soda_1012191::talk_training,T27_talk_training,talk_training,Mention training and ask for advice
+soda_1012191::suggest_mileage,T27_talk_training,suggest_mileage,Accept mileage advice and agree to try
+soda_1417467::plan_route,T27_talk_training,plan_route,Plan the route
+soda_3108865::confirm_meeting_spot,T27_talk_training,confirm_meeting_spot,Confirm where you will meet before the ride.
+soda_3108865::talk_motivation,T27_talk_training,talk_motivation,Express why you want to ride and ask for encouragement.
+soda_3108865::choose_route,T27_talk_training,choose_route,Suggest a simple route for the ride.
+soda_4227407::turning_wheel,T27_talk_training,turning_wheel,Explain how you will hold the wheel while turning
+soda_4540116::greet_and_ride,T27_talk_training,greet_and_ride,Say hello and start riding
+soda_plans::set_place,T27_talk_training,set_place,Choose where to meet
+soda_2794636::share_math_grade,T28_share_math_grade,share_math_grade,Tell your grandmother you got an A on math
+soda_2794636::share_play_role,T28_share_math_grade,share_play_role,Tell your grandmother you will be the lead in the school play
+soda_5277441::share_job,T28_share_math_grade,share_job,Tell grandma about your new job
+soda_5277441::promotion,T28_share_math_grade,promotion,Ask grandma about your promotion hopes
+soda_781533::share_studies,T28_share_math_grade,share_studies,Tell your grandmother about your college year and what you study.
+soda_781533::ask_about_grandmother,T28_share_math_grade,ask_about_grandmother,Ask your grandmother what she has been doing lately.
+soda_1012191::greet,T29_greet,greet,Say hello and ask how you are
+soda_5277441::greet,T29_greet,greet,Say hello and ask how grandma is
+soda_5854693::greet_mother,T29_greet,greet_mother,Greet your mother and ask how she is.
+soda_654857::greeting,T29_greet,greeting,Say hello and ask how they are
+soda_781533::greet_and_ask_wellbeing,T29_greet,greet_and_ask_wellbeing,Greet your grandmother and ask how she is.
+reception::state_reason,T30_state_reason,state_reason,Say why you have come
+soda_499461::greet_and_look,T30_state_reason,greet_and_look,Say you are looking for food
+soda_5153261::ask_for_water,T30_state_reason,ask_for_water,Ask for water
+soda_537909::ask_for_drink,T30_state_reason,ask_for_drink,Ask for a drink
+soda_849511::greet_and_express_need,T30_state_reason,greet_and_express_need,Say you are hot and want a drink
+soda_849511::order_drink,T30_state_reason,order_drink,"Ask for a specific drink, e.g., a Coke"
+soda_bus_ticket::say_destination,T30_state_reason,say_destination,Say where you are going
+soda_bus_ticket::ask_stop,T30_state_reason,ask_stop,Ask where to get off
+soda_clothes_shop::say_item,T30_state_reason,say_item,Say what you are looking for
+soda_directions::ask_way,T30_state_reason,ask_way,Ask the way to a place
+soda_market::ask_item,T30_state_reason,ask_item,Ask for what you want and how much
+soda_2004982::receive_advice,T31_receive_advice,receive_advice,Acknowledge the coach's suggestion to get water.
+soda_2142436::agree_to_play,T31_receive_advice,agree_to_play,Tell the coach you are ready to play.
+soda_2142436::confirm_start,T31_receive_advice,confirm_start,Ask the coach if you will start the game.
+soda_4299074::announce_win,T31_receive_advice,announce_win,Tell the coach you won the gold medal.
+soda_4299074::express_pride,T31_receive_advice,express_pride,Tell the coach how proud you feel.
+soda_1940559::say_goodbye,T32_close_conversation,say_goodbye,Close the conversation politely
+soda_266322::thank_goodbye,T32_close_conversation,thank_goodbye,Close the conversation politely
+soda_5181630::close_conversation,T32_close_conversation,close_conversation,Close politely
+soda_520485::close_conversation,T32_close_conversation,close_conversation,Close politely
+soda_60293::close_conversation,T32_close_conversation,close_conversation,Close the conversation politely
+soda_780164::close_conversation,T32_close_conversation,close_conversation,Close the conversation politely
+soda_1724169::ask_for_car_type,T33_ask_for_car_type,ask_for_car_type,Ask for a safe and reliable car
+soda_1724169::confirm_purchase,T33_ask_for_car_type,confirm_purchase,Confirm you want to buy the car
+soda_1904649::ask_about_issue,T33_ask_for_car_type,ask_about_issue,Ask what was wrong with the car.
+soda_2322221::ask_type,T33_ask_for_car_type,ask_type,Ask what kind of car you want
+soda_2322221::show_features,T33_ask_for_car_type,show_features,Ask about car features
+soda_5368152::show_option,T33_ask_for_car_type,show_option,Offer a sedan within the budget
+soda_5368152::ask_mileage,T33_ask_for_car_type,ask_mileage,Ask about the car’s mileage
+kiryana_shop::close,T34_close,close,Finish the conversation politely
+soda_bus_ticket::close,T34_close,close,Finish the conversation politely
+soda_clothes_shop::close,T34_close,close,Finish the conversation politely
+soda_directions::close,T34_close,close,Finish the conversation politely
+soda_haircut::close,T34_close,close,Finish the conversation politely
+soda_introductions::close,T34_close,close,Finish the conversation politely
+soda_job_interview::close,T34_close,close,Finish the conversation politely
+soda_library::close,T34_close,close,Finish the conversation politely
+soda_market::close,T34_close,close,Finish the conversation politely
+soda_neighbour::close,T34_close,close,Finish the conversation politely
+soda_plans::close,T34_close,close,Finish the conversation politely
+soda_restaurant::close,T34_close,close,Finish the conversation politely
+soda_return_item::close,T34_close,close,Finish the conversation politely
+soda_2337112::explain_first_mistake,T35_explain_first_mistake,explain_first_mistake,Explain the first mistake and why it happened
+soda_2337112::explain_second_mistake,T35_explain_first_mistake,explain_second_mistake,Explain the second mistake and how it happened
+soda_2146390::ask_for_icecream,T36_ask_for_icecream,ask_for_icecream,Ask for a strawberry ice cream
+soda_2146390::pay_and_receive,T36_ask_for_icecream,pay_and_receive,Pay and receive the ice cream
+soda_3955250::suggest_icecream,T36_ask_for_icecream,suggest_icecream,Suggest getting ice cream
+soda_5153261::order_food,T36_ask_for_icecream,order_food,Order a cheeseburger with fries
+soda_853441::order_latte,T36_ask_for_icecream,order_latte,Order a medium latte with vanilla and caramel
+soda_1316257::state_intention,T37_inform_completion,state_intention,Tell the boss you are giving two weeks notice.
+soda_2417202::inform_completion,T37_inform_completion,inform_completion,Tell the boss you have finished your work for the day
+soda_3816495::state_resignation,T37_inform_completion,state_resignation,Tell the boss you are quitting your job.
+soda_4694001::confirm_completion,T37_inform_completion,confirm_completion,Tell the boss you will finish it by the end of the day
+soda_841239::inform_completion,T37_inform_completion,inform_completion,Tell the boss the project is finished.
+soda_1940559::ask_job,T38_ask_job,ask_job,Ask about the boss's job
+soda_2417202::request_feedback,T38_ask_job,request_feedback,Ask the boss for feedback on your work
+soda_2417202::receive_feedback,T38_ask_job,receive_feedback,Acknowledge the boss's positive feedback
+soda_2587543::greet_and_ask_about_work,T38_ask_job,greet_and_ask_about_work,Respond and ask how the boss is doing
+soda_520485::acknowledge_issue,T38_ask_job,acknowledge_issue,Acknowledge the boss's concern
+soda_73280::chat,T38_ask_job,chat,Ask about the worker's day
+soda_883437::give_examples,T38_ask_job,give_examples,Give one specific example of the boss's behavior
+soda_1227377::close_conversation,T39_close_conversation,close_conversation,Politely end the conversation
+soda_133915::close_conversation,T39_close_conversation,close_conversation,Politely end the chat
+soda_2004982::close_conversation,T39_close_conversation,close_conversation,Politely end the chat.
+soda_2417202::close_conversation,T39_close_conversation,close_conversation,Politely end the conversation
+soda_3423044::close_conversation,T39_close_conversation,close_conversation,Politely end the chat
+soda_3821573::close_conversation,T39_close_conversation,close_conversation,Politely end the chat
+soda_462584::close_conversation,T39_close_conversation,close_conversation,End the chat politely.
+soda_5186067::close_conversation,T39_close_conversation,close_conversation,End the conversation politely
+soda_6211195::close_conversation,T39_close_conversation,close_conversation,End the talk politely
+soda_841239::close_conversation,T39_close_conversation,close_conversation,Politely end the conversation.
+soda_883437::close_polite,T39_close_conversation,close_polite,End the conversation politely

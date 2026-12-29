@@ -1,0 +1,17 @@
+cluster,size,scenarios,example_goals
+3,104,101,Finish the conversation politely | Thank coach and say goodbye | Politely end the conversation | Thank the boss and say goodbye | Pay for the book and say goodbye | Thank the boss and say goodbye politely. | Politely end the chat | Thank the neighbour | Thank the cousin and say goodbye politely | Pay and say goodbye politely | Thank the assistant and say goodbye. | Thank the assistant and end the 
+43,8,8,Ask about the price | Ask the price of the tomatoes. | Ask the price of the books | Ask how much the shirt costs. | Ask the price | Ask for the price
+23,4,4,Ask how the friend is doing | Ask what the customer wants | Ask how the father is doing
+10,2,2,Say hello and ask how you are | Say hello and ask how grandma is
+15,2,2,Show your enthusiasm for the new job | Show excitement about finishing.
+51,2,2,Introduce yourself
+63,2,2,Ask how the driver's day is going. | Ask how the neighbour's day is going
+75,2,2,Tell the boss you have finished your work for the day | Tell the boss the project is finished.
+83,2,2,Explain why you wanted a haircut now | Explain why you are leaving
+89,2,2,Ask about the day | Ask what the neighbour has been doing today
+98,2,2,Ask the shop assistant for a shirt recommendation. | Ask what is good here
+124,2,2,Greet the shop assistant | Greet your neighbour
+164,2,2,Order a cheeseburger with fries | Order something to eat
+167,2,2,Ask for help | Ask if the neighbour needs help with the tire
+196,2,2,Greet your mother and ask how she is. | Greet your grandmother and ask how she is.
+206,2,2,Thank the boss for the promotion | Thank the boss for understanding and offering early leave.

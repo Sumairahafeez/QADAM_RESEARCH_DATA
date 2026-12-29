@@ -1,0 +1,144 @@
+# Scenario: fixed, ordered steps. Reviewed by the supervisor / clinical advisor before real use.
+# success_keywords drive the interim keyword step judge; the LLM step judge replaces them.
+id: reception
+version: 1
+status: approved
+icon: reception
+category: services
+title:
+  en: Hospital reception
+  roman_ur: Hospital reception
+  ur: ہسپتال ریسیپشن
+summary:
+  en: State why you have come, get a parchi made, and learn the next step.
+  roman_ur: Aane ki wajah batana, parchi banwana, aur agla qadam samajhna.
+  ur: آنے کی وجہ بتانا، پرچی بنوانا، اور اگلا قدم سمجھنا۔
+character:
+  role: receptionist
+  tone: calm, helpful
+languages:
+- ur
+- roman_ur
+- en
+- mixed
+opening_line:
+  en: Hello, welcome to reception. How can I help you?
+  roman_ur: Assalam o alaikum, reception mein khush aamdeed. Main aap ki kya madad kar sakta hoon?
+  ur: السلام علیکم، ریسیپشن میں خوش آمدید۔ میں آپ کی کیا مدد کر سکتا ہوں؟
+closing_line:
+  en: Here is your parchi. Please take a seat, you will be called shortly.
+  roman_ur: Yeh lijiye aap ki parchi. Tashreef rakhiye, thori dair mein bula liya jayega.
+  ur: یہ لیجیے آپ کی پرچی۔ تشریف رکھیے، تھوڑی دیر میں بلا لیا جائے گا۔
+steps:
+- id: state_reason
+  goal:
+    en: Say why you have come
+    roman_ur: Aane ki wajah batana
+    ur: آنے کی وجہ بتانا
+  success: User states a reason for the visit (an appointment or seeing a doctor)
+  hint:
+    en: You can say who you want to see, or that you have an appointment.
+    roman_ur: Aap bata sakte hain ke aap kis se milna chahte hain, ya aap ki appointment hai.
+    ur: آپ بتا سکتے ہیں کہ آپ کس سے ملنا چاہتے ہیں، یا آپ کی اپائنٹمنٹ ہے۔
+  example_reply:
+    en: I have an appointment with the doctor.
+    roman_ur: Mujhe doctor sahib se milna hai, meri appointment hai.
+    ur: مجھے ڈاکٹر صاحب سے ملنا ہے، میری اپائنٹمنٹ ہے۔
+  easier: Receptionist asks a yes/no question to narrow it down
+  fallback_line:
+    en: No problem. Are you here to see a doctor today?
+    roman_ur: Koi baat nahi. Kya aap aaj doctor se milne aaye hain?
+    ur: کوئی بات نہیں۔ کیا آپ آج ڈاکٹر سے ملنے آئے ہیں؟
+  success_keywords:
+  - appointment
+  - doctor
+  - checkup
+  - dikhana
+  - milna
+  - bukhar
+  - fever
+  - dard
+  - pain
+  - parchi
+  - visit
+  suggested_replies:
+  - en: I have an appointment with the doctor.
+    roman_ur: Meri doctor ke saath appointment hai.
+    ur: میری ڈاکٹر کے ساتھ اپائنٹمنٹ ہے۔
+  - en: I would like to see a doctor, please.
+    roman_ur: Mujhe doctor sahib se milna hai.
+    ur: مجھے ڈاکٹر صاحب سے ملنا ہے۔
+- id: give_details
+  goal:
+    en: Give your name for the parchi
+    roman_ur: Parchi ke liye naam batana
+    ur: پرچی کے لیے نام بتانا
+  success: User provides a name to make the parchi
+  entry_line:
+    en: Okay, I'll make a parchi for you. What is your name?
+    roman_ur: Theek hai, main aapki parchi bana deta hoon. Aapka naam kya hai?
+    ur: ٹھیک ہے، میں آپ کی پرچی بنا دیتا ہوں۔ آپ کا نام کیا ہے؟
+  hint:
+    en: The receptionist needs a name for the parchi. You can give your first name.
+    roman_ur: Parchi ke liye naam chahiye. Aap apna naam bata sakte hain.
+    ur: پرچی کے لیے نام چاہیے۔ آپ اپنا نام بتا سکتے ہیں۔
+  example_reply:
+    en: My name is Ali.
+    roman_ur: Mera naam Ali hai.
+    ur: میرا نام علی ہے۔
+  easier: Receptionist asks "What name should I write?"
+  fallback_line:
+    en: And what name should I write on the parchi?
+    roman_ur: Aur parchi par kaun sa naam likhoon?
+    ur: اور پرچی پر کون سا نام لکھوں؟
+  success_keywords:
+  - name
+  - naam
+  - mera naam
+  - my name
+  - i am
+  - main
+  suggested_replies:
+  - en: My name is Ali.
+    roman_ur: Mera naam Ali hai.
+    ur: میرا نام علی ہے۔
+- id: understand_next_step
+  goal:
+    en: Ask what to do next
+    roman_ur: Agla qadam poochhna
+    ur: اگلا قدم پوچھنا
+  success: User asks what happens next or where to go
+  entry_line:
+    en: Thank you, your parchi is ready.
+    roman_ur: Shukriya, aapki parchi tayyar hai.
+    ur: شکریہ، آپ کی پرچی تیار ہے۔
+  hint:
+    en: You can ask what you should do now, or where to wait.
+    roman_ur: Aap poochh sakte hain ke ab kya karna hai, ya kahan intezaar karna hai.
+    ur: آپ پوچھ سکتے ہیں کہ اب کیا کرنا ہے، یا کہاں انتظار کرنا ہے۔
+  example_reply:
+    en: What should I do now?
+    roman_ur: Ab mujhe kya karna hai?
+    ur: اب مجھے کیا کرنا ہے؟
+  easier: Receptionist explains the next step without being asked
+  fallback_line:
+    en: Please take a seat in the waiting area; you will be called.
+    roman_ur: Waiting area mein baith jaiye, aap ko bula liya jayega.
+    ur: ویٹنگ ایریا میں بیٹھ جائیے، آپ کو بلا لیا جائے گا۔
+  success_keywords:
+  - next
+  - ab kya
+  - kahan
+  - where
+  - what do i
+  - intezaar
+  - wait
+  - kidhar
+  - kab
+  suggested_replies:
+  - en: What should I do now?
+    roman_ur: Ab mujhe kya karna hai?
+    ur: اب مجھے کیا کرنا ہے؟
+  - en: Where should I wait?
+    roman_ur: Mujhe kahan intezaar karna hai?
+    ur: مجھے کہاں انتظار کرنا ہے؟

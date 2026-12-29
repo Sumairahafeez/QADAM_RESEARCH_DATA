@@ -1,0 +1,155 @@
+# Scenario: fixed, ordered steps. Reviewed by the supervisor / clinical advisor before real use.
+# success_keywords drive the interim keyword step judge; the LLM step judge replaces them.
+id: office
+version: 2
+status: approved
+icon: office
+category: services
+title:
+  en: University office
+  roman_ur: University daftar
+  ur: یونیورسٹی دفتر
+summary:
+  en: Ask the office for information and request a follow-up.
+  roman_ur: Daftar se maloomaat lena aur follow-up ki darkhwast karna.
+  ur: دفتر سے معلومات لینا اور فالو اپ کی درخواست کرنا۔
+character:
+  role: office clerk
+  tone: polite, matter-of-fact
+languages:
+- ur
+- roman_ur
+- en
+- mixed
+opening_line:
+  en: Yes, please come in. How can I help you?
+  roman_ur: Ji, aaiye. Main aap ki kya madad kar sakta hoon?
+  ur: جی، آئیے۔ میں آپ کی کیا مدد کر سکتا ہوں؟
+closing_line:
+  en: Alright, I have noted it. You will hear back by email.
+  roman_ur: Theek hai, maine note kar liya. Aap ko email par jawab mil jayega.
+  ur: ٹھیک ہے، میں نے نوٹ کر لیا۔ آپ کو ای میل پر جواب مل جائے گا۔
+steps:
+- id: ask_for_information
+  goal:
+    en: Ask for the information you need
+    roman_ur: Maloomaat maangna
+    ur: معلومات مانگنا
+  success: User asks a clear question for some information
+  hint:
+    en: You can ask about what you need — for example a form, a result, or a document.
+    roman_ur: Aap apni zaroorat ke baare mein poochh sakte hain — jaise form, result, ya koi document.
+    ur: آپ اپنی ضرورت کے بارے میں پوچھ سکتے ہیں — جیسے فارم، رزلٹ، یا کوئی دستاویز۔
+  example_reply:
+    en: I wanted to ask how I can get my result transcript.
+    roman_ur: Main poochhna chahta tha ke apna result transcript kaise le sakta hoon.
+    ur: میں پوچھنا چاہتا تھا کہ اپنا رزلٹ ٹرانسکرپٹ کیسے لے سکتا ہوں۔
+  easier: Clerk asks which document you mean
+  fallback_line:
+    en: Sure. Which document did you need?
+    roman_ur: Zaroor. Aap ko kaun sa document chahiye tha?
+    ur: ضرور۔ آپ کو کون سا دستاویز چاہیے تھا؟
+  success_keywords:
+  - result
+  - natija
+  - form
+  - transcript
+  - document
+  - kagaz
+  - certificate
+  - maloomaat
+  - poochhna
+  - kaise
+  - how do i
+  - where can i
+  - degree
+  suggested_replies:
+  - en: How can I get my result transcript?
+    roman_ur: Apna result transcript kaise milega?
+    ur: اپنا رزلٹ ٹرانسکرپٹ کیسے ملے گا؟
+  - en: Where do I submit this form?
+    roman_ur: Yeh form kahan jama karana hai?
+    ur: یہ فارم کہاں جمع کرانا ہے؟
+- id: clarify
+  goal:
+    en: Ask a follow-up to understand clearly
+    roman_ur: Wazahat ke liye follow-up poochhna
+    ur: وضاحت کے لیے فالو اپ پوچھنا
+  success: User asks a follow-up question to clarify
+  entry_line:
+    en: Yes, you can get that from this office. You'll need to fill in a request form.
+    roman_ur: Ji, yeh isi daftar se mil jata hai. Is ke liye ek darkhwast form bharna hoga.
+    ur: جی، یہ اسی دفتر سے مل جاتا ہے۔ اس کے لیے ایک درخواست فارم بھرنا ہوگا۔
+  hint:
+    en: If something is unclear, you can ask a follow-up — for example "when" or "where".
+    roman_ur: Agar koi baat samajh na aaye to follow-up poochhein — jaise "kab" ya "kahan".
+    ur: اگر کوئی بات سمجھ نہ آئے تو فالو اپ پوچھیں — جیسے "کب" یا "کہاں"۔
+  example_reply:
+    en: And how long will it take?
+    roman_ur: Aur is mein kitna time lagega?
+    ur: اور اس میں کتنا وقت لگے گا؟
+  easier: Clerk invites you to ask anything you are unsure about
+  fallback_line:
+    en: Is there anything you would like me to explain again?
+    roman_ur: Koi cheez hai jo main dobara samjha doon?
+    ur: کوئی چیز ہے جو میں دوبارہ سمجھا دوں؟
+  success_keywords:
+  - when
+  - kab
+  - how long
+  - kitna time
+  - kitni dair
+  - kahan
+  - where
+  - matlab
+  - mean
+  - confirm
+  - phir
+  suggested_replies:
+  - en: How long will it take?
+    roman_ur: Kitna time lagega?
+    ur: کتنا وقت لگے گا؟
+  - en: When should I come back?
+    roman_ur: Mujhe dobara kab aana hai?
+    ur: مجھے دوبارہ کب آنا ہے؟
+- id: request_followup
+  goal:
+    en: Ask them to follow up with you
+    roman_ur: Follow-up ki darkhwast karna
+    ur: فالو اپ کی درخواست کرنا
+  success: User requests a follow-up (a call, email, or to be informed)
+  entry_line:
+    en: It usually takes about a week. Anything else?
+    roman_ur: Aam taur par ek hafta lagta hai. Aur kuch?
+    ur: عام طور پر ایک ہفتہ لگتا ہے۔ اور کچھ؟
+  hint:
+    en: You can ask them to let you know — for example by a call or an email.
+    roman_ur: Aap keh sakte hain ke woh aap ko bata dein — jaise call ya email par.
+    ur: آپ کہہ سکتے ہیں کہ وہ آپ کو بتا دیں — جیسے کال یا ای میل پر۔
+  example_reply:
+    en: Could you let me know by email once it is ready?
+    roman_ur: Jab tayyar ho jaye to kya aap mujhe email par bata denge?
+    ur: جب تیار ہو جائے تو کیا آپ مجھے ای میل پر بتا دیں گے؟
+  easier: Clerk offers to inform you and asks how
+  fallback_line:
+    en: Of course. Shall I inform you by email or phone?
+    roman_ur: Zaroor. Main aap ko email par bataun ya phone par?
+    ur: ضرور۔ میں آپ کو ای میل پر بتاؤں یا فون پر؟
+  success_keywords:
+  - email
+  - call
+  - phone
+  - bata dein
+  - inform
+  - let me know
+  - rabta
+  - contact
+  - message
+  - update
+  suggested_replies:
+  - en: Please let me know by email.
+    roman_ur: Mujhe email par bata dijiyega.
+    ur: مجھے ای میل پر بتا دیجیے گا۔
+  - en: Could you call me when it is ready?
+    roman_ur: Tayyar hone par mujhe call kar lijiyega?
+    ur: تیار ہونے پر مجھے کال کر لیجیے گا؟

@@ -56,12 +56,15 @@ gold labels are implicit (the step a reply was generated for), never checked.
 ## 5. Translation quality and circularity
 **Now:** Urdu and Roman Urdu were produced in the same LLM answer as the English (parallel
 generation). Queries and intents come from the same answer, so the query wording is often close
-to the goal wording, which favours lexical methods. 13% of the "Roman Urdu" replies are
-actually English.
+to the goal wording, which favours lexical methods. 8.2% (64 of 776) of the "Roman Urdu" replies are
+actually English (manual audit; the app's heuristic flags 13.3%, 39 of them wrongly).
 **Plan:**
 - Have a native speaker rate a sample of 150 (goal, reply) pairs per script for adequacy and
   fluency (1–5), and for Roman Urdu also for "is this Roman Urdu at all".
-- Remove or fix the English-in-Roman replies (`roman_text_is_english = 1` in `data/queries.csv`).
+- Done: the 64 English replies and 13 replies whose gold step fits no step of the scenario
+  (Gemini 'none', all gpt-oss-20b) are dropped in `results/taskB_clean_summary.md`.
+- Still open: the other gpt-oss-20b queries. A BM25F+mE5 screening rule is too weak to clean
+  labels (precision 0.15, `results/gpt20b_label_check.md`); needs a human or Gemini pass.
 - Break the circularity in the test data: queries written by people (§1), or at least by a
   *different* model family than the one that wrote the intents, from the English goal only.
 
